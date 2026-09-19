@@ -1,0 +1,241 @@
+
+PS C:\Users\MANUEL GS> Get-WinEvent -FilterHashtable @{
+>>     LogName='Microsoft-Windows-StorageSpaces-Driver/Diagnostic'
+>> } -ErrorAction SilentlyContinue |
+>> Where-Object {
+>>     $_.Message -match '45093f5c-afa5-48c1-ac9a-1116f82051eb' -and
+>>     $_.Id -in 1021,1043,1044
+>> } |
+>> Select-Object -First 30 TimeCreated,Id,LevelDisplayName,Message |
+>> Format-List
+
+TimeCreated      : 20/09/2026 0:09:27
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 20/09/2026 0:04:02
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:59:24
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:46:46
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:46:41
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:39:41
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:05:04
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 23:00:00
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 22:56:12
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 22:55:25
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 19/09/2026 22:53:03
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+                   La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+                   Ejecute el programa Chkdsk en el volumen %hs..
+                   UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated      : 16/09/2026 21:49:34
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   2991004 us.
+
+TimeCreated      : 16/09/2026 21:49:31
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x0, StartSlot: 0x15B, EndSlot: 0x15B, Wrap: false, SequenceNumber: 0x4EEF.
+
+TimeCreated      : 16/09/2026 21:49:31
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0xC8, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x31, EndSlot: 0x32, Wrap: false, SequenceNumber: 0x5CC2.
+
+TimeCreated      : 16/09/2026 16:19:34
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   1071276 us.
+
+TimeCreated      : 16/09/2026 16:19:34
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x1, StartSlot: 0x91, EndSlot: 0x91, Wrap: false, SequenceNumber: 0x3D44.
+
+TimeCreated      : 16/09/2026 16:19:34
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0x103, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x1, StartSlot: 0x332, EndSlot: 0x333, Wrap: false, SequenceNumber: 0x4B80.
+
+TimeCreated      : 16/09/2026 15:03:25
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   898081 us.
+
+TimeCreated      : 16/09/2026 15:03:25
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x0, StartSlot: 0x91, EndSlot: 0x91, Wrap: false, SequenceNumber: 0x3D43.
+
+TimeCreated      : 16/09/2026 15:03:25
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0x103, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x330, EndSlot: 0x331, Wrap: false, SequenceNumber: 0x4B7D.
+
+TimeCreated      : 16/09/2026 15:02:04
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   774525 us.
+
+TimeCreated      : 16/09/2026 15:02:04
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x1, StartSlot: 0x91, EndSlot: 0x91, Wrap: false, SequenceNumber: 0x3D42.
+
+TimeCreated      : 16/09/2026 15:02:03
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0x103, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x1, StartSlot: 0x32B, EndSlot: 0x32C, Wrap: false, SequenceNumber: 0x4B77.
+
+TimeCreated      : 15/09/2026 21:53:09
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   864548 us.
+
+TimeCreated      : 15/09/2026 21:53:09
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x1, StartSlot: 0x3DE, EndSlot: 0x3DE, Wrap: false, SequenceNumber: 0x7F7.
+
+TimeCreated      : 15/09/2026 21:53:08
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0xB, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x0, StartSlot: 0x14A, EndSlot: 0x14B, Wrap: false, SequenceNumber: 0x956.
+
+TimeCreated      : 15/09/2026 21:28:39
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   893833 us.
+
+TimeCreated      : 15/09/2026 21:28:38
+Id               : 1044
+LevelDisplayName : Información
+Message          : Inicialización de Vdt para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con el estado STATUS_SUCCESS.
+
+                   ActiveCheckpoint: 0x0, StartSlot: 0x3DE, EndSlot: 0x3DE, Wrap: false, SequenceNumber: 0x7F6.
+
+TimeCreated      : 15/09/2026 21:28:38
+Id               : 1043
+LevelDisplayName : Información
+Message          : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado STATUS_SUCCESS.
+
+                   UsedLineCount: 0xB, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+                   ActiveCheckpoint: 0x1, StartSlot: 0x148, EndSlot: 0x149, Wrap: false, SequenceNumber: 0x953.
+
+TimeCreated      : 15/09/2026 20:45:26
+Id               : 1021
+LevelDisplayName : Información
+Message          : El espacio {1bfc9d39-d150-4066-8c10-970b7e166167} se adjuntó en {45093f5c-afa5-48c1-ac9a-1116f82051eb} tardando
+                   907879 us.
