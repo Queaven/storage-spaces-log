@@ -1,0 +1,420 @@
+
+PS C:\Users\MANUEL GS> $vd = Get-VirtualDisk -FriendlyName "DIBUJOS Y ANIME"
+PS C:\Users\MANUEL GS>
+PS C:\Users\MANUEL GS> $vd |
+>>     Get-PhysicalExtent |
+>>     Group-Object PhysicalDiskUniqueId |
+>>     Select-Object Name,Count |
+>>     Format-Table -AutoSize
+
+Name             Count
+----             -----
+3020211104687200 21325
+
+PS C:\Users\MANUEL GS>
+PS C:\Users\MANUEL GS> Get-WinEvent -FilterHashtable @{
+>>     LogName='Microsoft-Windows-StorageSpaces-Driver/Diagnostic'
+>>     StartTime=(Get-Date).AddMinutes(-10)
+>> } |
+>> Where-Object {
+>>     $_.Id -in 1100,1102,1104,1053,1029,1042,1043,1000
+>> } |
+>> Select-Object TimeCreated,Id,Message |
+>> Format-List
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1029
+Message     : No se pudo conectar el espacio {45093f5c-afa5-48c1-ac9a-1116f82051eb} en el grupo
+              {1bfc9d39-d150-4066-8c10-970b7e166167} por el 0 de estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..  Este espacio se intentó adjuntar a 62142 de nuestra
+              empresa y nos llevó 0 a desasociar.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1043
+Message     : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+              UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+
+              ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1042
+Message     : Error en la operación de ranuras para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio, ReadCheckpoint
+              de operación, 3 de función, 0x402000 de desplazamiento, 0x2000 de longitud con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1100
+Message     : {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración cargado en la secuencia 660 con 5 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 1396 nos
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1100
+Message     : {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración cargado en la secuencia 10 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 1571 nos
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:38:56
+Id          : 1100
+Message     : {ab2f4fad-af17-468f-b852-6178045411d4} de configuración cargado en la secuencia 34 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 1912 nos
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1029
+Message     : No se pudo conectar el espacio {45093f5c-afa5-48c1-ac9a-1116f82051eb} en el grupo
+              {1bfc9d39-d150-4066-8c10-970b7e166167} por el 0 de estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..  Este espacio se intentó adjuntar a 219076 de nuestra
+              empresa y nos llevó 0 a desasociar.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1043
+Message     : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+              UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+
+              ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1042
+Message     : Error en la operación de ranuras para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio, ReadCheckpoint
+              de operación, 3 de función, 0x402000 de desplazamiento, 0x2000 de longitud con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1100
+Message     : {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración cargado en la secuencia 660 con 5 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 39747 nos
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1100
+Message     : {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración cargado en la secuencia 10 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 41174 nos
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1100
+Message     : {ab2f4fad-af17-468f-b852-6178045411d4} de configuración cargado en la secuencia 34 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 50901 nos
+
+TimeCreated : 20/09/2026 0:37:27
+Id          : 1100
+Message     : {1bfc9d39-d150-4066-8c10-970b7e166167} de configuración cargado en la secuencia 2399 con 1 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 55939 nos
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1029
+Message     : No se pudo conectar el espacio {45093f5c-afa5-48c1-ac9a-1116f82051eb} en el grupo
+              {1bfc9d39-d150-4066-8c10-970b7e166167} por el 2 de estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..  Este espacio se intentó adjuntar a 117558 de nuestra
+              empresa y nos llevó 0 a desasociar.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1043
+Message     : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+              UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+
+              ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1042
+Message     : Error en la operación de ranuras para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio, ReadCheckpoint
+              de operación, 3 de función, 0x402000 de desplazamiento, 0x2000 de longitud con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1100
+Message     : {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración cargado en la secuencia 660 con 5 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 24693 nos
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1100
+Message     : {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración cargado en la secuencia 10 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 20426 nos
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:30
+Id          : 1100
+Message     : {ab2f4fad-af17-468f-b852-6178045411d4} de configuración cargado en la secuencia 34 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 24946 nos
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1029
+Message     : No se pudo conectar el espacio {45093f5c-afa5-48c1-ac9a-1116f82051eb} en el grupo
+              {1bfc9d39-d150-4066-8c10-970b7e166167} por el 2 de estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..  Este espacio se intentó adjuntar a 34775 de nuestra
+              empresa y nos llevó 0 a desasociar.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1043
+Message     : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+              UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+
+              ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1042
+Message     : Error en la operación de ranuras para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio, ReadCheckpoint
+              de operación, 3 de función, 0x402000 de desplazamiento, 0x2000 de longitud con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1100
+Message     : {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración cargado en la secuencia 660 con 5 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 1451 nos
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1100
+Message     : {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración cargado en la secuencia 10 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 1520 nos
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:35:00
+Id          : 1100
+Message     : {ab2f4fad-af17-468f-b852-6178045411d4} de configuración cargado en la secuencia 34 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 1741 nos
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1029
+Message     : No se pudo conectar el espacio {45093f5c-afa5-48c1-ac9a-1116f82051eb} en el grupo
+              {1bfc9d39-d150-4066-8c10-970b7e166167} por el 2 de estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..  Este espacio se intentó adjuntar a 190110 de nuestra
+              empresa y nos llevó 0 a desasociar.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1043
+Message     : Inicialización de caché para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+              UsedLineCount: 0x0, ReservedLineCount: 0x0, SynchronizingCount: 0x0, ReplayCount: 0x0.
+
+              ActiveCheckpoint: 0x0, StartSlot: 0x0, EndSlot: 0x0, Wrap: false, SequenceNumber: 0x0.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1042
+Message     : Error en la operación de ranuras para {45093f5c-afa5-48c1-ac9a-1116f82051eb} de espacio, ReadCheckpoint
+              de operación, 3 de función, 0x402000 de desplazamiento, 0x2000 de longitud con estado {Disco dañado}
+              La estructura del sistema de archivos en el disco está dañada y no se puede usar.
+              Ejecute el programa Chkdsk en el volumen %hs..
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1100
+Message     : {45093f5c-afa5-48c1-ac9a-1116f82051eb} de configuración cargado en la secuencia 660 con 5 rutas de
+              acceso presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                              Duración
+              : 39672 nos
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1100
+Message     : {aabcd960-7857-4fb5-a6e5-81a25f0db6d9} de configuración cargado en la secuencia 10 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 41018 nos
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1053
+Message     : Se actualizó la tolerancia de la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración. Recuento de
+              unidades de metadatos: 5. 0 de tolerancia anterior, nueva tolerancia: 0.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1102
+Message     : 5 rutas de acceso llegaron para la {ab2f4fad-af17-468f-b852-6178045411d4} de configuración.
+
+              Consulte los detalles para obtener información adicional.
+
+TimeCreated : 20/09/2026 0:34:56
+Id          : 1100
+Message     : {ab2f4fad-af17-468f-b852-6178045411d4} de configuración cargado en la secuencia 34 con 5 rutas de acceso
+              presentadas fuera del 0 total y la ruta {15bf0f4b-e358-49c4-f005-67388e55bbc7} como principal.
+                       Duración
+              : 62649 nos
