@@ -1,2006 +1,773 @@
+PS C:\Windows\system32> ssh root@192.168.1.169
+The authenticity of host '192.168.1.169 (192.168.1.169)' can't be established.
+ED25519 key fingerprint is SHA256:gup4V5P+ndD3xEWW5N1API76aAceApLbnK59GJ6erYs.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added '192.168.1.169' (ED25519) to the list of known hosts.
+root@192.168.1.169's password:
+
+ _  ___   _ _   _ _     _     ___
+| |/ / \ | | | | | |   | |   |_ _|
+| ' /|  \| | | | | |   | |    | |
+| . \| |\  | |_| | |___| |___ | |
+|_|\_\_| \_|\___/|_____|_____|___|
+
+Model: Anbernic_RG35XX_H
+System: Linux 4.9.170
+Architecture: aarch64
+Board: rg35xx-h
+CPU Cores: 4
+CPU Max Frequency: 1512 MHz
+Temperature: 47°C
+Available Memory: 605/973 MB
+Display Resolution: 640x480
+Display Refresh Rate: Hz
+Data Partition Format: exfat
+Data Partition Available Space: 1,1G
+Network IP Address: 192.168.1.169
+Battery: 35%
+Voltage: 3.74V
+Battery Calibrated: Yes
+OS version: scarab 2026/05/11 00:09 [os]
+
+[root@KNULLI_MANUEL /userdata/system]# echo "===== VERSION KNULLI ====="
+===== VERSION KNULLI =====
+[root@KNULLI_MANUEL /userdata/system]# cat /etc/os-release
+EMULATIONSTATION ====="
+find /userdata/system -maxdepth 5 -type f \( \
+-iname 'es_settings.cfg' -o \
+-iname 'es_systems.cfg' -o \
+-iname 'gamelist.xml' \
+\) 2>/dev/null | head -150
+
+echo "===== CORES INSTALADOS ====="
+find /usr/lib/libretro /userdata/system -type f NAME=Batocera.linux
+PRETTY_NAME="Batocera.linux 42"
+VERSION=42
+ID=buildroot
+VERSION_ID=2024.11
+HOME_URL="https://batocera.org/"
+DOCUMENTATION_URL="https://wiki.batocera.org/"
+BUG_REPORT_URL="https://github.com/batocera-linux/batocera.linux/issues"
+OS_NAME="knulli"
+OS_VERSION=
+OS_DATE=20260511
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== CONFIGURACION GENERAL ====="
+===== CONFIGURACION GENERAL =====
+[root@KNULLI_MANUEL /userdata/system]# cat /userdata/system/knulli.conf 2>/dev/null
+== SISTEMAS Y ROMS ====="
+ls -lah /# ------------ A - System Options ----------- #
+
+## Telemetry
+## Helps Knulli track which devices and versions are being used.
+## No other data is collected.
+system.telemetry=1
+
+## Security
+## Enable this to enforce security, requiring a password to access the network share.
+#system.security.enabled=0
+
+## Services
+# exampe: system.services=service1 service2
+system.services=ssh
+
+## CPU
+system.cpu.maxfreq=
+system.cpu.governor=schedutil
+
+## Battery
+## Set battery reporting mode (voltage, pmic)
+system.batteryplus.mode=voltage
+
+## USB Mode
+system.usbmode=adb
+
+## Lid
+#system.lid=
+
+
+# ------------ B - Network ------------ #
+
+## Set system hostname, accessible via network share.
+system.hostname=KNULLI_MANUEL
+## Wi-Fi country code (00 for World), see https://wiki.batocera.org/wifi_ssid#i_can_t_see_my_ssid_in_the_list_but_i_can_see_my_neighbor_s
+#wifi.country=FR
+## Activate Wi-Fi (0,1)
+wifi.enabled=1
+## Wi-Fi SSID (string)
+wifi.ssid=MOVISTAR_46C0
+## Wi-Fi KEY (string)
+## Escape your special chars (# ; $) with a backslash. eg. $ becomes \$
+wifi.key=vYvvNx37vr94FUMstttp
 
-PS C:\Users\MANUEL GS> Get-WinEvent -FilterHashtable @{
->>     LogName = 'System'
->>     StartTime = [datetime]'2026-09-19 21:25:00'
->>     EndTime   = [datetime]'2026-09-19 21:45:00'
->> } |
->> Where-Object {
->>     $_.ProviderName -match 'disk|storport|stornvme|storage|USB|UASP|Kernel-PnP' -or
->>     $_.Message -match 'disk|USB|storport|I/O|entrada.salida|dispositivo|reset|timeout'
->> } |
->> Select-Object TimeCreated,ProviderName,Id,LevelDisplayName,Message |
->> Format-List
-
-TimeCreated      : 19/09/2026 21:37:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x843cba00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:37:12
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x140800 del disco 3 (nombre PDO:
-                   \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:37:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 3 (nombre PDO:
-                   \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:37:05
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:37:03
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x86463200 del disco 7 (nombre
-                   PDO: \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:36:59
-ProviderName     : Ntfs
-Id               : 50
-LevelDisplayName : Advertencia
-Message          : {Error en la escritura demorada} Windows no pudo guardar todos los datos para el archivo
-                   \Device\HarddiskVolume17\Anime\Dragon ball\DBZ 4K\DBZ 014 [4K].mkv. Se perdieron los datos La
-                   posible causa puede ser un error en el hardware de su PC o en la conexión de red. Intente guardar
-                   este archivo en otro sitio.
-
-TimeCreated      : 19/09/2026 21:36:59
-ProviderName     : Ntfs
-Id               : 50
-LevelDisplayName : Advertencia
-Message          : {Error en la escritura demorada} Windows no pudo guardar todos los datos para el archivo
-                   \Device\HarddiskVolume17\Anime\Dragon ball\DBZ 4K\DBZ 014 [4K].mkv. Se perdieron los datos La
-                   posible causa puede ser un error en el hardware de su PC o en la conexión de red. Intente guardar
-                   este archivo en otro sitio.
-
-TimeCreated      : 19/09/2026 21:36:59
-ProviderName     : Ntfs
-Id               : 50
-LevelDisplayName : Advertencia
-Message          : {Error en la escritura demorada} Windows no pudo guardar todos los datos para el archivo
-                   \Device\HarddiskVolume17\Anime\Dragon ball\DBZ 4K\DBZ 014 [4K].mkv. Se perdieron los datos La
-                   posible causa puede ser un error en el hardware de su PC o en la conexión de red. Intente guardar
-                   este archivo en otro sitio.
-
-TimeCreated      : 19/09/2026 21:36:59
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848aa000 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:59
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848a9c00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:58
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84423400 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:58
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848a9c00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:55
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848a9400 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:55
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848a9000 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:53
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x843ad600 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:53
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x843ace00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:36:45
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x236600 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:36:42
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x229000 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:36:40
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228c00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:36:38
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x227c00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:36:34
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x863bca00 del disco 7 (nombre
-                   PDO: \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:36:34
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1f8000 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:36:31
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x140800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:36:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x852a0c00 del disco 5 (nombre
-                   PDO: \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:36:17
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x223008 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:36:06
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x222400 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:33:33
-ProviderName     : Microsoft-Windows-HttpService
-Id               : 114
-LevelDisplayName : Información
-Message          : Se quitó la dirección URL (http://*:2869/upnp/eventing/) del grupo de direcciones URL
-                   (0xFE0000042000000A). Id. de proceso 0x1E90 ruta de acceso ejecutable
-                   \Device\HarddiskVolume3\Windows\System32\svchost.exe, S-1-5-19  de usuario
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x848a2200 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bde0 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bdd0 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bdc0 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bda0 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd80 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd68 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd58 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd40 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd30 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd10 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bd00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bce0 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bcc8 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bcb8 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bc60 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bc48 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bc38 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bc10 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8489bc00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84859e00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:18
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84852000 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:18
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84851c00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:18
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84859200 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:16
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84858600 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:13
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84857800 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2c0c00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:32:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x340c00 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:32:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x340c00 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:32:08
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84856200 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:06
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84855a00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84854e00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:32:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84854a00 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:55
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:51
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d4a00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:51
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84854800 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:46
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x140800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:40
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x842e2600 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84894960 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x20f278 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x340c00 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8487cbc8 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1fccb0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:37
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x340c00 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:35
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1f9600 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:33
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8488e5f8 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:33
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1f7fa8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:32
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:29
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:27
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1ffc08 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:27
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2068a0 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:31:27
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1f4e88 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1fbef8 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x325200 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x211408 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x3244d8 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1fbe08 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1fbe00 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:31:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1dc820 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e9808 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:19
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84a14600 del disco 5 (nombre
-                   PDO: \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:31:11
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x86391000 del disco 7 (nombre
-                   PDO: \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:11
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2a4400 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x83881c00 del disco 4 (nombre
-                   PDO: \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3868 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3e88 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3978 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e38f0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3000 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2598 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2500 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e24b0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2440 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e13f8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e1398 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e12e0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e1270 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e15f8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e1570 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e14c8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e1450 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e29e8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2978 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2918 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2888 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2818 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2da0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2d38 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2ca8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2c28 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2ba8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2b30 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2aa0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e2a20 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e31c0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3120 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e30b0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3068 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1eac50 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3f10 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1eac18 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e33a8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3318 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e32a8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3220 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e35c0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3568 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3508 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3470 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3408 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e37b0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3718 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e36b8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3620 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3ba0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3af8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3a60 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3a18 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e3fa0 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1ebc20 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1e39d8 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:10
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1ebc00 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:31:09
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1eac08 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:31:07
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x84854690 del disco 3 (nombre
-                   PDO: \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:31:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d3830 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d3808 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d3818 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2bf830 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:31:04
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2bf808 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:29:22
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x8386de00 del disco 4 (nombre
-                   PDO: \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:29:22
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2820 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:29:22
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2808 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:29:22
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2810 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:29:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2bd010 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:29:21
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2bd010 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:29:17
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:29:12
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:29:07
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:29:02
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:29:00
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228d10 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:28:57
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:52
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:47
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:42
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:37
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:32
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:27
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:25
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228d10 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:28:22
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:17
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:11
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:06
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:28:01
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:56
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:51
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:41
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:35
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:32
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228d10 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:27:30
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:25
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:20
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:15
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:10
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:27:05
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:59
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:58
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228d10 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:26:54
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:49
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:44
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:42
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x228d20 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:26:39
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:26:34
-ProviderName     : Microsoft-Windows-Ntfs
-Id               : 140
-LevelDisplayName : Advertencia
-Message          : El sistema no pudo vaciar datos en el registro de transacción. Es posible que se produzcan daños en
-                   VolumenId: G:; DeviceName:\Device\HarddiskVolume17.
-
-                              Estado de error: Los datos especificados no se pudieron leer de ninguna de las copias.
-
-                              GUID del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Fabricante del dispositivo: Msft
-                              Modelo de dispositivo: Storage Space
-                              Revisión del dispositivo: 0.1
-                              Número de serie del dispositivo: {45093f5c-afa5-48c1-ac9a-1116f82051eb}
-                              Tipo de bus: Espacios
-
-                              Número de serie del adaptador:
-
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2b50 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2b28 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2b08 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2af0 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2ad8 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2ab0 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2aa0 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2a88 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2a70 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2a50 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2a18 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1d2a00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:52
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2a9800 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:48
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x3397c0 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:25:47
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2b9818 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:47
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2b1590 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:25:47
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2b16d0 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:25:47
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x331a00 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:25:47
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x144800 del disco 3 (nombre PDO:
-                   \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:25:40
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x28c618 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:25:32
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x28eaa8 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:25:32
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x29bc00 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:32
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x140800 del disco 3 (nombre PDO:
-                   \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:25:26
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x142800 del disco 3 (nombre PDO:
-                   \Device\0000004f).
-
-TimeCreated      : 19/09/2026 21:25:15
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x2386d8 del disco 6 (nombre PDO:
-                   \Device\00000052).
-
-TimeCreated      : 19/09/2026 21:25:14
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x274e08 del disco 4 (nombre PDO:
-                   \Device\00000050).
-
-TimeCreated      : 19/09/2026 21:25:05
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x1c0c88 del disco 5 (nombre PDO:
-                   \Device\00000051).
-
-TimeCreated      : 19/09/2026 21:25:00
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x251a40 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:00
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x261898 del disco 7 (nombre PDO:
-                   \Device\00000053).
-
-TimeCreated      : 19/09/2026 21:25:00
-ProviderName     : disk
-Id               : 153
-LevelDisplayName : Advertencia
-Message          : Se reintentó la operación de E/S en la dirección de bloque lógico 0x261848 del disco 7 (nombre PDO:
-                   \Device\00000053).
+## Secondary Wi-Fi (not configurable via the user interface)
+wifi2.ssid=CIS FIJO 2.4 Ghz
+wifi2.key=UmeSimge2021
+
+## Third Wi-Fi (not configurable via the user interface)
+wifi3.ssid=MGSHotspot
+wifi3.key=12345678
+
+## Add values here to connect to a hidden AP.
+#wifi.hidden.ssid=hidden SSID
+#wifi.hidden.key=new key
+
+## Default ad-hoc hotspot SSID and key for local Netplay (not configurable via the user interface)
+wifi.adhoc.ssid=NETPLAY_AP
+wifi.adhoc.key=12345678
+
+## Netplay
+global.netplay.nickname=KNULLI manuel
+
+## Disable Samba share, see https://wiki.batocera.org/add_games_bios#while_batocera_is_running
+#system.samba.enabled=0
+
+## Disable SSH, see https://wiki.batocera.org/access_the_batocera_via_ssh
+#system.ssh.enabled=0
+
+
+# ------------ C - Audio ------------ #
+
+## Set the audio device
+## Use "knulli-audio list" to see available devices.
+audio.device=auto
+## Set system volume (0-100)
+audio.volume=80
+## Set max volume for boost sound (100-150)
+audio.volume.boost=100
+## Enable or disable system sounds in ES (0,1)
+audio.bgmusic=1
+
+
+# ------------ C1 - Display ------------ #
+
+## Display rotation
+## Leave commented out -> Auto.
+## 0 -> No rotation.
+## 1 -> Rotate 90 degrees clockwise.
+## 2 -> Rotate 180 degrees clockwise.
+## 3 -> Rotate 270 degrees clockwise.
+#display.rotate=0
+
+## Brightness
+display.brightness=0
+system.display.temperature=50
+
+
+# -------------- D - Controllers ----------------- #
+
+## Use Handheld as P1 even when external controllers are connected
+system.input.p1_handheld=0
+
+## Enable Bluetooth
+controllers.bluetooth.enabled=1
+
+## Bluetooth Debug
+## Enables extra Bluetooth logging for developers.
+#controllers.bluetooth.debug=1
+
+
+# -------------- D1 - PS3 Controllers ------------ #
+
+## Enable support for PS3 controllers (and likely some other Bluetooth controllers too)
+## PS3 controller support enables CVE-2023-45866 security vulnerability. Disable if not needed.
+controllers.ps3.enabled=1
+## Choose a Bluetooth driver.
+## bluez -> bluez 5 + kernel drivers, supports official and Shanwan Sixaxis.
+## official -> sixad drivers, supports official and Gasia Sixaxis.
+## shanwan -> shanwan drivers, supports official and Shanwan Sixaxis.
+controllers.ps3.driver=bluez
+
+
+# ------------ F - Language and Keyboard ------------ #
+
+## System language
+## Some common examples:
+## en_US -> English
+## en_GB -> English (UK)
+## fr_FR -> French
+## de_DE -> German
+## pt_BR -> Brazillian Portuguese
+## it_IT -> Italian
+## tr_TR -> Turkish
+## zh_CN -> Chinese
+## Check the menu in ES for more.
+system.language=es_ES
+
+## Set the keyboard layout (fr,de,us,es).
+## To view all available layouts, i.e. English, via terminal type:
+## sed '/! layout/,/^$/!d;/English/!d' < /usr/share/X11/xkb/rules/evdev.lst
+#system.kblayout=de
+
+## Setting a keyboard variant is optional
+## To view all variants for German language variants, via terminal type:
+## sed '/! variant/,/^$/!d;/German/!d' < /usr/share/X11/xkb/rules/evdev.lst
+#system.kbvariant=nodeadkeys
+
+## Set the local time zone
+## To view all available time zones, run: ls /usr/share/zoneinfo/
+system.timezone=Europe/Madrid
+
+
+# ------------ G - Updates ------------ #
+
+## Automatically check for updates after booting.
+updates.enabled=1
+## Set the update type.
+## stable -> Current stable version
+## butterfly -> Current development verion, use at your own risk
+updates.type=stable
+
+
+# ------------ H - Global Emulator Configuration ------------ #
+
+## The global value will be used for all emulators, except if the value is redefined in the emulator
+
+## Video mode
+## Force the emulator to run at this resolution. To check available resolutions, run: knulli-resolution listModes
+## See https://wiki.batocera.org/display_issues
+
+## Set the preferred output
+## To check available outputs, run: knulli-resolution listOutputs
+
+## DPI
+## If the text is too small, adjust this value.
+#global.dpi=96
+
+## Shader set
+## Automatically select shaders for all systems, see https://wiki.batocera.org/emulationstation:shaders_set
+## default -> Default shader
+## none -> No shader
+## curvature -> Realistic CRT curve with scanlines, CPU expensive
+## enhanced -> Upscale pixel graphics
+## flatten-glow -> Make the image glow
+## mega-bezel -> Add reflections to shader bezel, CPU expensive
+## retro -> Pixelated shader
+## scanlines -> Add scanlines to the image
+## zfast -> Cheaper version for scanlines
+#global.shaderset=none
+
+## Integer scaling (pixel perfect)
+## Only scale the image in integers, maintaining pixel ratio.
+#global.integerscale=0
+
+## Decoration set
+## See https://wiki.batocera.org/decoration
+global.bezel=none
+
+## Game aspect ratio
+## Set the ratio for emulators.
+
+## Smooth games (bilinear filtering)
+## Softens the image. Is overidden if using a shader set.
+#global.smooth=1
+
+## Rewind
+## Very CPU and RAM expensive for some emulators. Take care with enabling this globally.
+
+## Auto save/load
+## Automatically save state when exiting emulators. Automatically load latest savestate when launching emulators.
+
+## Incremental savestates
+
+## Retroachievement settings
+## Set up your www.retroachievements.org username/password first
+## Escape your special chars (# ; $) with a backslash. eg. $ becomes \$
+#global.retroachievements=0
+#global.retroachievements.hardcore=0
+#global.retroachievements.leaderboards=0
+#global.retroachievements.verbose=0
+#global.retroachievements.screenshot=0
+#global.retroachievements.challenge_indicators=0
+#global.retroachievements.username=
+#global.retroachievements.password=
+#global.retroachievements.sound=
+
+## Enable RetroArch AI game translation service
+#global.ai_service_enabled=0
+#global.ai_service_url=http://ztranslate.net/service?api_key=BATOCERA
+#global.ai_target_lang=
+
+## HUD (x86 or RPi4 only)
+## game -> Show game's boxart/metadata info
+## perf -> Show current performance statistics
+## custom -> Use hud_custom configuration
+#global.hud=perf
+## Custom HUD configuration
+## Performance eg. position=bottom-left\nbackground_alpha=0.9\nlegacy_layout=false\ncustom_text=%GAMENAME%\ncustom_text=%SYSTEMNAME%\ncustom_text=%EMULATORCORE%\nfps\ngpu_name\nengine_version\nvulkan_driver\nresolution\nram\ngpu_stats\ngpu_temp\ncpu_stats\ncpu_temp\ncore_load
+## Game eg. position=bottom-left\nbackground_alpha=0\nlegacy_layout=false\nfont_size=32\nimage_max_width=200\nimage=%THUMBNAIL%\ncustom_text=%GAMENAME%\ncustom_text=%SYSTEMNAME%\ncustom_text=%EMULATORCORE%
+## More examples at https://github.com/flightlessmango/MangoHud/blob/master/README.md#mangohud_config-and-mangohud_configfile-environment-variables
+#global.hud_custom=position=bottom-left\nbackground_alpha=0\nlegacy_layout=false\nfont_size=64\nimage_max_width=200\nimage=%THUMBNAIL%\ncustom_text=%GAMENAME%\ncustom_text=%SYSTEMNAME%\ncustom_text=%EMULATORCORE%
+
+
+# ------------ I - Per System Advanced Configuration ----------- #
+
+## It's also possible to apply unique settings per system.
+## eg. to set unique options for SNES:
+#snes.core=snes9x_next
+#snes.shaders=/userdata/shaders/shaders_glsl/mysnesshader.gplsp
+#snes.ratio=16/9
+#snes.smooth=0
+#snes.rewind=1
+#snes.autosave=0
+#snes.emulator=libretro
+#snes.integerscale=0
+
+## Advanced RetroArch configuration
+## See https://wiki.batocera.org/advanced_retroarch_settings
+#snes.retroarch.menu_driver=rgui
+#global.retroarch.input_max_users=4
+
+## Emulate Wiimotes for Dolphin
+## Allows regular pads to act as if though they were Wiimotes when running Dolphin.
+## Real Wiimotes must not be paired with Knulli while using this option.
+#wii.emulatedwiimotes=0
+
+
+# ------------ J - LED's ----------- #
+
+## Enable LED options for devices
+system.power.led=1
+
+## RGB
+led.enabled=1
+led.mode=shimmer
+led.brightness=100
+led.brightness.adaptive=1
+led.color.palette=Knulli
+#led.color.primary=
+#led.color.secondary=
+#led.color.mod=
+#led.color.invert.secondary=
+led.battery.low=continuous
+led.battery.low.threshold=20
+led.battery.charging=continuous
+led.retroachievements=1
+
+
+# ------------ L - Other ----------- #
+
+## Scraper
+## Set order scraper prefers, separated by commas.
+## s -> snapshot
+## b -> boxart
+## f -> fanart
+## a -> banner
+## l -> logo
+## 3b -> 3D boxart
+#scrapper.style=s,b,f,a,l,3b
+
+## Enable DXVK for Wine and FPS HUD.
+#windows.dxvk=0
+#windows.dxvk_hud=0
+
+## Syncthing
+syncthing.autoscan=1
+syncthing.notifications=1
+
+
+# ------------ M - Idle / Battery Saving Settings ----------- #
+
+## Timers
+system.idlewatcher.timer=300
+system.idlewatcher.extendedtimer=900
+## Modes
+system.batterysaver.mode=none
+system.batterysaver.extendedmode=none
+system.batterysaver.mute=1
+## More aggressive battery savings when idle
+system.batterysaver.aggressive=0
+## Pauses battery savings when idle while charging
+system.batterysaver.chargingbypass=1
+
+
+# ------------ User-generated Configurations ----------- #
+ScrollLoadMedias=0
+global.retroarch.menu_driver=rgui
+global.srm_dump_ingame=1
+system.cpu.governor=schedutil
+display.brightness=0
+
+# ARCADE
+
+mame.ratio=core
+fbneo.ratio=core
+neogeo.ratio=core
+
+# ORDENADORES
+
+amiga500.core=puae2021
+amiga500.emulator=libretro
+amiga500.video_threaded=true
+global.zoom_mode=automatic
+amiga.video_threaded=true
+
+msx2.core=fmsx
+msx2.emulator=libretro
+
+c64.core=vice_x64
+c64.emulator=libretro
+
+amstradcpc.core=cap32
+amstradcpc.emulator=libretro
+amstradcpc["Abu Simbel Profanation.dsk"].core=cap32
+amstradcpc["Abu Simbel Profanation.dsk"].emulator=libretro
+
+scummvm.core=scummvm
+scummvm.emulator=libretro
+scummvm.video_threaded=true
+global.scummvm_gamepad_cursor_speed=2.0
+
+# SOBREMESA
+
+pcengine["1941 - Counter Attack.7z"].core=pce
+pcengine["1941 - Counter Attack.7z"].emulator=libretro
+
+psx.video_threaded=true
+
+dreamcast.core=flycastvl
+dreamcast.emulator=libretro
+dreamcast.video_threaded=true
+dreamcast.shaderset=none
+
+naomi.core=flycastvl
+naomi.emulator=libretro
+naomi.video_threaded=true
+naomi.shaderset=none
+
+atomiswave.core=flycastvl
+atomiswave.emulator=libretro
+atomiswave.video_threaded=true
+atomiswave.shaderset=none
+
+n64.core=rice
+n64.emulator=mupen64plus
+
+# HANDHELDS
+
+gb.shaderset=ED-HANDHELD
+gb.gb_colorization=GB - DMG
+global.gb_mix_frames=lcd_ghosting_fast
+gb.ratio=core
+gb.integerscale=1
+
+gbc.shaderset=ED-HANDHELD
+gbc.ratio=core
+gbc.integerscale=1
+
+gba.shaderset=ED-HANDHELD
+gba.ratio=core
+
+gamegear.shaderset=ED-HANDHELD
+gamegear.integerscale=1
+gamegear.ratio=core
+
+pokemini.shaderset=ED-HANDHELD
+pokemini.ratio=core
+
+supervision.shaderset=ED-HANDHELD
+supervision.ratio=core
+
+pico8.shaderset=ED-HANDHELD
+pico8.ratio=core
+
+lynx.shaderset=ED-HANDHELD
+lynx.ratio=core
+
+wswan.shaderset=ED-HANDHELD
+wswan.ratio=core
+
+wswanc.shaderset=ED-HANDHELD
+wswanc.ratio=core
+
+ngp.shaderset=ED-HANDHELD
+ngp.ratio=core
+
+ngpc.shaderset=ED-HANDHELD
+ngpc.ratio=core
+
+gameandwatch.shaderset=none
+gameandwatch.ratio=core
+
+psp.core=ppsspp
+psp.emulator=libretro
+psp.shaderset=none
+psp.ratio=core
+psp.frameskip=0
+psp.video_threaded=true
+
+nds.shaderset=none
+global.retroachievements.encore=0
+global.retroachievements.richpresence=0
+gbc.smooth=0
+gb.smooth=0
+cavestory.shaderset=none
+prboom.shaderset=none
+gba.core=gpsp
+gba.emulator=libretro
+ports["ShovelKnight.sh"].powermode=highperformance
+ports["PokeMMO.sh"].powermode=highperformance
+global.netplay=1
+global.netplay.port=55435
+[root@KNULLI_MANUEL /userdata/system]# cat /userdata/system/batocera.conf 2>/dev/null
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== CONFIGURACIONES RETROARCH ====="
+===== CONFIGURACIONES RETROARCH =====
+[root@KNULLI_MANUEL /userdata/system]# find /userdata/system -maxdepth 5 -type f \( \
+> -iname '*retroarch*' -o \
+> -iname '*.rmp' -o \
+> -iname '*.opt' -o \
+> -iname '*.cfg' \
+> \) 2>/dev/null | head -200
+userdata/roms | head -100/userdata/system/configs/emulationstation/es_settings.cfg
+/userdata/system/configs/emulationstation/themesettings/Alekfull NX.cfg
+/userdata/system/configs/emulationstation/themesettings/ARCADEPLANET.cfg
+/userdata/system/configs/emulationstation/themesettings/Art-Book-Next.cfg
+/userdata/system/configs/emulationstation/themesettings/es-theme-art-book-next.cfg
+/userdata/system/configs/emulationstation/themesettings/es-theme-carbon.cfg
+/userdata/system/configs/emulationstation/themesettings/ES-Theme-CarbonX.cfg
+/userdata/system/configs/emulationstation/themesettings/es-theme-knulli.cfg
+/userdata/system/configs/emulationstation/themesettings/HEXA-HANDHELD.cfg
+/userdata/system/configs/emulationstation/themesettings/Minimal.cfg
+/userdata/system/configs/emulationstation/es_input.cfg
+/userdata/system/configs/emulationstation/es_systems.cfg
+/userdata/system/configs/emulationstation/es_systems_daphne.cfg
+/userdata/system/configs/emulationstation/es_last_input.cfg
+/userdata/system/configs/mupen64/mupen64plus.cfg
+/userdata/system/configs/retroarch/retroarchcustom.cfg
+/userdata/system/configs/retroarch/cores/retroarch-core-options.cfg
+/userdata/system/configs/retroarch/config/gpSP/Pokemon Edicion Rojo Fuego.opt
+/userdata/system/configs/retroarch/overlay.cfg
+/userdata/system/configs/retroarch/retroarch.cfg
+/userdata/system/hypseus-gladiator/es_systems.cfg
+/userdata/system/hypseus-gladiator/es_systems_daphne.cfg
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== CONFIGURACIONES EMULATIONSTATION ====="
+===== CONFIGURACIONES EMULATIONSTATION =====
+[root@KNULLI_MANUEL /userdata/system]# find /userdata/system -maxdepth 5 -type f \( \
+> -iname 'es_settings.cfg' -o \
+> -iname 'es_systems.cfg' -o \
+> -iname 'gamelist.xml' \
+> \) 2>/dev/null | head -150
+/userdata/system/configs/emulationstation/es_settings.cfg
+/userdata/system/configs/emulationstation/es_systems.cfg
+/userdata/system/hypseus-gladiator/es_systems.cfg
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== CORES INSTALADOS ====="
+===== CORES INSTALADOS =====
+[root@KNULLI_MANUEL /userdata/system]# find /usr/lib/libretro /userdata/system -type f -name '*.so' 2>/dev/null | head -200
+/usr/lib/libretro/81_libretro.so
+/usr/lib/libretro/a5200_libretro.so
+/usr/lib/libretro/arduous_libretro.so
+/usr/lib/libretro/atari800_libretro.so
+/usr/lib/libretro/bennugd_libretro.so
+/usr/lib/libretro/bluemsx_libretro.so
+/usr/lib/libretro/bsnes_libretro.so
+/usr/lib/libretro/cap32_libretro.so
+/usr/lib/libretro/dosbox_pure_libretro.so
+/usr/lib/libretro/easyrpg_libretro.so
+/usr/lib/libretro/emuscv_libretro.so
+/usr/lib/libretro/fake08_libretro.so
+/usr/lib/libretro/fbalpha_libretro.so
+/usr/lib/libretro/fbneo_libretro.so
+/usr/lib/libretro/fceumm_libretro.so
+/usr/lib/libretro/flycast-xtreme_libretro.so
+/usr/lib/libretro/flycast_libretro.so
+/usr/lib/libretro/flycastvl_libretro.so
+/usr/lib/libretro/fmsx_libretro.so
+/usr/lib/libretro/freechaf_libretro.so
+/usr/lib/libretro/freeintv_libretro.so
+/usr/lib/libretro/fuse_libretro.so
+/usr/lib/libretro/gambatte_libretro.so
+/usr/lib/libretro/gearsystem_libretro.so
+/usr/lib/libretro/genesisplusgx-wide_libretro.so
+/usr/lib/libretro/genesisplusgx_libretro.so
+/usr/lib/libretro/geolith_libretro.so
+/usr/lib/libretro/gpsp_libretro.so
+/usr/lib/libretro/gw_libretro.so
+/usr/lib/libretro/handy_libretro.so
+/usr/lib/libretro/hatari_libretro.so
+/usr/lib/libretro/holani_libretro.so
+/usr/lib/libretro/lowresnx_libretro.so
+/usr/lib/libretro/lutro_libretro.so
+/usr/lib/libretro/mame0139_libretro.so
+/usr/lib/libretro/mame078plus_libretro.so
+/usr/lib/libretro/mame_libretro.so
+/usr/lib/libretro/mednafen_lynx_libretro.so
+/usr/lib/libretro/mednafen_ngp_libretro.so
+/usr/lib/libretro/mednafen_psx_libretro.so
+/usr/lib/libretro/mednafen_supergrafx_libretro.so
+/usr/lib/libretro/mednafen_wswan_libretro.so
+/usr/lib/libretro/melondsds_libretro.so
+/usr/lib/libretro/mesen-s_libretro.so
+/usr/lib/libretro/mesen_libretro.so
+/usr/lib/libretro/mgba_libretro.so
+/usr/lib/libretro/minivmac_libretro.so
+/usr/lib/libretro/mrboom_libretro.so
+/usr/lib/libretro/mupen64plus-next_libretro.so
+/usr/lib/libretro/neocd_libretro.so
+/usr/lib/libretro/nestopia_libretro.so
+/usr/lib/libretro/np2kai_libretro.so
+/usr/lib/libretro/nxengine_libretro.so
+/usr/lib/libretro/o2em_libretro.so
+/usr/lib/libretro/opera_libretro.so
+/usr/lib/libretro/parallel_n64_libretro.so
+/usr/lib/libretro/pce_fast_libretro.so
+/usr/lib/libretro/pce_libretro.so
+/usr/lib/libretro/pcsx_rearmed_libretro.so
+/usr/lib/libretro/picodrive_libretro.so
+/usr/lib/libretro/pokemini_libretro.so
+/usr/lib/libretro/potator_libretro.so
+/usr/lib/libretro/ppsspp_libretro.so
+/usr/lib/libretro/prboom_libretro.so
+/usr/lib/libretro/prosystem_libretro.so
+/usr/lib/libretro/puae2021_libretro.so
+/usr/lib/libretro/puae_libretro.so
+/usr/lib/libretro/px68k_libretro.so
+/usr/lib/libretro/quasi88_libretro.so
+/usr/lib/libretro/reminiscence_libretro.so
+/usr/lib/libretro/same_cdi_libretro.so
+/usr/lib/libretro/sameduck_libretro.so
+/usr/lib/libretro/scummvm_libretro.so
+/usr/lib/libretro/smsplus_libretro.so
+/usr/lib/libretro/snes9x_libretro.so
+/usr/lib/libretro/snes9x_next_libretro.so
+/usr/lib/libretro/stella_libretro.so
+/usr/lib/libretro/superbroswar_libretro.so
+/usr/lib/libretro/swanstation_libretro.so
+/usr/lib/libretro/tgbdual_libretro.so
+/usr/lib/libretro/theodore_libretro.so
+/usr/lib/libretro/tic80_libretro.so
+/usr/lib/libretro/tyrquake_libretro.so
+/usr/lib/libretro/uae4arm_libretro.so
+/usr/lib/libretro/uzem_libretro.so
+/usr/lib/libretro/vb_libretro.so
+/usr/lib/libretro/vba-m_libretro.so
+/usr/lib/libretro/vecx_libretro.so
+/usr/lib/libretro/vice_x128_libretro.so
+/usr/lib/libretro/vice_x64_libretro.so
+/usr/lib/libretro/vice_x64sc_libretro.so
+/usr/lib/libretro/vice_xpet_libretro.so
+/usr/lib/libretro/vice_xplus4_libretro.so
+/usr/lib/libretro/vice_xscpu64_libretro.so
+/usr/lib/libretro/vice_xvic_libretro.so
+/usr/lib/libretro/virtualjaguar_libretro.so
+/usr/lib/libretro/vitaquake2-rogue_libretro.so
+/usr/lib/libretro/vitaquake2-xatrix_libretro.so
+/usr/lib/libretro/vitaquake2-zaero_libretro.so
+/usr/lib/libretro/vitaquake2_libretro.so
+/usr/lib/libretro/x1_libretro.so
+/usr/lib/libretro/xrick_libretro.so
+/usr/lib/libretro/yabasanshiro_libretro.so
+/usr/lib/libretro/zc210_libretro.so
+/userdata/system/.local/share/PortMaster/l
+ibinterpose.armhf.so
+/userdata/system/.local/share/PortMaster/runtimes/love_11.5/libs.x86_64/liblove-11.5.so
+/userdata/system/.local/share/PortMaster/runtimes/love_11.5/libs.aarch64/liblove-11.5.so
+/userdata/system/.local/share/PortMaster/libinterpose.aarch64.so
+/userdata/system/.local/share/PortMaster/libinterpose.x86_64.so
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== SISTEMAS Y ROMS ====="
+===== SISTEMAS Y ROMS =====
+[root@KNULLI_MANUEL /userdata/system]# ls -lah /userdata/roms | head -100
+total 25M
+drwxrwxrwx 1 root root 128K ago 18 23:59 .
+drwxrwxrwx 1 root root 128K nov  1 17:04 ..
+drwxrwxrwx 1 root root 128K ago 18 23:43 3do
+drwxrwxrwx 1 root root 128K ago 18 23:43 3ds
+drwxrwxrwx 1 root root 128K jul 22 20:40 A5200
+drwxrwxrwx 1 root root 128K jul 22 20:18 A7800
+drwxrwxrwx 1 root root 128K jul 22 22:00 A800
+drwxrwxrwx 1 root root 128K ago 18 23:43 abuse
+drwxrwxrwx 1 root root 128K ago 18 23:43 adam
+drwxrwxrwx 1 root root 128K ago 18 23:43 advision
+drwxrwxrwx 1 root root 128K ago 18 23:43 amiga1200
+drwxrwxrwx 1 root root 128K ago 18 23:43 amiga500
+drwxrwxrwx 1 root root 128K ago 18 23:43 amigacd32
+drwxrwxrwx 1 root root 128K ago 18 23:43 amigacdtv
+drwxrwxrwx 1 root root 128K ago 18 23:43 amstradcpc
+drwxrwxrwx 1 root root 128K ago 18 23:43 apfm1000
+drwxrwxrwx 1 root root 128K ago 18 23:43 apple2
+drwxrwxrwx 1 root root 128K ago 18 23:43 apple2gs
+drwxrwxrwx 1 root root 128K ago 18 23:43 arcadia
+drwxrwxrwx 1 root root 128K ago 18 23:43 archimedes
+drwxrwxrwx 1 root root 128K ago 18 23:43 arduboy
+drwxrwxrwx 1 root root 128K ago 18 23:43 astrocde
+drwxrwxrwx 1 root root 128K ago 18 23:59 ATARI
+drwxrwxrwx 1 root root 128K ago 18 23:44 atari2600
+drwxrwxrwx 1 root root 128K ago 18 23:44 atari5200
+drwxrwxrwx 1 root root 128K ago 18 23:44 atari7800
+drwxrwxrwx 1 root root 128K ago 18 23:44 atari800
+drwxrwxrwx 1 root root 128K ago 18 23:44 atarist
+drwxrwxrwx 1 root root 128K ago 18 23:44 atom
+drwxrwxrwx 1 root root 128K ago 18 23:44 atomiswave
+drwxrwxrwx 1 root root 128K ago 18 23:44 bbc
+drwxrwxrwx 1 root root 128K ago 18 23:44 bennugd
+drwxrwxrwx 1 root root 128K ago 18 23:44 c128
+drwxrwxrwx 1 root root 128K ago 18 23:44 c20
+drwxrwxrwx 1 root root 128K ago 18 23:44 c64
+drwxrwxrwx 1 root root 128K ago 18 23:44 camplynx
+drwxrwxrwx 1 root root 128K ago 18 23:44 cannonball
+drwxrwxrwx 1 root root 128K ago 18 23:44 cavestory
+drwxrwxrwx 1 root root 128K ago 18 23:44 cdi
+drwxrwxrwx 1 root root 128K ago 18 23:44 cdogs
+drwxrwxrwx 1 root root 128K ago 18 23:44 cgenius
+drwxrwxrwx 1 root root 128K ago 18 23:44 channelf
+drwxrwxrwx 1 root root 128K ago 18 23:44 coco
+drwxrwxrwx 1 root root 128K ago 18 23:44 colecovision
+drwxrwxrwx 1 root root 128K ago 18 23:44 commanderx16
+drwxrwxrwx 1 root root 128K ago 18 23:44 corsixth
+drwxrwxrwx 1 root root 128K ago 18 23:44 cplus4
+drwxrwxrwx 1 root root 128K ago 18 23:44 crvision
+drwxrwxrwx 1 root root 128K ago 18 23:59 daphne
+drwxrwxrwx 1 root root 128K ago 18 23:44 devilutionx
+drwxrwxrwx 1 root root 128K ago 18 23:44 dos
+drwxrwxrwx 1 root root 128K oct 25 17:07 dreamcast
+drwxrwxrwx 1 root root 128K ago 18 23:44 easyrpg
+drwxrwxrwx 1 root root 128K ago 18 23:59 ecwolf
+drwxrwxrwx 1 root root 128K ago 18 23:44 eduke32
+drwxrwxrwx 1 root root 128K ago 18 23:44 electron
+drwxrwxrwx 1 root root 128K ago 18 23:44 emulators
+drwxrwxrwx 1 root root 128K ago 18 23:44 fallout1-ce
+drwxrwxrwx 1 root root 128K ago 18 23:44 fallout2-ce
+drwxrwxrwx 1 root root 256K ago 18 23:45 fbneo
+drwxrwxrwx 1 root root 128K ago 18 23:45 fds
+drwxrwxrwx 1 root root 128K ago 18 23:45 flash
+drwxrwxrwx 1 root root 128K ago 18 23:45 fm7
+drwxrwxrwx 1 root root 128K ago 18 23:45 fmtowns
+drwxrwxrwx 1 root root 128K ago 18 23:45 fury
+drwxrwxrwx 1 root root 128K ago 18 23:45 gamate
+drwxrwxrwx 1 root root 128K ago 18 23:45 gameandwatch
+drwxrwxrwx 1 root root 128K ago 18 23:45 gamecom
+drwxrwxrwx 1 root root 128K ago 18 23:45 gamegear
+drwxrwxrwx 1 root root 128K ago 18 23:45 gamepock
+drwxrwxrwx 1 root root 128K ago 18 23:46 gb
+drwxrwxrwx 1 root root 128K ago 18 23:46 gb2players
+drwxrwxrwx 1 root root 128K ago 18 23:46 gba
+drwxrwxrwx 1 root root 128K ago 18 23:46 gbc
+drwxrwxrwx 1 root root 128K ago 18 23:46 gbc2players
+drwxrwxrwx 1 root root 128K ago 18 23:46 gmaster
+drwxrwxrwx 1 root root 128K ago 18 23:46 gp32
+drwxrwxrwx 1 root root 128K ago 18 23:46 gx4000
+drwxrwxrwx 1 root root 128K ago 18 23:46 gzdoom
+drwxrwxrwx 1 root root 128K ago 18 23:46 hcl
+drwxrwxrwx 1 root root 128K ago 18 23:46 hurrican
+drwxrwxrwx 1 root root 128K ago 18 23:46 intellivision
+drwxrwxrwx 1 root root 128K ago 18 23:46 iortcw
+drwxrwxrwx 1 root root 128K ago 18 23:46 jaguar
+drwxrwxrwx 1 root root 128K ago 18 23:46 jaguarcd
+drwxrwxrwx 1 root root 128K ago 18 23:46 laser310
+drwxrwxrwx 1 root root 128K ago 18 23:46 lcdgames
+drwxrwxrwx 1 root root 128K ago 18 23:46 lowresnx
+drwxrwxrwx 1 root root 128K ago 18 23:46 lutro
+drwxrwxrwx 1 root root 128K ago 18 23:46 lynx
+drwxrwxrwx 1 root root 128K ago 18 23:46 macintosh
+drwxrwxrwx 1 root root 128K ago 18 23:47 mame
+drwxrwxrwx 1 root root 128K ago 18 23:47 mastersystem
+drwxrwxrwx 1 root root 128K ago 18 23:47 megadrive
+drwxrwxrwx 1 root root 128K ago 18 23:47 megaduck
+drwxrwxrwx 1 root root 128K ago 18 23:47 moonlight
+drwxrwxrwx 1 root root 128K ago 18 23:47 mpv
+drwxrwxrwx 1 root root 128K ago 18 23:47 mrboom
+drwxrwxrwx 1 root root 128K ago 18 23:47 msu-md
