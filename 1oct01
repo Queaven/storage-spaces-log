@@ -1,0 +1,1581 @@
+[root@KNULLI_MANUEL /userdata/system]# echo "===== RUTAS Y AJUSTES DE RETROARCH ====="
+===== RUTAS Y AJUSTES DE RETROARCH =====
+[root@KNULLI_MANUEL /userdata/system]# grep -E '^(libretro_directory|system_directory|savefile_directory|savestate_directory|screenshot_directory|overlay_directory|video_shader_dir|config_save_on_exit)' /userdata/system/configs/retroarch/retroarch.cfg
+=== CONFIGURACION PERSONALIZADA ====="
+cat /userdata/system/configs/retroarch/retroarchcustom.cfg
+
+echo "===== OPCIONES DE LOS CORES ====="
+cat /userdata/system/configs/retroarch/cores/retroarch-core-opticonfig_save_on_exit = "true"
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== CONFIGURACION PERSONALIZADA ====="
+===== CONFIGURACION PERSONALIZADA =====
+[root@KNULLI_MANUEL /userdata/system]# cat /userdata/system/configs/retroarch/retroarchcustom.cfg
+=="
+find /userdata/roms -type f -iname 'gamelist.xml' 2>/dev/null
+
+echo "===== BIOS PRINCaccessibility_enable = "false"
+accessibility_narrator_speech_speed = "5"
+ai_service_enable = false
+ai_service_mode = "1"
+ai_service_pause = "false"
+ai_service_source_lang = "0"
+ai_service_target_lang = "0"
+ai_service_url = "http://localhost:4404/"
+all_users_control_menu = "false"
+app_icon = "default"
+apply_cheats_after_load = "false"
+apply_cheats_after_toggle = "false"
+aspect_ratio_index = 22
+assets_directory = /usr/share/libretro/assets
+audio_block_frames = "0"
+audio_device = ""
+audio_driver = alsathread
+audio_dsp_plugin = ""
+audio_enable = "true"
+audio_enable_menu = "false"
+audio_enable_menu_bgm = "false"
+audio_enable_menu_cancel = "false"
+audio_enable_menu_notice = "false"
+audio_enable_menu_ok = "false"
+audio_enable_menu_scroll = "false"
+audio_fastforward_mute = "false"
+audio_fastforward_speedup = "false"
+audio_filter_dir = "/usr/share/audio_filters"
+audio_latency = 64
+audio_max_timing_skew = "0.050000"
+audio_mixer_mute_enable = "false"
+audio_mixer_volume = "0.000000"
+audio_mute_enable = "false"
+audio_out_rate = "48000"
+audio_rate_control = "true"
+audio_rate_control_delta = "0.005000"
+audio_resampler = "sinc"
+audio_resampler_quality = "3"
+audio_rewind_mute = "false"
+audio_sync = "true"
+audio_volume = 0
+auto_overrides_enable = "true"
+auto_remaps_enable = "true"
+auto_screenshot_filename = "true"
+auto_shaders_enable = "true"
+autosave_interval = 10
+block_sram_overwrite = "false"
+bluetooth_driver = "null"
+builtin_imageviewer_enable = false
+builtin_mediaplayer_enable = "true"
+bundle_assets_dst_path = ""
+bundle_assets_dst_path_subdir = ""
+bundle_assets_extract_enable = "false"
+bundle_assets_extract_last_version = "0"
+bundle_assets_extract_version_current = "0"
+bundle_assets_src_path = ""
+cache_directory = /userdata/system/configs/retroarch/cache
+camera_allow = "false"
+camera_device = ""
+camera_driver = "video4linux2"
+cheat_database_path = "/userdata/cheats/cht/"
+cheat_settings_path = "/userdata/cheats/saves/"
+check_firmware_before_loading = "false"
+cheevos_appearance_anchor = "0"
+cheevos_appearance_padding_auto = "true"
+cheevos_appearance_padding_h = "0.000000"
+cheevos_appearance_padding_v = "0.000000"
+cheevos_auto_screenshot = false
+cheevos_badges_enable = "true"
+cheevos_challenge_indicators = false
+cheevos_cmd = ""
+cheevos_custom_host = ""
+cheevos_enable = false
+cheevos_hardcore_mode_enable = false
+cheevos_leaderboards_enable = false
+cheevos_password = ""
+cheevos_richpresence_enable = false
+cheevos_start_active = false
+cheevos_test_unofficial = "false"
+cheevos_token = ""
+cheevos_unlock_sound = ""
+cheevos_unlock_sound_enable = false
+cheevos_username = ""
+cheevos_verbose_enable = false
+cheevos_visibility_account = "true"
+cheevos_visibility_lboard_cancel = "false"
+cheevos_visibility_lboard_start = "false"
+cheevos_visibility_lboard_submit = "false"
+cheevos_visibility_lboard_trackers = "false"
+cheevos_visibility_mastery = "true"
+cheevos_visibility_progress_tracker = "true"
+cheevos_visibility_summary = "1"
+cheevos_visibility_unlock = "true"
+cloud_sync_destructive = "false"
+cloud_sync_driver = ""
+cloud_sync_enable = "false"
+cloud_sync_sync_configs = "true"
+cloud_sync_sync_mode = "0"
+cloud_sync_sync_saves = "true"
+cloud_sync_sync_system = "false"
+cloud_sync_sync_thumbs = "false"
+config_save_on_exit = "false"
+content_database_path = "~/configs/retroarch/database/rdb"
+content_favorites_directory = "default"
+content_favorites_path = "~/configs/retroarch/playlists/builtin/content_favorites.lpl"
+content_favorites_size = "200"
+content_history_directory = "default"
+content_history_path = "~/configs/retroarch/playlists/builtin/content_history.lpl"
+content_history_size = "200"
+content_image_history_directory = "default"
+content_image_history_path = "~/configs/retroarch/playlists/builtin/content_image_history.lpl"
+content_music_history_directory = "default"
+content_music_history_path = "~/configs/retroarch/playlists/builtin/content_music_history.lpl"
+content_runtime_log = "true"
+content_runtime_log_aggregate = "false"
+content_show_add = "false"
+content_show_add_entry = "2"
+content_show_contentless_cores = "2"
+content_show_explore = "true"
+content_show_favorites = "false"
+content_show_favorites_first = "false"
+content_show_history = "false"
+content_show_images = "false"
+content_show_music = "false"
+content_show_netplay = "true"
+content_show_playlist_tabs = "true"
+content_show_playlists = "false"
+content_show_settings = "true"
+IPALcontent_show_settings_password = ""
+content_show_video = "false"
+content_video_directory = "default"
+content_video_history_path = "~/configs/retroarch/playlists/builtin/content_video_history.lpl"
+core_assets_directory = "~/configs/retroarch/downloads"
+core_info_cache_enable = "true"
+core_info_savestate_bypass = "false"
+core_option_category_enable = "true"
+core_options_path = "/userdata/system/configs/retroarch/cores/retroarch-core-options.cfg"
+core_set_supports_no_game_enable = "true"
+core_suggest_always = "false"
+core_updater_auto_backup = "false"
+core_updater_auto_backup_history_size = "1"
+core_updater_auto_extract_archive = "true"
+core_updater_buildbot_assets_url = "http://buildbot.libretro.com/assets/"
+core_updater_buildbot_cores_url = ""
+core_updater_show_experimental_cores = "false"
+crt_switch_center_adjust = "0"
+crt_switch_hires_menu = "false"
+crt_switch_porch_adjust = "0"
+crt_switch_resolution = "0"
+crt_switch_resolution_super = "2560"
+crt_switch_resolution_use_custom_refresh_rate = "false"
+crt_switch_timings = ""
+crt_switch_vertical_adjust = "0"
+crt_video_refresh_rate = "60.000000"
+current_resolution_id = "0"
+custom_viewport_height = "427"
+custom_viewport_width = "640"
+custom_viewport_x = "0"
+custom_viewport_y = "0"
+desktop_menu_enable = "true"
+discord_allow = "false"
+discord_app_id = "475456035851599874"
+driver_switch_enable = "true"
+dynamic_wallpapers_directory = "default"
+enable_device_vibration = "false"
+extraction_directory = "/userdata/extractions/"
+facebook_stream_key = ""
+fastforward_frameskip = "true"
+fastforward_ratio = "0.000000"
+filter_by_current_core = "false"
+flicker_filter_enable = "false"
+flicker_filter_index = "0"
+fps_show = false
+fps_update_interval = "30"
+frame_time_counter_reset_after_fastforwardingES =====" = "false"
+frame_time_counter_reset_after_load_state = "false"
+frame_time_counter_reset_after_save_state = "false"
+framecount_show = "false"
+frontend_log_level = "1"
+game_specific_options = "true"
+gamemode_enable = "true"
+gamma_correction = "0"
+global_core_options = "true"
+height = 720
+history_list_enable = "true"
+initial_disk_change_enable = "true"
+input_allow_turbo_dpad = "false"
+input_analog_deadzone = "0.000000"
+input_analog_sensitivity = "1.000000"
+input_audio_mute = "f9"
+input_audio_mute_axis = "nul"
+input_audio_mute_btn = "nul"
+input_audio_mute_mbtn = "nul"
+input_auto_game_focus = "0"
+input_auto_mouse_grab = "false"
+input_autodetect_enable = "false"
+input_axis_threshold = "0.500000"
+input_bind_hold = "0"
+input_bind_timeout = "3"
+input_cheat_index_minus = "t"
+input_cheat_index_minus_axis = "nul"
+input_cheat_index_minus_btn = "nul"
+input_cheat_index_minus_mbtn = "nul"
+input_cheat_index_plus = "y"
+input_cheat_index_plus_axis = "nul"
+input_cheat_index_plus_btn = "nul"
+input_cheat_index_plus_mbtn = "nul"
+input_cheat_toggle = "u"
+input_cheat_toggle_axis = "nul"
+input_cheat_toggle_btn = "nul"
+input_cheat_toggle_mbtn = "nul"
+input_close_content = "nul"
+input_close_content_axis = "nul"
+input_close_content_btn = "nul"
+input_close_content_mbtn = "nul"
+input_descriptor_hide_unbound = "false"
+input_descriptor_label_show = "true"
+input_desktop_menu_toggle = "f5"
+input_desktop_menu_toggle_axis = "nul"
+input_desktop_menu_toggle_btn = "nul"
+input_desktop_menu_toggle_mbtn = "nul"
+input_device_p1 = "0"
+input_device_p10 = "0"
+input_device_p11 = "0"
+input_device_p12 = "0"
+input_device_p13 = "0"
+input_device_p14 = "0"
+input_device_p15 = "0"
+input_device_p16 = "0"
+input_device_p2 = "0"
+input_device_p3 = "0"
+input_device_p4 = "0"
+input_device_p5 = "0"
+input_device_p6 = "0"
+input_device_p7 = "0"
+input_device_p8 = "0"
+input_device_p9 = "0"
+input_driver = udev
+input_duty_cycle = "3"
+input_enable_hotkey = "shift"
+input_enable_hotkey_axis = "nul"
+input_enable_hotkey_btn = 10
+input_enable_hotkey_mbtn = "nul"
+input_fps_toggle = "f3"
+inp
+fiut_fps_toggle_axis = "nul"
+input_fps_toggle_btn = "nul"
+input_fps_toggle_mbtn = "nul"
+input_frame_advance = "k"
+input_frame_advance_axis = "nul"
+input_frame_advance_btn = "nul"
+input_frame_advance_mbtn = "nul"
+input_game_focus_toggle = "scroll_lock"
+input_game_focus_toggle_axis = "nul"
+input_game_focus_toggle_btn = "nul"
+input_game_focus_toggle_mbtn = "nul"
+input_grab_mouse_toggle = "f11"
+input_grab_mouse_toggle_axis = "nul"
+input_grab_mouse_toggle_btn = "nul"
+input_grab_mouse_toggle_mbtn = "nul"
+input_halt_replay = "nul"
+input_halt_replay_axis = "nul"
+input_halt_replay_btn = "nul"
+input_halt_replay_mbtn = "nul"
+input_hold_slowmotion = "e"
+input_hold_slowmotion_axis = "nul"
+input_hold_slowmotion_btn = "nul"
+input_hold_slowmotion_mbtn = "nul"
+input_hotkey_block_delay = "5"
+input_hotkey_device_merge = "false"
+input_hotkey_follows_player1 = "false"
+input_joypad_driver = udev
+input_keyboard_layout = ""
+input_libretro_device_p1 = 1
+input_libretro_device_p2 = 1
+input_max_users = 16
+input_netplay_fade_chat_toggle = "nul"
+input_netplay_fade_chat_toggle_axis = "nul"
+input_netplay_fade_chat_toggle_btn = "nul"
+input_netplay_fade_chat_toggle_mbtn = "nul"
+input_netplay_game_watch = "i"
+input_netplay_game_watch_axis = "nul"
+input_netplay_game_watch_btn = "nul"
+input_netplay_game_watch_mbtn = "nul"
+input_netplay_host_toggle = "nul"
+input_netplay_host_toggle_axis = "nul"
+input_netplay_host_toggle_btn = "nul"
+input_netplay_host_toggle_mbtn = "nul"
+input_netplay_ping_toggle = "nul"
+input_netplay_ping_toggle_axis = "nul"
+input_netplay_ping_toggle_btn = "nul"
+input_netplay_ping_toggle_mbtn = "nul"
+input_netplay_player_chat = "tilde"
+input_netplay_player_chat_axis = "nul"
+input_netplay_player_chat_btn = "nul"
+input_netplay_player_chat_mbtn = "nul"
+input_next_replay_checkpoint = "nul"
+input_next_replay_checkpoint_axis = "nul"
+input_next_replay_checkpoint_btn = "nul"
+input_next_replay_checkpoint_mbtn = "nul"
+input_nowinkey_enable = "false"
+input_osk_overlay = ""
+input_osk_overlay_auto_scale = "false"
+input_osk_overlay_opacity = "0.700000"
+input_osk_toggle = "nul"
+input_osk_toggle_axis = "nul"
+input_osk_toggle_btn = "nul"
+input_osk_toggle_mbtn = "nul"
+input_overlay = "~/configs/retroarch/overlay.cfg"
+input_overlay_abxy_diagonal_sensitivity = "50"
+input_overlay_analog_recenter_zone = "0"
+input_overlay_aspect_adjust_landscape = "0.000000"
+input_overlay_aspect_adjust_portrait = "0.000000"
+input_overlay_auto_rotate = "false"
+input_overlay_auto_scale = "false"
+input_overlay_behind_menu = "false"
+input_overlay_dpad_diagonal_sensitivity = "80"
+input_overlay_enable = false
+input_overlay_enable_autopreferred = "true"
+input_overlay_hide_in_menu = false
+input_overlay_hide_when_gamepad_connected = "false"
+input_overlay_lightgun_allow_offscreen = "true"
+input_overlay_lightgun_four_touch_input = "0"
+input_overlay_lightgun_port = "-1"
+input_overlay_lightgun_three_touch_input = "0"
+input_overlay_lightgun_trigger_delay = "1"
+input_overlay_lightgun_trigger_on_touch = "true"
+input_overlay_lightgun_two_touch_input = "0"
+input_overlay_mouse_dtap_msec = "200"
+input_overlay_mouse_dtap_to_drag = "false"
+input_overlay_mouse_hold_msec = "200"
+input_overlay_mouse_hold_to_drag = "true"
+input_overlay_mouse_speed = "1.000000"
+input_overlay_mouse_swipe_threshold = "1.000000"
+input_overlay_next = "nul"
+input_overlay_next_axis = "nul"
+input_overlay_next_btn = "nul"
+input_overlay_next_mbtn = "nul"
+input_overlay_opacity = "1.000000"
+input_overlay_pointer_enable = "false"
+input_overlay_scale = "1.0"
+input_overlay_scale_landscape = "1.000000"
+input_overlay_scale_portrait = "1.000000"
+input_overlay_show_inputs = "2"
+input_overlay_show_inputs_port = "0"
+input_overlay_show_mouse_cursor = true
+input_overlay_x_offset_landscape = "0.000000"
+input_overlay_x_offset_portrait = "0.000000"
+input_overlay_x_separation_landscape = "0.000000"
+input_overlay_x_separation_portrait = "0.000000"
+input_overlay_y_offset_landscape = "0.000000"
+input_overlay_y_offset_portrait = "0.000000"
+input_overlay_y_separation_landscape = "0.000000"
+input_overlay_y_separation_portrait = "0.000000"
+input_pause_toggle = "p"
+input_pause_toggle_axis = "nul"
+input_pause_toggle_btn = "nul"
+input_pause_toggle_mbtn = "nul"
+input_play_replay = "nul"
+input_play_replay_axis = "nul"
+input_play_replay_btn = "nul"
+input_play_replay_mbtn = "nul"
+input_poll_type_behavior = "2"
+input_preempt_toggle = "nul"
+input_preempt_toggle_axis = "nul"
+input_preempt_toggle_btn = "nul"
+input_preempt_toggle_mbtn = "nul"
+input_prev_replay_checkpoint = "nul"
+input_prev_replay_checkpoint_axis = "nul"
+input_prev_replay_checkpoint_btn = "nul"
+input_prev_replay_checkpoint_mbtn = "nul"
+input_quit_gamepad_combo = "0"
+input_record_replay = "nul"
+input_record_replay_axis = "nul"
+input_record_replay_btn = "nul"
+input_record_replay_mbtn = "nul"
+input_recording_toggle = "nul"
+input_recording_toggle_axis = "nul"
+input_recording_toggle_btn = "nul"
+input_recording_toggle_mbtn = "nul"
+input_remap_binds_enable = "true"
+input_remap_sort_by_controller_enable = "false"
+input_remapping_directory = "~/configs/retroarch/config/remaps"
+input_replay_slot_decrease = "nul"
+input_replay_slot_decrease_axis = "nul"
+input_replay_slot_decrease_btn = "nul"
+input_replay_slot_decrease_mbtn = "nul"
+input_replay_slot_increase = "nul"
+input_replay_slot_increase_axis = "nul"
+input_replay_slot_increase_btn = "nul"
+input_replay_slot_increase_mbtn = "nul"
+input_rumble_gain =
+input_runahead_toggle = "nul"nd /userdata/bios -maxdep
+input_runahead_toggle_axis = "nul"
+input_runahead_toggle_btn = "nul"
+input_runahead_toggle_mbtn = "nul"
+input_save_replay_checkpoint = "nul"
+input_save_replay_checkpoint_axis = "nul"
+input_save_replay_checkpoint_btn = "nul"
+input_save_replay_checkpoint_mbtn = "nul"
+input_sensor_accelerometer_sensitivity = "1.000000"
+input_sensor_gyroscope_sensitivity = "1.000000"
+input_sensors_enable = "true"
+input_shader_hold = "nul"
+input_shader_hold_axis = "nul"
+input_shader_hold_btn = "nul"
+input_shader_hold_mbtn = "nul"
+input_shader_toggle = "comma"
+input_shader_toggle_axis = "nul"
+input_shader_toggle_btn = "nul"
+input_shader_toggle_mbtn = "nul"
+input_streaming_toggle = "nul"
+input_streaming_toggle_axis = "nul"
+input_streaming_toggle_btn = "nul"
+input_streaming_toggle_mbtn = "nul"
+input_toggle_fast_forward = "space"
+input_toggle_fast_forward_axis = "nul"
+input_toggle_fast_forward_btn = "nul"
+input_toggle_fast_forward_mbtn = "nul"
+input_toggle_fullscreen = "f"
+input_toggle_fullscreen_axis = "nul"
+input_toggle_fullscreen_btn = "nul"
+input_toggle_fullscreen_mbtn = "nul"
+input_toggle_slowmotion = "nul"
+input_toggle_slowmotion_axis = "nul"
+input_toggle_slowmotion_btn = "nul"
+input_toggle_slowmotion_mbtn = "nul"
+input_toggle_statistics = "nul"
+input_toggle_statistics_axis = "nul"
+input_toggle_statistics_btn = "nul"
+input_toggle_statistics_mbtn = "nul"
+input_toggle_vrr_runloop = "nul"
+input_toggle_vrr_runloop_axis = "nul"
+input_toggle_vrr_runloop_btn = "nul"
+input_toggle_vrr_runloop_mbtn = "nul"
+input_touch_scale = "1"
+input_turbo_allow_dpad = "false"
+input_turbo_bind = "-1"
+input_turbo_button = "0"
+input_turbo_default_button = "0"
+input_turbo_duty_cycle = "0"
+input_turbo_enable = "true"
+input_turbo_fire_toggle = "nul"
+input_turbo_fire_toggle_axis = "nul"
+input_turbo_fire_toggle_btn = "nul"
+input_turbo_fire_toggle_mbtn = "nul"
+input_turbo_mode = "0"
+input_turbo_period = "6"
+input_volume_down = "subtract"
+input_volume_down_axis = "nul"
+input_volume_down_btn = "nul"
+input_volume_down_mbtn = "nul"
+input_volume_up = "add"
+input_volume_up_axis = "nul"
+input_volume_up_btn = "nul"
+input_volume_up_mbtn = "nul"
+joypad_autoconfig_dir = "/userdata/system/configs/retroarch/inputs/"
+keyboard_gamepad_enable = "true"
+keyboard_gamepad_mapping_type = "1"
+kiosk_mode_enable = "false"
+kiosk_mode_password = ""
+led_driver = "null"
+libretro_directory = /usr/lib/libretro
+libretro_info_path = /usr/share/libretro/info
+libretro_log_level = "1"
+load_dummy_on_core_shutdown = "false"
+location_allow = "false"
+location_driver = "null"
+log_dir = "~/configs/retroarch/logs"
+log_to_file = "false"
+log_to_file_timestamp = "false"
+materialui_auto_rotate_nav_bar = "true"
+materialui_dual_thumbnail_list_view_enable = "true"
+materialui_icons_enable = "true"
+materialui_landscape_layout_optimization = "1"
+materialui_menu_color_theme = "9"
+materialui_menu_transition_animation = "0"
+materialui_playlist_icons_enable = "true"
+materialui_show_nav_bar = "true"
+materialui_switch_icons = "true"
+materialui_thumbnail_background_enable = "true"
+materialui_thumbnail_view_landscape = "2"
+materialui_thumbnail_view_portrait = "1"
+memory_show = "false"
+memory_update_interval = "256"
+menu_allow_tabs_back = "true"
+menu_battery_level_enable = false
+menu_core_enable = "true"
+menu_disable_info_button = "false"
+menu_disable_left_analog = "false"
+menu_disable_right_analog = "false"
+menu_disable_search_button = "false"
+menu_driver = rgui
+menu_dynamic_wallpaper_enable = "true"
+menu_enable_widgets = "true"
+menu_font_color_blue = "255"
+menu_font_color_green = "255"
+menu_font_color_red = "255"
+menu_footer_opacity = "1.000000"
+menu_framebuffer_opacity = "0.900000"
+menu_header_opacity = "1.000000"
+menu_horizontal_animation = "true"
+menu_icon_thumbnails = "0"
+menu_ignore_missing_assets = "false"
+menu_insert_disk_resume = "true"
+menu_left_thumbnails = "0"
+menu_linear_filter = "false"
+menu_mouse_enable = "true"
+menu_navigation_browser_filter_supported_extensions_enable = "true"
+menu_navigation_wraparound_enable = "true"
+menu_pause_libretro = "true"
+menu_pointer_enable = "false"
+menu_remember_selection = "1"
+menu_rgui_full_width_layout = "true"
+menu_rgui_shadows = "false"
+menu_rgui_transparency = "true"
+menu_savestate_resume = "true"
+menu_scale_factor = 1.500000
+menu_screensaver_animation = "0"
+menu_screensaver_animation_speed = "1.000000"
+menu_screensaver_timeout = "0"
+menu_scroll_delay = "256"
+menu_scroll_fast = "false"
+menu_shader_pipeline = "2"
+menu_show_advanced_settings = "true"
+menu_show_configurations = "true"
+menu_show_core_updater = "false"
+menu_show_help = "true"
+menu_show_information = "true"
+menu_show_latency = "true"
+menu_show_load_content = "false"
+menu_show_load_content_animation = false
+menu_show_load_core = "false"
+menu_show_online_updater = "false"
+menu_show_overlays = "true"
+menu_show_quit_retroarch = "true"
+menu_show_reboot = "true"
+menu_show_restart_retroarch = false
+menu_show_rewind = "true"
+menu_show_shutdown = "true"
+menu_show_sublabels = "true"
+menu_singleclick_playlists = "false"
+menu_startup_page = "0"
+menu_swap_ok_cancel_buttons = "false"
+menu_swap_scroll_buttons = "false"
+menu_throttle_framerate = "true"
+menu_thumbnail_background_enable = "false"
+menu_thumbnail_upscale_threshold = "0"
+menu_thumbnails = "3"
+menu_ticker_smooth = "true"
+menu_ticker_speed = "2.000000"
+menu_ticker_type = "1"
+menu_timedate_date_separator = "0"
+menu_timedate_enable = "true"
+menu_timedate_style = "11"
+menu_unified_controls = "false"
+menu_use_preferred_system_color_theme = "false"
+menu_wallpaper = ""
+menu_wallpaper_opacity = "0.900000"
+menu_widget_scale_auto = "true"
+menu_widget_scale_factor = "1.000000"
+menu_widget_scale_factor_windowed = "1.000000"
+menu_xmb_animation_horizontal_highlight = "0"
+menu_xmb_animation_move_up_down = "0"
+menu_xmb_animation_opening_main_menu = "0"
+menu_xmb_show_title_header = "true"
+menu_xmb_thumbnail_scale_factor = "100"
+menu_xmb_title_margin = "5"
+menu_xmb_title_margin_horizontal_offset = "0"
+menu_xmb_vertical_fade_factor = "100"
+microphone_block_frames = "0"
+microphone_device = ""
+microphone_driver = "alsathread"
+microphone_enable = "true"
+microphone_latency = "64"
+microphone_rate = "48000"
+microphone_resampler = "sinc"
+microphone_resampler_quality = "3"
+midi_driver = "alsa"
+midi_input = "OFF"
+midi_output = "OFF"
+midi_volume = "100"
+netplay_allow_pausing = "false"
+netplay_allow_slaves = "true"
+netplay_chat_color_msg = "16777215"
+netplay_chat_color_name = "32768"
+netplay_check_frames = "600"
+netplay_custom_mitm_server = ""
+netplay_fade_chat = "true"
+netplay_input_latency_frames_min = "0"
+netplay_input_latency_frames_range = "0"
+netplay_ip_address = ""
+netplay_ip_port = "55435"
+netplay_max_connections = "3"
+netplay_max_ping = "0"
+netplay_mitm_server = "nyc"
+netplay_nat_traversal = "true"
+netplay_nickname = "manuel"
+netplay_password = ""
+netplay_ping_show = "false"
+netplay_public_announce = "true"
+netplay_request_device_p1 = "false"
+netplay_request_device_p10 = "false"
+netplay_request_device_p11 = "false"
+netplay_request_device_p12 = "false"
+netplay_request_device_p13 = "false"
+netplay_request_device_p14 = "false"
+netplay_request_device_p15 = "false"
+netplay_request_device_p16 = "false"
+netplay_request_device_p2 = "false"
+netplay_request_device_p3 = "false"
+netplay_request_device_p4 = "false"
+netplay_request_device_p5 = "false"
+netplay_request_device_p6 = "false"
+netplay_request_device_p7 = "false"
+netplay_request_device_p8 = "false"
+netplay_request_device_p9 = "false"
+netplay_require_slaves = "false"
+netplay_share_analog = "0"
+netplay_share_digital = "0"
+netplay_show_only_connectable = "true"
+netplay_show_only_installed_cores = "false"
+netplay_show_passworded = "true"
+netplay_spectate_password = ""
+netplay_start_as_spectator = "false"
+netplay_use_mitm_server = "false"
+network_cmd_enable = "false"
+network_cmd_port = "55355"
+network_on_demand_thumbnails = "false"
+network_remote_base_port = "55400"
+network_remote_enable = "false"
+network_remote_enable_user_p1 = "false"
+network_remote_enable_user_p10 = "false"
+network_remote_enable_user_p11 = "false"
+network_remote_enable_user_p12 = "false"
+network_remote_enable_user_p13 = "false"
+network_remote_enable_user_p14 = "false"
+network_remote_enable_user_p15 = "false"
+network_remote_enable_user_p16 = "false"
+network_remote_enable_user_p2 = "false"
+network_remote_enable_user_p3 = "false"
+network_remote_enable_user_p4 = "false"
+network_remote_enable_user_p5 = "false"
+network_remote_enable_user_p6 = "false"
+network_remote_enable_user_p7 = "false"
+network_remote_enable_user_p8 = "false"
+network_remote_enable_user_p9 = "false"
+notification_show_autoconfig = "true"
+notification_show_autoconfig_fails = "true"
+notification_show_cheats_applied = "true"
+notification_show_config_override_load = "true"
+notification_show_disk_control = "true"
+notification_show_fast_forward = "true"
+notification_show_netplay_extra = "false"
+notification_show_patch_applied = "true"
+notification_show_refresh_rate = "true"
+notification_show_remap_load = "false"
+notification_show_save_state = "true"
+notification_show_screenshot = "true"
+notification_show_screenshot_duration = "0"
+notification_show_screenshot_flash = "0"
+notification_show_set_initial_disk = "true"
+notification_show_when_menu_is_alive = "false"
+osk_overlay_directory = "~/configs/retroarch/overlays/keyboards"
+overlay_directory = "~/configs/retroarch/overlays"
+ozone_collapse_sidebar = "false"
+ozone_font = ""
+ozone_font_scale = 1
+ozone_font_scale_factor_footer = "1.000000"
+ozone_font_scale_factor_global = 1.200000
+ozone_font_scale_factor_label = "1.000000"
+ozone_font_scale_factor_sidebar = "1.000000"
+ozone_font_scale_factor_sublabel = "1.000000"
+ozone_font_scale_factor_time = "1.000000"
+ozone_font_scale_factor_title = "1.000000"
+ozone_header_separator = "1"
+ozone_menu_color_theme = "1"
+ozone_padding_factor = "1.000000"
+ozone_scroll_content_metadata = "false"
+ozone_sort_after_truncate_playlist_name = "false"
+ozone_thumbnail_scale_factor = "1.000000"
+ozone_truncate_playlist_name = "true"
+pause_nonactive = false
+pause_on_disconnect = "false"
+perfcnt_enable = "false"
+playlist_allow_non_png = "false"
+playlist_compression = "false"
+playlist_directory = "~/configs/retroarch/playlists"
+playlist_entry_remove_enable = "1"
+playlist_entry_rename = "true"
+playlist_fuzzy_archive_match = "false"
+playlist_portable_paths = "false"
+playlist_show_entry_idx = "true"
+playlist_show_history_icons = "1"
+playlist_show_inline_core_name = "0"
+playlist_show_sublabels = "true"
+playlist_sort_alphabetical = "true"
+playlist_sublabel_last_played_style = "1"
+playlist_sublabel_runtime_type = "0"
+playlist_use_filename = "false"
+playlist_use_old_format = "false"
+preemptive_frames_enable = false
+preemptive_frames_hide_warnings = "false"
+quick_menu_show_add_to_favorites = "true"
+quick_menu_show_add_to_playlist = "false"
+quick_menu_show_cheats = "true"
+quick_menu_show_close_content = "true"
+quick_menu_show_controls = "true"
+quick_menu_show_core_options_flush = "false"
+quick_menu_show_download_thumbnails = "true"
+quick_menu_show_information = "true"
+quick_menu_show_options = "true"
+quick_menu_show_replay = "false"
+quick_menu_show_reset_core_association = "true"
+quick_menu_show_restart_content = "true"
+quick_menu_show_resume_content = "true"
+quick_menu_show_save_content_dir_overrides = "true"
+quick_menu_show_save_core_overrides = "true"
+quick_menu_show_save_game_overrides = "true"
+quick_menu_show_save_load_state = "true"
+quick_menu_show_savestate_submenu = "true"
+quick_menu_show_set_core_association = "true"
+quick_menu_show_shaders = "true"
+quick_menu_show_start_recording = "true"
+quick_menu_show_start_streaming = "true"
+quick_menu_show_take_screenshot = "true"
+quick_menu_show_undo_save_load_state = "true"
+quit_on_close_content = "0"
+quit_press_twice = false
+record_driver = "ffmpeg"
+recording_config_directory = "~/configs/retroarch/records_config"
+recording_output_directory = "/userdata/screenshots/"
+remap_save_on_exit = "true"
+replay_auto_index = "true"
+replay_checkpoint_deserialize = "true"
+replay_checkpoint_interval = "0"
+replay_max_keep = "0"
+replay_slot = "0"
+rewind_buffer_size = "20971520"
+rewind_buffer_size_step = "10"
+rewind_enable = false
+rewind_granularity = "1"
+rgui_aspect_ratio = "0"
+rgui_aspect_ratio_lock = "0"
+rgui_background_filler_thickness_enable = "true"
+rgui_border_filler_enable = "true"
+rgui_border_filler_thickness_enable = "true"
+rgui_browser_directory = "default"
+rgui_config_directory = "~/configs/retroarch/config"
+rgui_extended_ascii = "true"
+rgui_inline_thumbnails = "false"
+rgui_internal_upscale_level = "0"
+rgui_menu_color_theme = "4"
+rgui_menu_theme_preset = ""
+rgui_particle_effect = "0"
+rgui_particle_effect_screensaver = "true"
+rgui_particle_effect_speed = "1.000000"
+rgui_show_start_screen = "false"
+rgui_swap_thumbnails = "false"
+rgui_switch_icons = "true"
+rgui_thumbnail_delay = "0"
+rgui_thumbnail_downscaler = "0"
+run_ahead_enabled = false
+run_ahead_frames = 0
+run_ahead_hide_warnings = "false"
+run_ahead_secondary_instance = false
+runtime_log_directory = "default"
+save_file_compression = "false"
+savefile_directory = /userdata/saves/dreamcast
+savefiles_in_content_dir = "false"
+savestate_auto_index = true
+savestate_auto_load = false
+savestate_auto_save = false
+savestate_directory = /userdata/saves/dreamcast
+savestate_file_compression = "true"
+savestate_max_keep = 0
+savestate_thumbnail_enable = "true"
+savestates_in_content_dir = "false"
+scan_serial_and_crc = "false"
+scan_without_core_match = "false"
+screen_brightness = "100"
+screen_orientation = "0"
+screenshot_directory = "/userdata/screenshots/"
+screenshots_in_content_dir = "false"
+settings_show_accessibility = "true"
+settings_show_achievements = "true"
+settings_show_ai_service = "true"
+settings_show_audio = "true"
+settings_show_configuration = "true"
+settings_show_core = "true"
+settings_show_directory = "true"
+settings_show_drivers = "true"
+settings_show_file_browser = "true"
+settings_show_frame_throttle = "true"
+settings_show_input = "true"
+settings_show_latency = "true"
+settings_show_logging = "true"
+settings_show_network = "true"
+settings_show_onscreen_display = "true"
+settings_show_playlists = "true"
+settings_show_power_management = "true"
+settings_show_recording = "true"
+settings_show_saving = "true"
+settings_show_user = "true"
+settings_show_user_interface = "true"
+settings_show_video = "true"
+show_hidden_files = "false"
+slowmotion_ratio = "3.000000"
+soft_filter_enable = "false"
+soft_filter_index = "0"
+sort_savefiles_by_content_enable = "false"
+sort_savefiles_enable = false
+sort_savestates_by_content_enable = "false"
+sort_savestates_enable = false
+sort_screenshots_by_content_enable = "false"
+state_slot = 0
+statistics_show = "false"
+stdin_cmd_enable = "false"
+streaming_mode = "0"
+suspend_screensaver_enable = "true"
+sustained_performance_mode = "false"
+system_directory = "/userdata/bios/"
+systemfiles_in_content_dir = "false"
+test_input_file_general = ""
+test_input_file_joypad = ""
+threaded_data_runloop_enable = "true"
+thumbnails_directory = "~/configs/retroarch/thumbnails"
+twitch_stream_key = ""
+ui_companion_enable = "false"
+ui_companion_start_on_boot = "true"
+ui_companion_toggle = "false"
+ui_menubar_enable = "true"
+use_last_start_directory = "false"
+user_language = "3"
+vibrate_on_keypress = "false"
+video_adaptive_vsync = "false"
+video_allow_rotate = true
+video_aspect_ratio = "1.333300"
+video_aspect_ratio_auto = false
+video_autoswitch_pal_threshold = "54.500000"
+video_autoswitch_refresh_rate = "0"
+video_bfi_dark_frames = "1"
+video_black_frame_insertion = false
+video_context_driver = ""
+video_crop_overscan = "true"
+video_ctx_scaling = "false"
+video_disable_composition = "false"
+video_driver = "gl"
+video_filter = ""
+video_filter_dir = "/usr/share/video_filters"
+video_font_enable = "true"
+video_font_path = "/usr/share/fonts/dejavu/DejaVuSansMono.ttf"
+video_font_size = "32.000000"
+video_force_aspect = "true"
+video_force_srgb_disable = "false"
+video_frame_delay = "0"
+video_frame_delay_auto = false
+video_frame_rest = "false"
+video_fullscreen = true
+video_fullscreen_x = 1280
+video_fullscreen_y = 720
+video_gpu_record = "false"
+video_gpu_screenshot = "true"
+video_hard_sync = false
+video_hard_sync_frames = "0"
+video_hdr_display_contrast = "5.000000"
+video_hdr_enable = "false"
+video_hdr_expand_gamut = "true"
+video_hdr_max_nits = "1000.000000"
+video_hdr_paper_white_nits = "200.000000"
+video_max_frame_latency = "1"
+video_max_swapchain_images = "3"
+video_message_color = "ffff00"
+video_message_pos_x = 0.05
+video_message_pos_y = 0.05
+video_monitor_index = "0"
+video_msg_bgcolor_blue = "0"
+video_msg_bgcolor_enable = "false"
+video_msg_bgcolor_green = "0"
+video_msg_bgcolor_opacity = "1.000000"
+video_msg_bgcolor_red = "0"
+video_notch_write_over_enable = "false"
+video_post_filter_record = "false"
+video_record_config = ""
+video_record_quality = "2"
+video_record_scale_factor = "1"
+video_record_threads = "2"
+video_refresh_rate = "60.000000"
+video_rotation = 0
+video_scale = "3"
+video_scale_integer = false
+video_scale_integer_axis = 0
+video_scale_integer_overscale = "false"
+video_scale_integer_scaling = 0
+video_scan_subframes = "false"
+video_shader_delay = "0"
+video_shader_dir = "/usr/share/knulli/shaders/"
+video_shader_enable = true
+video_shader_preset_save_reference_enable = "true"
+video_shader_remember_last_dir = "false"
+video_shader_subframes = "1"
+video_shader_watch_files = "false"
+video_shared_context = "false"
+video_smooth = true
+video_stream_config = ""
+video_stream_port = "56400"
+video_stream_quality = "11"
+video_stream_scale_factor = "1"
+video_stream_url = ""
+video_swap_interval = "1"
+video_threaded = true
+video_viewport_bias_x = 0.5
+video_viewport_bias_y = 0.5
+video_vsync = true
+video_waitable_swapchains = "true"
+video_window_auto_height_max = "1080"
+video_window_auto_width_max = "1920"
+video_window_custom_size_enable = "false"
+video_window_opacity = "100"
+video_window_save_positions = "false"
+video_window_show_decorations = "true"
+video_windowed_fullscreen = "true"
+video_windowed_position_height = "720"
+video_windowed_position_width = "1280"
+video_windowed_position_x = "0"
+video_windowed_position_y = "0"
+vrr_runloop_enable = false
+webdav_password = ""
+webdav_url = ""
+webdav_username = ""
+width = 1280
+wifi_driver = "null"
+wifi_enabled = "true"
+xmb_alpha_factor = "90"
+xmb_font = ""
+xmb_layout = "0"
+xmb_menu_color_theme = "4"
+xmb_shadows_enable = "true"
+xmb_switch_icons = "true"
+xmb_theme = "0"
+xmb_vertical_thumbnails = "false"
+youtube_stream_key = ""
+input_menu_toggle = "f1"
+input_exit_emulator = "escape"
+input_save_state = "f3"
+input_load_state = "f4"
+input_state_slot_decrease = "f5"
+input_state_slot_increase = "f6"
+input_player1_select = "f12"
+input_player1_a_btn = 1
+input_player1_b_btn = 0
+input_player1_x_btn = 2
+input_player1_y_btn = 3
+input_player1_l_btn = 4
+input_player1_r_btn = 5
+input_player1_l2_axis = +2
+input_player1_r2_axis = +5
+input_player1_l3_btn = 11
+input_player1_r3_btn = 12
+input_player1_start_btn = 9
+input_player1_select_btn = 8
+input_player1_gun_aux_a_btn = 1
+input_player1_gun_aux_b_btn = 0
+input_player1_gun_aux_c_btn = 3
+input_player1_gun_offscreen_shot_btn = 4
+input_player1_gun_trigger_btn = 5
+input_player1_gun_start_btn = 9
+input_player1_gun_select_btn = 8
+input_player1_up_btn = h0up
+input_player1_gun_dpad_up_btn = h0up
+input_player1_down_btn = h0down
+input_player1_gun_dpad_down_btn = h0down
+input_player1_left_btn = h0left
+input_player1_gun_dpad_left_btn = h0left
+input_player1_right_btn = h0right
+input_player1_gun_dpad_right_btn = h0right
+input_player1_l_y_minus_axis = -1
+input_player1_l_y_plus_axis = +1
+input_player1_l_x_minus_axis = -0
+input_player1_l_x_plus_axis = +0
+input_player1_r_y_minus_axis = -4
+input_player1_r_y_plus_axis = +4
+input_player1_r_x_minus_axis = -3
+input_player1_r_x_plus_axis = +3
+input_load_state_btn = 2
+input_save_state_btn = 3
+input_reset_btn = 1
+input_exit_emulator_btn = 9
+input_state_slot_increase_btn = h0up
+input_state_slot_decrease_btn = h0down
+input_rewind_btn = h0left
+input_hold_fast_forward_btn = h0right
+input_screenshot_btn = 4
+input_ai_service_btn = 5
+input_shader_prev_axis = +2
+input_shader_next_axis = +5
+input_menu_toggle_btn = 0
+input_player1_joypad_index = 2
+input_player1_analog_dpad_mode = 0
+input_player2_a_btn = 2
+input_player2_b_btn = 1
+input_player2_x_btn = 4
+input_player2_y_btn = 3
+input_player2_l_btn = 5
+input_player2_r_btn = 6
+input_player2_l2_axis = +2
+input_player2_r2_axis = +5
+input_player2_l3_btn = 9
+input_player2_r3_btn = 10
+input_player2_start_btn = 8
+input_player2_select_btn = 7
+input_player2_gun_aux_a_btn = 2
+input_player2_gun_aux_b_btn = 1
+input_player2_gun_aux_c_btn = 3
+input_player2_gun_offscreen_shot_btn = 5
+input_player2_gun_trigger_btn = 6
+input_player2_gun_start_btn = 8
+input_player2_gun_select_btn = 7
+input_player2_up_btn = h0up
+input_player2_gun_dpad_up_btn = h0up
+input_player2_down_btn = h0down
+input_player2_gun_dpad_down_btn = h0down
+input_player2_left_btn = h0left
+input_player2_gun_dpad_left_btn = h0left
+input_player2_right_btn = h0right
+input_player2_gun_dpad_right_btn = h0right
+input_player2_l_y_minus_axis = -1
+input_player2_l_y_plus_axis = +1
+input_player2_l_x_minus_axis = -0
+input_player2_l_x_plus_axis = +0
+input_player2_r_y_minus_axis = -4
+input_player2_r_y_plus_axis = +4
+input_player2_r_x_minus_axis = -3
+input_player2_r_x_plus_axis = +3
+input_player2_joypad_index = 1
+input_player2_analog_dpad_mode = 0
+input_player3_a_btn = 3
+input_player3_b_btn = 4
+input_player3_x_btn = 6
+input_player3_y_btn = 5
+input_player3_l_btn = 7
+input_player3_r_btn = 8
+input_player3_l2_btn = 13
+input_player3_r2_btn = 14
+input_player3_l3_btn = 12
+input_player3_r3_btn = 15
+input_player3_start_btn = 10
+input_player3_select_btn = 9
+input_player3_gun_aux_a_btn = 3
+input_player3_gun_aux_b_btn = 4
+input_player3_gun_aux_c_btn = 5
+input_player3_gun_offscreen_shot_btn = 7
+input_player3_gun_trigger_btn = 8
+input_player3_gun_start_btn = 10
+input_player3_gun_select_btn = 9
+input_player3_up_btn = h0up
+input_player3_gun_dpad_up_btn = h0up
+input_player3_down_btn = h0down
+input_player3_gun_dpad_down_btn = h0down
+input_player3_left_btn = h0left
+input_player3_gun_dpad_left_btn = h0left
+input_player3_right_btn = h0right
+input_player3_gun_dpad_right_btn = h0right
+input_player3_l_y_minus_axis = -1
+input_player3_l_y_plus_axis = +1
+input_player3_l_x_minus_axis = -0
+input_player3_l_x_plus_axis = +0
+input_player3_r_y_minus_axis = -3
+input_player3_r_y_plus_axis = +3
+input_player3_r_x_minus_axis = -2
+input_player3_r_x_plus_axis = +2
+input_player3_joypad_index = 0
+input_player3_analog_dpad_mode = 0
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== OPCIONES DE LOS CORES ====="
+===== OPCIONES DE LOS CORES =====
+[root@KNULLI_MANUEL /userdata/system]# cat /userdata/system/configs/retroarch/cores/retroarch-core-options.cfg
+fake08_crop_h_left = "0"
+fake08_crop_h_right = "0"
+fake08_crop_v_bottom = "0"
+fake08_crop_v_top = "0"
+fake08_video_scale = "1x"
+fbneo-allow-depth-32 = "enabled"
+fbneo-allow-patched-romsets = "disabled"
+fbneo-analog-speed = "100%"
+fbneo-cpu-speed-adjust = "100%"
+fbneo-diagnostic-input = "Start + L + R"
+fbneo-dipswitch-3wonders-2C_to_Start,_1_to_Cont = "Off"
+fbneo-dipswitch-3wonders-Action_Game_Level = "Normal"
+fbneo-dipswitch-3wonders-Action_Lives = "2"
+fbneo-dipswitch-3wonders-Allow_Continue = "On"
+fbneo-dipswitch-3wonders-Coin_A = "1 Coin  1 Credit"
+fbneo-dipswitch-3wonders-Coin_B = "1 Coin  1 Credit"
+fbneo-dipswitch-3wonders-Controls = "Joystick"
+fbneo-dipswitch-3wonders-CPS1_Backdrop_(fake) = "Always Black"
+fbneo-dipswitch-3wonders-Demo_Sound = "On"
+fbneo-dipswitch-3wonders-Flip_Screen = "Off"
+fbneo-dipswitch-3wonders-Freeze = "Off"
+fbneo-dipswitch-3wonders-Game_Mode = "Game"
+fbneo-dipswitch-3wonders-Puzzle_Game_Level = "Normal"
+fbneo-dipswitch-3wonders-Puzzle_Lives = "3"
+fbneo-dipswitch-3wonders-Shooting_Game_Level = "Normal"
+fbneo-dipswitch-3wonders-Shooting_Lives = "3"
+fbneo-dipswitch-sfiii3-Controls = "Joystick"
+fbneo-dipswitch-sfiii3-Less_sprite_lag = "No"
+fbneo-dipswitch-sfiii3-Region = "Euro"
+fbneo-dipswitch-wof-Controls = "Joystick"
+fbneo-dipswitch-wof-Freeze = "On"
+fbneo-fixed-frameskip = "0"
+fbneo-fm-interpolation = "4-point 3rd order"
+fbneo-force-60hz = "disabled"
+fbneo-frameskip = "0"
+fbneo-frameskip-manual-threshold = "33"
+fbneo-frameskip-type = "disabled"
+fbneo-hiscores = "enabled"
+fbneo-lightgun-crosshair-emulation = "hide with lightgun device"
+fbneo-lightgun-hide-crosshair = "enabled"
+fbneo-lowpass-filter = "disabled"
+fbneo-sample-interpolation = "4-point 3rd order"
+fbneo-samplerate = "48000"
+fbneo-socd = "3"
+fbneo-vertical-mode = "disabled"
+fceumm_apu_1 = "enabled"
+fceumm_apu_2 = "enabled"
+fceumm_apu_3 = "enabled"
+fceumm_apu_4 = "enabled"
+fceumm_apu_5 = "enabled"
+fceumm_arkanoid_mode = "mouse"
+fceumm_aspect = "8:7 PAR"
+fceumm_game_genie = "disabled"
+fceumm_mouse_sensitivity = "100"
+fceumm_nospritelimit = "enabled"
+fceumm_ntsc_filter = "disabled"
+fceumm_overclocking = "disabled"
+fceumm_overscan_h_left = "0"
+fceumm_overscan_h_right = "0"
+fceumm_overscan_v_bottom = "8"
+fceumm_overscan_v_top = "8"
+fceumm_palette = "default"
+fceumm_ramstate = "fill $ff"
+fceumm_region = "Auto"
+fceumm_show_adv_sound_options = "disabled"
+fceumm_show_adv_system_options = "disabled"
+fceumm_show_crosshair = "enabled"
+fceumm_sndlowpass = "disabled"
+fceumm_sndquality = "Low"
+fceumm_sndstereodelay = "disabled"
+fceumm_sndvolume = "7"
+fceumm_swapduty = "disabled"
+fceumm_turbo_delay = "3"
+fceumm_turbo_enable = "None"
+fceumm_up_down_allowed = "disabled"
+fceumm_zapper_mode = "mouse"
+fceumm_zapper_sensor = "enabled"
+fceumm_zapper_tolerance = "6"
+fceumm_zapper_trigger = "enabled"
+gambatte_audio_resampler = "sinc"
+gambatte_dark_filter_level = "0"
+gambatte_gb_bootloader = "enabled"
+gambatte_gb_colorization = "internal"
+gambatte_gb_hwmode = "Auto"
+gambatte_gb_internal_palette = "GB - DMG"
+gambatte_gb_link_mode = "Not Connected"
+gambatte_gb_link_network_port = "56400"
+gambatte_gb_link_network_server_ip_1 = "0"
+gambatte_gb_link_network_server_ip_10 = "0"
+gambatte_gb_link_network_server_ip_11 = "0"
+gambatte_gb_link_network_server_ip_12 = "0"
+gambatte_gb_link_network_server_ip_2 = "0"
+gambatte_gb_link_network_server_ip_3 = "0"
+gambatte_gb_link_network_server_ip_4 = "0"
+gambatte_gb_link_network_server_ip_5 = "0"
+gambatte_gb_link_network_server_ip_6 = "0"
+gambatte_gb_link_network_server_ip_7 = "0"
+gambatte_gb_link_network_server_ip_8 = "0"
+gambatte_gb_link_network_server_ip_9 = "0"
+gambatte_gb_palette_pixelshift_1 = "PixelShift 01 - Arctic Green"
+gambatte_gb_palette_twb64_1 = "TWB64 001 - Aqours Blue"
+gambatte_gb_palette_twb64_2 = "TWB64 101 - 765PRO Pink"
+gambatte_gb_palette_twb64_3 = "TWB64 201 - DMG-GOLD"
+gambatte_gbc_color_correction = "disabled"
+gambatte_gbc_color_correction_mode = "accurate"
+gambatte_gbc_frontlight_position = "central"
+gambatte_mix_frames = "lcd_ghosting_fast"
+gambatte_rumble_level = "10"
+gambatte_show_gb_link_settings = "disabled"
+gambatte_turbo_period = "4"
+gambatte_up_down_allowed = "disabled"
+genesis_plus_gx_add_on = "auto"
+genesis_plus_gx_addr_error = "enabled"
+genesis_plus_gx_aspect_ratio = "auto"
+genesis_plus_gx_audio_filter = "disabled"
+genesis_plus_gx_bios = "disabled"
+genesis_plus_gx_blargg_ntsc_filter = "disabled"
+genesis_plus_gx_bram = "per game"
+genesis_plus_gx_cart_bram = "per cart"
+genesis_plus_gx_cd_latency = "enabled"
+genesis_plus_gx_cdda_volume = "100"
+genesis_plus_gx_enhanced_vscroll = "disabled"
+genesis_plus_gx_enhanced_vscroll_limit = "8"
+genesis_plus_gx_fm_preamp = "100"
+genesis_plus_gx_force_dtack = "enabled"
+genesis_plus_gx_frameskip = "disabled"
+genesis_plus_gx_frameskip_threshold = "33"
+genesis_plus_gx_gg_extra = "disabled"
+genesis_plus_gx_gun_cursor = "enabled"
+genesis_plus_gx_gun_input = "lightgun"
+genesis_plus_gx_invert_mouse = "disabled"
+genesis_plus_gx_lcd_filter = "disabled"
+genesis_plus_gx_left_border = "disabled"
+genesis_plus_gx_lock_on = "disabled"
+genesis_plus_gx_lowpass_range = "60"
+genesis_plus_gx_no_sprite_limit = "disabled"
+genesis_plus_gx_overclock = "100%"
+genesis_plus_gx_overscan = "disabled"
+genesis_plus_gx_pcm_volume = "100"
+genesis_plus_gx_psg_preamp = "150"
+genesis_plus_gx_region_detect = "auto"
+genesis_plus_gx_render = "single field"
+genesis_plus_gx_sound_output = "stereo"
+genesis_plus_gx_system_bram = "per bios"
+genesis_plus_gx_system_hw = "auto"
+genesis_plus_gx_ym2413 = "auto"
+genesis_plus_gx_ym2413_core = "mame"
+genesis_plus_gx_ym2612 = "mame (ym2612)"
+genesis_plus_region_detect = "auto"
+gpsp_bios = "auto"
+gpsp_boot_mode = "game"
+gpsp_color_correction = "disabled"
+gpsp_drc = "enabled"
+gpsp_frame_mixing = "enabled"
+gpsp_frameskip = "disabled"
+gpsp_frameskip_interval = "1"
+gpsp_frameskip_threshold = "33"
+gpsp_rtc = "auto"
+gpsp_rumble = "auto"
+gpsp_serial = "rfu"
+gpsp_sprlim = "disabled"
+gpsp_turbo_period = "4"
+mgba_allow_opposing_directions = "no"
+mgba_audio_low_pass_filter = "disabled"
+mgba_audio_low_pass_range = "60"
+mgba_force_gbp = "OFF"
+mgba_frameskip = "0"
+mgba_gb_colors = "Grayscale"
+mgba_gb_colors_preset = "0"
+mgba_gb_model = "Autodetect"
+mgba_idle_optimization = "Remove Known"
+mgba_sgb_borders = "ON"
+mgba_skip_bios = "OFF"
+mgba_solar_sensor_level = "0"
+mgba_use_bios = "ON"
+ppsspp_analog_deadzone = "0.0"
+ppsspp_analog_is_circular = "disabled"
+ppsspp_analog_sensitivity = "1.00"
+ppsspp_auto_frameskip = "disabled"
+ppsspp_backend = "auto"
+ppsspp_button_preference = "Cross"
+ppsspp_cache_iso = "disabled"
+ppsspp_change_mac_address01 = "b"
+ppsspp_change_mac_address02 = "8"
+ppsspp_change_mac_address03 = "8"
+ppsspp_change_mac_address04 = "a"
+ppsspp_change_mac_address05 = "7"
+ppsspp_change_mac_address06 = "e"
+ppsspp_change_mac_address07 = "b"
+ppsspp_change_mac_address08 = "9"
+ppsspp_change_mac_address09 = "1"
+ppsspp_change_mac_address10 = "2"
+ppsspp_change_mac_address11 = "b"
+ppsspp_change_mac_address12 = "f"
+ppsspp_change_pro_ad_hoc_server_address = "socom.cc"
+ppsspp_cheats = "disabled"
+ppsspp_cpu_core = "JIT"
+ppsspp_cropto16x9 = "enabled"
+ppsspp_detect_vsync_swap_interval = "disabled"
+ppsspp_disable_range_culling = "disabled"
+ppsspp_enable_builtin_pro_ad_hoc_server = "disabled"
+ppsspp_enable_upnp = "disabled"
+ppsspp_enable_wlan = "disabled"
+ppsspp_fast_memory = "enabled"
+ppsspp_force_lag_sync = "disabled"
+ppsspp_forced_first_connect = "disabled"
+ppsspp_frame_duplication = "enabled"
+ppsspp_frameskip = "disabled"
+ppsspp_frameskiptype = "Number of frames"
+ppsspp_gpu_hardware_transform = "enabled"
+ppsspp_hardware_tesselation = "disabled"
+ppsspp_ignore_bad_memory_access = "enabled"
+ppsspp_inflight_frames = "Up to 2"
+ppsspp_internal_resolution = "480x272"
+ppsspp_io_timing_method = "Fast"
+ppsspp_language = "Automatic"
+ppsspp_lazy_texture_caching = "disabled"
+ppsspp_locked_cpu_speed = "disabled"
+ppsspp_lower_resolution_for_effects = "disabled"
+ppsspp_memstick_inserted = "enabled"
+ppsspp_minimum_timeout = "0"
+ppsspp_mulitsample_level = "Disabled"
+ppsspp_port_offset = "0"
+ppsspp_pro_ad_hoc_server_address01 = "0"
+ppsspp_pro_ad_hoc_server_address02 = "0"
+ppsspp_pro_ad_hoc_server_address03 = "0"
+ppsspp_pro_ad_hoc_server_address04 = "0"
+ppsspp_pro_ad_hoc_server_address05 = "0"
+ppsspp_pro_ad_hoc_server_address06 = "0"
+ppsspp_pro_ad_hoc_server_address07 = "0"
+ppsspp_pro_ad_hoc_server_address08 = "0"
+ppsspp_pro_ad_hoc_server_address09 = "0"
+ppsspp_pro_ad_hoc_server_address10 = "0"
+ppsspp_pro_ad_hoc_server_address11 = "0"
+ppsspp_pro_ad_hoc_server_address12 = "0"
+ppsspp_psp_model = "psp_2000_3000"
+ppsspp_skip_buffer_effects = "disabled"
+ppsspp_skip_gpu_readbacks = "disabled"
+ppsspp_smart_2d_texture_filtering = "disabled"
+ppsspp_software_rendering = "disabled"
+ppsspp_software_skinning = "enabled"
+ppsspp_spline_quality = "High"
+ppsspp_texture_anisotropic_filtering = "16x"
+ppsspp_texture_deposterize = "disabled"
+ppsspp_texture_filtering = "Auto"th 2 -ty
+ppsspp_texture_replacement = "disabled"
+ppsspp_texture_scaling_level = "disabled"
+ppsspp_texture_scaling_type = "xbrz"
+ppsspp_texture_shader = "disabled"
+ppsspp_upnp_use_original_port = "enabled"
+ppsspp_wlan_channel = "Auto"
+reicast_allow_service_buttons = "disabled"
+reicast_alpha_sorting = "per-triangle (normal)"
+reicast_analog_stick_deadzone = "15%"
+reicast_anisotropic_filtering = "off"
+reicast_boot_to_bios = "disabled"
+reicast_broadcast = "Default"
+reicast_cable_type = "TV (Composite)"
+reicast_custom_textures = "disabled"
+reicast_delay_frame_swapping = "disabled"
+reicast_digital_triggers = "disabled"
+reicast_div_matching = "auto"
+reicast_dump_textures = "disabled"
+reicast_enable_dsp = "disabled"
+reicast_enable_naomi_15khz_dipswitch = "disabled"
+reicast_enable_purupuru = "enabled"
+reicast_enable_rttb = "disabled"
+reicast_fog = "enabled"
+reicast_force_wince = "disabled"
+reicast_frame_skipping = "disabled"
+reicast_framerate = "fullspeed"
+reicast_gdrom_fast_loading = "disabled"
+reicast_hle_bios = "disabled"
+reicast_internal_resolution = "640x480"
+reicast_language = "Default"
+reicast_lightgun1_crosshair = "Red"
+reicast_lightgun2_crosshair = "Blue"
+reicast_lightgun3_crosshair = "Green"
+reicast_lightgun4_crosshair = "White"
+reicast_mipmapping = "enabled"
+reicast_per_content_vmus = "Allpe f 2>/dev/null | head VMUs"
+reicast_pvr2_filtering = "disabled"
+reicast_region = "Default"
+reicast_render_to_texture_upscaling = "1x"
+reicast_screen_rotation = "horizontal"
+reicast_show_lightgun_settings = "disabled"
+reicast_show_vmu_screen_settings = "disabled"
+reicast_synchronous_rendering = "disabled"
+reicast_system = "auto"
+reicast_texupscale = "off"
+reicast_texupscale_max_filtered_texture_size = "256"
+reicast_threaded_rendering = "enabled"
+reicast_trigger_deadzone = "0%"
+reicast_vmu1_pixel_off_color = "DEFAULT_OFF 01"
+reicast_vmu1_pixel_on_color = "DEFAULT_ON 00"
+reicast_vmu1_screen_display = "disabled"
+reicast_vmu1_screen_opacity = "100%"
+reicast_vmu1_screen_position = "Upper Left"
+reicast_vmu1_screen_size_mult = "1x"
+reicast_vmu2_pixel_off_color = "DEFAULT_OFF 01"
+reicast_vmu2_pixel_on_color = "DEFAULT_ON 00"
+reicast_vmu2_screen_display = "disabled"
+reicast_vmu2_screen_opacity = "100%"
+reicast_vmu2_screen_position = "Upper Left"
+reicast_vmu2_screen_size_mult = "1x"
+reicast_vmu3_pixel_off_color = "DEFAULT_OFF 01"
+reicast_vmu3_pixel_on_color = "DEFAULT_ON 00"
+reicast_vmu3_screen_display = "disabled"
+reicast_vmu3_screen_opacity = "100%"
+reicast_vmu3_screen_position = "Upper Left"
+reicast_vmu3_screen_size_mult = "1x"
+reicast_vmu4_pixel_off_color = "DEFAULT_OFF 01"
+reicast_vmu4_pixel_on_color = "DEFAULT_ON 00"
+reicast_vmu4_screen_display = "disabled"
+reicast_vmu4_screen_opacity = "100%"
+reicast_vmu4_screen_position = "Upper Left"
+reicast_vmu4_screen_size_mult = "1x"
+reicast_volume_modifier_enable = "enabled"
+reicast_widescreen_cheats = "disabled"
+reicast_widescreen_hack = "disabled"
+ -100[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== GAMELIST XML ====="
+===== GAMELIST XML =====
+[root@KNULLI_MANUEL /userdata/system]# find /userdata/roms -type f -iname 'gamelist.xml' 2>/dev/null
+/userdata/roms/amiga500/gamelist.xml
+/userdata/roms/amstradcpc/gamelist.xml
+/userdata/roms/atari2600/gamelist.xml
+/userdata/roms/atari5200/gamelist.xml
+/userdata/roms/atari7800/gamelist.xml
+/userdata/roms/atomiswave/gamelist.xml
+/userdata/roms/c64/gamelist.xml
+/userdata/roms/cannonball/gamelist.xml
+/userdata/roms/cavestory/gamelist.xml
+/userdata/roms/colecovision/gamelist.xml
+/userdata/roms/daphne/gamelist.xml
+/userdata/roms/devilutionx/gamelist.xml
+/userdata/roms/dreamcast/gamelist.xml
+/userdata/roms/emulators/gamelist.xml
+/userdata/roms/fbneo/gamelist.xml
+/userdata/roms/fds/gamelist.xml
+/userdata/roms/gameandwatch/gamelist.xml
+/userdata/roms/gamegear/gamelist.xml
+/userdata/roms/gb/gamelist.xml
+/userdata/roms/gba/gamelist.xml
+/userdata/roms/gbc/gamelist.xml
+/userdata/roms/intellivision/gamelist.xml
+/userdata/roms/lynx/gamelist.xml
+/userdata/roms/mame/gamelist.xml
+/userdata/roms/mastersystem/gamelist.xml
+/userdata/roms/megadrive/gamelist.xml
+/userdata/roms/mrboom/gamelist.xml
+/userdata/roms/msx2/gamelist.xml
+/userdata/roms/n64/gamelist.xml
+/userdata/roms/naomi/gamelist.xml
+/userdata/roms/nds/gamelist.xml
+/userdata/roms/neogeo/gamelist.xml
+/userdata/roms/nes/gamelist.xml
+/userdata/roms/ngpc/gamelist.xml
+/userdata/roms/odcommander/gamelist.xml
+/userdata/roms/openbor/gamelist.xml
+/userdata/roms/pcengine/gamelist.xml
+/userdata/roms/pico8/gamelist.xml
+/userdata/roms/ports/gamelist.xml
+
+
+/userdata/roms/prboom/gamelist.xml
+/userdata/roms/psp/gamelist.xml
+/userdata/roms/psx/gamelist.xml
+/userdata/roms/pygame/gamelist.xml
+/userdata/roms/scummvm/gamelist.xml
+/userdata/roms/sdlpop/gamelist.xml
+/userdata/roms/sega32x/gamelist.xml
+/userdata/roms/segacd/gamelist.xml
+/userdata/roms/sg-1000/gamelist.xml
+/userdata/roms/snes/gamelist.xml
+/userdata/roms/snes-msu1/gamelist.xml
+/userdata/roms/supervision/gamelist.xml
+/userdata/roms/tyrquake/gamelist.xml
+/userdata/roms/vaixterm/gamelist.xml
+/userdata/roms/virtualboy/gamelist.xml
+/userdata/roms/wswan/gamelist.xml
+/userdata/roms/wswanc/gamelist.xml
+/userdata/roms/x68000/gamelist.xml
+/userdata/roms/xash3d_fwgs/gamelist.xml
+/userdata/roms/zxspectrum/gamelist.xml
+[root@KNULLI_MANUEL /userdata/system]#
+[root@KNULLI_MANUEL /userdata/system]# echo "===== BIOS PRINCIPALES ====="
+===== BIOS PRINCIPALES =====
+[root@KNULLI_MANUEL /userdata/system]# find /userdata/bios -maxdepth 2 -type f 2>/dev/null | head -100
+/userdata/bios/Databases/colecodb.xml
+/userdata/bios/Databases/msxcaswavdb.xml
+/userdata/bios/Databases/msxromdb.xml
+/userdata/bios/Databases/msxsysromdb.xml
+/userdata/bios/Databases/segadb.xml
+/userdata/bios/Databases/svidb.xml
+/userdata/bios/NstDatabase.xml
+/userdata/bios/amiga/aros-ext.bin
+/userdata/bios/amiga/aros-rom.bin
+/userdata/bios/amiga/amiga-os-120.rom
+/userdata/bios/amiga/amiga-os-130.rom
+/userdata/bios/amiga/amiga-os-204.rom
+/userdata/bios/amiga/amiga-os-205.rom
+/userdata/bios/amiga/amiga-os-300-a1200.rom
+/userdata/bios/amiga/amiga-os-310-a1200.rom
+/userdata/bios/amiga/amiga-os-310-a3000.rom
+/userdata/bios/amiga/amiga-os-310-a4000.rom
+/userdata/bios/amiga/amiga-os-310-a600.rom
+/userdata/bios/amiga/amiga-os-310.rom
+/userdata/bios/amiga/kick33180.A500
+/userdata/bios/amiga/kick34005.A500
+/userdata/bios/amiga/kick37175.A500
+/userdata/bios/amiga/kick37350.A600
+/userdata/bios/amiga/kick40063.A600
+/userdata/bios/amiga/WHDLoad.prefs
+/userdata/bios/amiga/WHDLoad.prefs_backup
+/userdata/bios/commanderx16/rom.bin
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Arcade only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, ColecoVision only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, FDS Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Fairchild Channel F Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Game Gear only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, MSX 1 Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Master System only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Megadrive only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, NES Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, NeoGeo Pocket Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Neogeo only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, PC-Engine only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, SNES Games only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, Sega SG-1000 only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, SuprGrafx only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, TurboGrafx16 only).dat
+/userdata/bios/fbneo/FinalBurn Neo (ClrMame Pro XML, ZX Spectrum Games only).dat
+/userdata/bios/fbneo/hiscore.dat
+/userdata/bios/keropi/config
+/userdata/bios/keropi/cgrom.dat
+/userdata/bios/keropi/iplrom.dat
+/userdata/bios/keropi/sram.dat
+/userdata/bios/mame2003-plus/catver.ini
+/userdata/bios/mame2003-plus/cheat.dat
+/userdata/bios/mame2003-plus/hiscore.dat
+/userdata/bios/mame2003-plus/history.dat
+/userdata/bios/mame2003-plus/mame2003-plus.xml.gz
+/userdata/bios/mame2003-plus/cheat.rzip
+/userdata/bios/mame2010/README.txt
+/userdata/bios/mame2010/catver.ini
+/userdata/bios/mame2010/cheat-origin-docs-and-credits.txt
+/userdata/bios/mame2010/cheat.zip
+/userdata/bios/mame2010/hiscore.dat
+/userdata/bios/mame2010/mame2010.xml.gz
+/userdata/bios/mame2010/mameini.boilerplate
+/userdata/bios/readme.txt
+/userdata/bios/scummvm.ini
+/userdata/bios/5200.rom
+/userdata/bios/a2cffa02.zip
+/userdata/bios/a2diskiing.zip
+/userdata/bios/adbmodem.zip
+/userdata/bios/advision.zip
+/userdata/bios/apple2e.zip
+/userdata/bios/apple2ee.zip
+/userdata/bios/apple2gs.zip
+/userdata/bios/apple2p.zip
+/userdata/bios/atarisy1.zip
+/userdata/bios/awbios.zip
+/userdata/bios/bios7.bin
+/userdata/bios/bios9.bin
+/userdata/bios/bios_CD_E.bin
+/userdata/bios/bios_CD_J.bin
+/userdata/bios/bios_CD_U.bin
+/userdata/bios/cchip.zip
+/userdata/bios/CMOS.ROM
+/userdata/bios/d2fdc.zip
+/userdata/bios/dc_boot.bin
+/userdata/bios/dc_flash.bin
+/userdata/bios/disksys.rom
+/userdata/bios/dsi_bios7.bin
+/userdata/bios/dsi_bios9.bin
+/userdata/bios/dsi_firmware.bin
+/userdata/bios/dsi_nand.bin
+/userdata/bios/egret.zip
+/userdata/bios/exec.bin
+/userdata/bios/firmware.bin
+/userdata/bios/firmware.bin.bak
+/userdata/bios/gba_bios.bin
+/userdata/bios/gbc_bios.bin
+/userdata/bios/gb_bios.bin
+/userdata/bios/grom.bin
+/userdata/bios/kick33180.A500
+/userdata/bios/kick34005.A500
