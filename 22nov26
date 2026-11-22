@@ -1,0 +1,363 @@
+=== pipensx log started ===
+[2842091] [net] socket init result=0x00000000 fast_result=0x00000000 fallback=0 rx_initial=262144 rx_max=1048576 sessions=12 efficiency=8
+[2842094] [telemetry] setting enabled=0 interval_ms=5000 build='Nov 12 2026 20:14:23'
+[2842094] [startup] entered main
+[2842094] [startup] applet_type=0 operation_mode=0
+[2842094] [startup] curl_global_init
+[2842095] [startup] installer services
+[2842095] [startup] Borealis Application::init
+22:27:22.095[0;34m[INFO][0m switch system theme: Light
+22:27:22.096[0;34m[INFO][0m Using platform Switch
+[2842145] [startup] Borealis createWindow
+22:27:22.164[0;34m[INFO][0m switch system locale: es
+22:27:22.164[0;33m[WARNING][0m Cannot find custom font, (Searched at: romfs:/font/font.ttf)
+[2842168] [startup] Borealis apply theme
+[2842168] [startup] CatalogService construction
+[2842168] [startup] image relay: relays-first + disk cache (rev4)
+[2842170] [startup] GameMetadataService construction
+[2842173] [metadata] image_cache_budget=100663296 available=3393029216 application=1 installing=0
+[2842173] [startup] FavoritesService construction
+[2842175] [metadata] cached index ignored: Unable to open metadata file.
+[2842175] [metadata] optional index is not embedded
+[2842175] [startup] InstalledTitleService refresh (async)
+[2842176] [startup] DownloadManager construction
+[2842298] [startup] WebServer construction
+[2842299] [web] serving on port 8080
+[2842299] [startup] GameUpdateService load
+[2842412] [startup] MainActivity construction
+[2842470] [ui] tab=games
+[2842501] [ui] tab=games ready
+[2842501] [ui] tab=games
+[2842509] [startup] push MainActivity
+[2842511] [startup] catalog disclaimer
+[2842511] [startup] first main loop
+22:27:22.512[0;34m[INFO][0m AppletFocusState_InFocus
+22:27:22.516[0;34m[INFO][0m Window size changed to 1280x720, content size: 1280x720 windowScale: 1
+22:27:22.516[0;34m[INFO][0m scale factor: 1
+[2842516] [startup] main loop running
+[2842523] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842529] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842533] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842537] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842542] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842548] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842553] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842557] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842563] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842566] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2842654] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2844713] [catalog] prepared 7354 entries from sdmc:/switch/pipensx/catalog/catalog.json
+[2844796] [ui] tab=ports
+[2844929] [ui] tab=ports ready
+[2844930] [ui] tab=ports
+[2846045] [startup] initial catalog/metadata adopt
+[2846045] [catalog] refreshed 7354 entries from cached catalog
+[2846062] [startup] initial data published
+[2846229] [ui] tab=downloads
+[2846444] [ui] tab=downloads ready
+[2846569] [ui] tab=downloads
+[2851079] [ui] tab=installed
+[2851097] [ui] tab=installed ready
+[2851098] [ui] tab=installed
+[2851912] [ui] tab=downloads
+[2852265] [ui] tab=ports
+[2852520] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852541] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852551] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852557] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852564] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852568] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852571] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852574] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852578] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852582] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2852607] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2853384] [ui] tab=games
+[2854982] [ui] tab=ports
+[2855198] [ui] tab=downloads
+[2855746] [ui] tab=installed
+[2855929] [ui] tab=settings
+[2856016] [ui] tab=settings ready
+[2856026] [ui] tab=settings
+[2856813] [ui] tab=installed
+[2856996] [ui] tab=downloads
+[2857179] [ui] tab=ports
+[2857665] [ui] tab=games
+[2858705] [installed] loaded 90 applications
+[2860432] [ui] tab=ports
+[2862521] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862524] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862528] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862531] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862534] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862537] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862540] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862544] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862547] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862550] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2862572] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872522] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872525] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872529] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872533] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872536] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872539] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872543] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872546] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872552] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872555] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2872581] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882538] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882540] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882544] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882548] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882551] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882554] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882557] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882561] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882564] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882568] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2882593] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[2890426] [manager] starting debrid transfer "Super Mario 64 NX, Unofficial Native Homebrew Port for Nintendo Switch [NSP]" (install) (catalog)
+[2890426] [debrid-intent] source=queue phase=claimed task=4fa68e1b24677fff93be888dae811037630d233e provider=realdebrid selected_actions=13 resumed=1
+[2890426] [debrid] task 4fa68e1b24677fff93be888dae811037630d233e using pre-created id=5EFJZN2ENLTHO
+[2890426] [realdebrid] GET /torrents/info/5EFJZN2ENLTHO
+[2890672] [realdebrid] GET /torrents/info/5EFJZN2ENLTHO -> HTTP 200 (ok)
+[2890673] [realdebrid] state id=5EFJZN2ENLTHO status=downloaded progress=100.0% bytes=208553688 files=13 selected=1 links=1 phase=3
+[2890673] [debrid] poll id=5EFJZN2ENLTHO state=downloaded progress=100% files=13 links=1 phase=3
+[2890704] [realdebrid] POST /unrestrict/link
+[2890992] [realdebrid] POST /unrestrict/link -> HTTP 200 (ok)
+[2891022] [debrid] downloading from 132-4.download.real-debrid.com over HTTPS
+[2891033] [install] package begin '/V8/Super Mario 64 NX (V8.0 hotfix 2) [054507E0B7552000][v0].nsp'
+[2892057] [install] NCA begin 'c1b90d744079cea765c4e19b0d60f0c7.nca' size=204434432 id=c1b90d744079cea765c4e19b0d60f0c7 meta=0
+[2892057] [install] NCA size resolved 'c1b90d744079cea765c4e19b0d60f0c7.nca' bytes=204434432
+[2892616] [metadata] image_cache_budget=25165824 available=3279395024 application=1 installing=1
+[3058138] [install] NCA complete 'c1b90d744079cea765c4e19b0d60f0c7.nca' bytes=204434432
+[3058138] [install] NCA begin '91e180c6ebcc57871faabf8220ab53c8.nca' size=150528 id=91e180c6ebcc57871faabf8220ab53c8 meta=0
+[3058138] [install] NCA size resolved '91e180c6ebcc57871faabf8220ab53c8.nca' bytes=150528
+[3058906] [install] NCA complete '91e180c6ebcc57871faabf8220ab53c8.nca' bytes=150528
+[3058906] [install] NCA begin 'ca28802630c4542f55f812a85aac2626.cnmt.nca' size=4096 id=ca28802630c4542f55f812a85aac2626 meta=1
+[3058906] [install] NCA size resolved 'ca28802630c4542f55f812a85aac2626.cnmt.nca' bytes=4096
+[3058950] [install] NCA complete 'ca28802630c4542f55f812a85aac2626.cnmt.nca' bytes=4096
+[3058950] [install] early CNMT path existing=0 id=ca28802630c4542f55f812a85aac2626 prefix='@SdCardContent://placehld/000000'
+[3058955] [install] CNMT parsed early: contents=2 deltas=0
+[3061380] [net] download socket host=132-4.download.real-debrid.com requested_rx=1048576 actual_rx=1048576 fallback_errno=0
+[3061461] [realdebrid] POST /unrestrict/link
+[3061680] [realdebrid] POST /unrestrict/link -> HTTP 200 (ok)
+[3061710] [debrid] downloading from 131-4.download.real-debrid.com over HTTPS
+[3061720] [install] package begin '/V8/Super Mario 64 NX (V8.0 hotfix 2) [054507E0B7552000][v0].nsp'
+[3062980] [install] NCA begin 'c1b90d744079cea765c4e19b0d60f0c7.nca' size=204434432 id=c1b90d744079cea765c4e19b0d60f0c7 meta=0
+[3062980] [install] NCA size resolved 'c1b90d744079cea765c4e19b0d60f0c7.nca' bytes=204434432
+[3276196] [install] NCA complete 'c1b90d744079cea765c4e19b0d60f0c7.nca' bytes=204434432
+[3276196] [install] NCA begin '91e180c6ebcc57871faabf8220ab53c8.nca' size=150528 id=91e180c6ebcc57871faabf8220ab53c8 meta=0
+[3276196] [install] NCA size resolved '91e180c6ebcc57871faabf8220ab53c8.nca' bytes=150528
+[3277057] [install] NCA complete '91e180c6ebcc57871faabf8220ab53c8.nca' bytes=150528
+[3277057] [install] NCA begin 'ca28802630c4542f55f812a85aac2626.cnmt.nca' size=4096 id=ca28802630c4542f55f812a85aac2626 meta=1
+[3277057] [install] NCA size resolved 'ca28802630c4542f55f812a85aac2626.cnmt.nca' bytes=4096
+[3277097] [install] NCA complete 'ca28802630c4542f55f812a85aac2626.cnmt.nca' bytes=4096
+[3277097] [install] early CNMT path existing=0 id=ca28802630c4542f55f812a85aac2626 prefix='@SdCardContent://placehld/000000'
+[3277101] [install] CNMT parsed early: contents=2 deltas=0
+[3279929] [net] download socket host=131-4.download.real-debrid.com requested_rx=1048576 actual_rx=1048576 fallback_errno=0
+[3280009] [debrid] transfer 4fa68e1b24677fff93be888dae811037630d233e FAILED: Package '/V8/Super Mario 64 NX (V8.0 hotfix 2) [054507E0B7552000][v0].nsp' (208553688 bytes): PFS0 stream ended before all files were processed.
+[3280090] [metadata] image_cache_budget=100663296 available=3288737456 application=1 installing=0
+[3280098] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280101] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280104] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280113] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280117] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280120] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280123] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280127] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280130] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3280155] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3283614] [saver] wake: absorbing input until release
+[3290101] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290111] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290114] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290116] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290121] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3290146] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300102] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300104] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300110] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300115] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300120] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300122] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3300145] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310110] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310116] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310121] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3310145] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320101] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320111] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320116] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320121] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3320146] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330101] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330110] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330116] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330120] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3330145] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340103] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340105] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340107] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340110] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340114] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340116] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340119] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340121] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340124] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340127] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3340149] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350108] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350112] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350114] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350116] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350119] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350122] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350124] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3350146] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360102] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360104] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360106] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360108] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360112] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360115] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360117] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360119] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360122] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360124] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3360147] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370102] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370104] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370109] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370115] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370117] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370120] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370122] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3370145] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380103] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380105] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380110] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380115] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380121] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3380146] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390100] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390102] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390104] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390107] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390110] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390113] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390115] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390118] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390120] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390123] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3390146] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400104] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400106] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400108] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400112] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400115] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400117] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400120] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400122] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400125] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400128] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3400149] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410117] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410120] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410122] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410124] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410128] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410130] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410132] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410134] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410137] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410140] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410163] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3410806] [debrid-intent] source=switch phase=install-click hash=4FA68E1B24677FFF93BE888DAE811037630D233E provider=2
+[3410806] [realdebrid] GET /torrents?limit=5000
+[3412771] [realdebrid] GET /torrents?limit=5000 -> HTTP 200 (ok)
+[3412881] [realdebrid] reusing account torrent id=5EFJZN2ENLTHO hash=4fa68e1b24677fff93be888dae811037630d233e
+[3412881] [realdebrid] GET /torrents/info/5EFJZN2ENLTHO
+[3413100] [realdebrid] GET /torrents/info/5EFJZN2ENLTHO -> HTTP 200 (ok)
+[3413101] [realdebrid] state id=5EFJZN2ENLTHO status=downloaded progress=100.0% bytes=208553688 files=13 selected=1 links=1 phase=3
+[3413103] [DEBUG-debrid-picker] create ok=1 id=5EFJZN2ENLTHO files=13
+[3413121] [DEBUG-debrid-picker] push id=5EFJZN2ENLTHO files=13
+[3413182] [DEBUG-debrid-picker] push complete id=5EFJZN2ENLTHO
+[3420119] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420122] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420124] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420128] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420130] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420133] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420135] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420137] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420139] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420141] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3420164] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3424581] [manager] import merge declined for 4fa68e1b24677fff93be888dae811037630d233e: selection size does not match the stored task
+[3428582] [DEBUG-debrid-picker] cleanup queued id=5EFJZN2ENLTHO
+[3428582] [DEBUG-debrid-picker] cleanup started id=5EFJZN2ENLTHO
+[3428582] [realdebrid] DELETE /torrents/delete/5EFJZN2ENLTHO
+[3428828] [realdebrid] DELETE /torrents/delete/5EFJZN2ENLTHO -> HTTP 204 (ok)
+[3428829] [DEBUG-debrid-picker] cleanup finished id=5EFJZN2ENLTHO
+[3430133] [deploy] inspect 19f501e2225e11e9d2dbec41156e5ae400a1ad2e problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430135] [deploy] inspect f6f70181bf193c94f6ed9d62eee081ca96cf9269 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430137] [deploy] inspect 3d6750c9e0d0cb70a50ef26c17b867524a3b1fd4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430139] [deploy] inspect 4a83352c0663fa93aa6975c9c29d7c4c2b0e57e4 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430142] [deploy] inspect 36e8fb043ca91a9f71f4a91f8a44311552e70fea problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430145] [deploy] inspect 889d6f015043d5e3628da5a9f2e6419b77ff0e8f problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430148] [deploy] inspect 16c32856e5ff9726dc8c5f6500d279e2e6c22ccf problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430149] [deploy] inspect a5580fae82574f899345080223183459dbf478b0 problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430152] [deploy] inspect d0805c26c00eab6cb56ab7d2c1332fb8c416160c problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430154] [deploy] inspect 0c4265b246b538cbff4e297c2862211663f5c8ac problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+[3430176] [deploy] inspect fa7c7c4c13413b4fed95d954894c3079eab2144d problem=4 can_start=0 files=0 archives=0: This download contains native packages only.
+22:37:15.936[0;34m[INFO][0m Exiting...
+22:37:16.040[0;34m[INFO][0m Joining threads
+22:37:16.040[0;34m[INFO][0m Thread 0 terminates
+22:37:16.040[0;34m[INFO][0m Thread 1 terminates
+22:37:16.040[0;34m[INFO][0m Thread 2 terminates
+[3436188] [startup] manager shutdown
+[3436622] [startup] app-owned teardown complete
+[3436622] [startup] cleanup
