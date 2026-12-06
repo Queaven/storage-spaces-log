@@ -1,0 +1,41 @@
+name: Limpiar rama main
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  limpiar:
+    name: Reiniciar el historial y conservar solo esta tarea
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar la rama main
+        uses: actions/checkout@v4
+        with:
+          ref: "main"
+          fetch-depth: 0
+
+      - name: Crear una historia nueva con solo este workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          KEEP=".github/workflows/limpiar-main.yml"
+          SAVED_WORKFLOW="$(mktemp)"
+          cp "$KEEP" "$SAVED_WORKFLOW"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout --orphan fresh-history
+          git rm -rf --ignore-unmatch .
+          git clean -fdx
+
+          mkdir -p "$(dirname "$KEEP")"
+          cp "$SAVED_WORKFLOW" "$KEEP"
+          git add "$KEEP"
+          git commit -m "Reiniciar historial conservando el workflow de limpieza"
+
+          git push --force origin HEAD:refs/heads/main
