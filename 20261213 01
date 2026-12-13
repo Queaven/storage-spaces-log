@@ -1,0 +1,313 @@
+PS C:\Windows\system32> Write-Host "`n=== IDENTIDAD QUE WINDOWS RECIBE DEL DISCO USB ===" -ForegroundColor Cyan
+>>
+>> Get-Disk -Number 2 |
+>>     Format-List Number,FriendlyName,SerialNumber,UniqueId,BusType,PartitionStyle,OperationalStatus,HealthStatus,Size
+>>
+>> Get-CimInstance Win32_DiskDrive |
+>>     Where-Object { $_.Index -eq 2 } |
+>>     Format-List Model,SerialNumber,PNPDeviceID,InterfaceType,Size
+>>
+>> Write-Host "`n=== DISCO FÍSICO Y DATOS DE FIABILIDAD DISPONIBLES ===" -ForegroundColor Cyan
+>>
+>> Get-PhysicalDisk |
+>>     Where-Object {
+>>         $_.FriendlyName -match 'WDC|PURZ' -or
+>>         $_.SerialNumber -eq '20211104687B'
+>>     } |
+>>     Format-List FriendlyName,SerialNumber,UniqueId,BusType,PhysicalLocation,HealthStatus,OperationalStatus,FirmwareVersion
+>>
+>> Get-PhysicalDisk |
+>>     Where-Object {
+>>         $_.FriendlyName -match 'WDC|PURZ' -or
+>>         $_.SerialNumber -eq '20211104687B'
+>>     } |
+>>     Get-StorageReliabilityCounter |
+>>     Format-List *
+
+=== IDENTIDAD QUE WINDOWS RECIBE DEL DISCO USB ===
+
+
+Number            : 2
+FriendlyName      : WDC WD40 PURZ-85AKKY0
+SerialNumber      : 20211104687B
+UniqueId          : 3020211104687200
+BusType           : USB
+PartitionStyle    : GPT
+OperationalStatus : Online
+HealthStatus      : Healthy
+Size              : 4000787030016
+
+
+
+
+
+Model         : WDC WD40 PURZ-85AKKY0 SCSI Disk Device
+SerialNumber  : 20211104687B
+PNPDeviceID   : SCSI\DISK&VEN_WDC_WD40&PROD_PURZ-85AKKY0\8&8D741CA&0&000000
+InterfaceType : SCSI
+Size          : 4000784417280
+
+
+
+
+=== DISCO FÍSICO Y DATOS DE FIABILIDAD DISPONIBLES ===
+
+
+FriendlyName      : WDC WD40PURZ-85AKKY0
+SerialNumber      : WD-WX32D906F4PJ
+UniqueId          : 50014EE2138FE837
+BusType           : SATA
+PhysicalLocation  : Integrated : Bus 0 : Device 31 : Function 2 : Adapter 0 : Port 1
+HealthStatus      : Healthy
+OperationalStatus : OK
+FirmwareVersion   : 80.00A80
+
+FriendlyName      : WDC WD40 PURZ-85AKKY0
+SerialNumber      : 20211104687B
+UniqueId          : 3020211104687200
+BusType           : USB
+PhysicalLocation  : Integrated : Bus 0 : Device 0 : Function 4 : Adapter 3 : Port 0
+HealthStatus      : Healthy
+OperationalStatus : OK
+FirmwareVersion   : 0103
+
+
+
+
+
+ObjectId                : {1}\\MANU_TORRE\root/Microsoft/Windows/Storage/Providers_v2\SPACES_StorageReliabilityCounter.
+                          ObjectId="{5ce8ee8e-1550-11f1-8530-806e6f6e6963}:RC:{15bf0f4b-e358-49c4-f005-67388e55bbc7}"
+PassThroughClass        :
+PassThroughIds          :
+PassThroughNamespace    :
+PassThroughServer       :
+UniqueId                : {5ce8ee8e-1550-11f1-8530-806e6f6e6963}:RC:{15bf0f4b-e358-49c4-f005-67388e55bbc7}
+DeviceId                : 2
+FlushLatencyMax         : 28
+LoadUnloadCycleCount    : 519
+LoadUnloadCycleCountMax :
+ManufactureDate         :
+PowerOnHours            : 14778
+ReadErrorsCorrected     : 0
+ReadErrorsTotal         : 0
+ReadErrorsUncorrected   : 0
+ReadLatencyMax          : 180
+StartStopCycleCount     : 552
+StartStopCycleCountMax  :
+Temperature             : 17
+TemperatureMax          : 0
+Wear                    : 0
+WriteErrorsCorrected    :
+WriteErrorsTotal        :
+WriteErrorsUncorrected  :
+WriteLatencyMax         : 2
+PSComputerName          :
+CimClass                : ROOT/Microsoft/Windows/Storage:MSFT_StorageReliabilityCounter
+CimInstanceProperties   : {ObjectId, PassThroughClass, PassThroughIds, PassThroughNamespace...}
+CimSystemProperties     : Microsoft.Management.Infrastructure.CimSystemProperties
+
+ObjectId                : {1}\\MANU_TORRE\root/Microsoft/Windows/Storage/Providers_v2\SPACES_StorageReliabilityCounter.
+                          ObjectId="{5ce8ee8e-1550-11f1-8530-806e6f6e6963}:RC:{0f67ad45-3db5-df30-d3e5-d93729cbaf43}"
+PassThroughClass        :
+PassThroughIds          :
+PassThroughNamespace    :
+PassThroughServer       :
+UniqueId                : {5ce8ee8e-1550-11f1-8530-806e6f6e6963}:RC:{0f67ad45-3db5-df30-d3e5-d93729cbaf43}
+DeviceId                : 0
+FlushLatencyMax         : 347
+LoadUnloadCycleCount    : 659
+LoadUnloadCycleCountMax :
+ManufactureDate         :
+PowerOnHours            : 16142
+ReadErrorsCorrected     : 148
+ReadErrorsTotal         : 149
+ReadErrorsUncorrected   : 1
+ReadLatencyMax          : 406
+StartStopCycleCount     : 729
+StartStopCycleCountMax  :
+Temperature             : 27
+TemperatureMax          : 0
+Wear                    : 0
+WriteErrorsCorrected    :
+WriteErrorsTotal        :
+WriteErrorsUncorrected  :
+WriteLatencyMax         : 352
+PSComputerName          :
+CimClass                : ROOT/Microsoft/Windows/Storage:MSFT_StorageReliabilityCounter
+CimInstanceProperties   : {ObjectId, PassThroughClass, PassThroughIds, PassThroughNamespace...}
+CimSystemProperties     : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+PS C:\Windows\system32> Get-WinEvent -ListProvider * |
+>>     Where-Object { $_.Name -match 'Ntfs|Disk|Stor|USB|UASP|Kernel-PnP|Partition' } |
+>>     Select-Object Name |
+>>     Sort-Object Name
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor Microsoft-Windows-DxgKrnl-SysMm. Error: Datos no
+válidos.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor
+Microsoft-Windows-Privacy-Auditing-DiagnosticData. Error: Datos no válidos.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor
+Microsoft-Windows-Privacy-Auditing-TailoredExperiences. Error: Datos no válidos.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor
+Microsoft-Windows-Security-Isolation-BrokeringFileSystem. Error: El tipo de recurso especificado no se encuentra en el
+archivo de imagen.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor Microsoft-Windows-SystemSettingsThreshold.
+Error: El sistema no puede encontrar el archivo especificado.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor Microsoft-Windows-USB-CCID. Error: El sistema no
+puede encontrar el archivo especificado.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor Microsoft-Windows-WDAG-PolicyEvaluator-GP.
+Error: El sistema no puede encontrar el archivo especificado.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+Get-WinEvent : No se pudo recuperar la información sobre el proveedor NisDrvWFP Provider. Error: El tipo de recurso
+especificado no se encuentra en el archivo de imagen.
+En línea: 1 Carácter: 1
++ Get-WinEvent -ListProvider * |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-WinEvent], Exception
+    + FullyQualifiedErrorId : ProviderMetadataUnavailable,Microsoft.PowerShell.Commands.GetWinEventCommand
+
+
+Name
+----
+BTHUSB
+disk
+DiskQuota
+GeneStor
+iaStor
+iaStorA
+iaStorAVC
+IAStorDataMgrSvc
+iaStorE
+iaStorV
+Microsoft-Windows-BTH-BTHUSB
+Microsoft-Windows-CloudRestoreLauncher
+Microsoft-Windows-CloudStore
+Microsoft-Windows-Disk
+Microsoft-Windows-DiskDiagnostic
+Microsoft-Windows-DiskDiagnosticDataCollector
+Microsoft-Windows-DiskDiagnosticResolver
+Microsoft-Windows-EnhancedStorage-ClassDriver
+Microsoft-Windows-EnhancedStorage-EhStorTcgDrv
+Microsoft-Windows-FileHistory-Catalog
+Microsoft-Windows-FileHistory-ConfigManager
+Microsoft-Windows-FileHistory-Core
+Microsoft-Windows-FileHistory-Engine
+Microsoft-Windows-FileHistory-EventListener
+Microsoft-Windows-FileHistory-Service
+Microsoft-Windows-FileHistory-UI
+Microsoft-Windows-Hyper-V-Guest-Drivers-Storage-Filter
+Microsoft-Windows-Hyper-V-StorageVSP
+Microsoft-Windows-Hyper-V-SynthStor
+Microsoft-Windows-Kernel-CPU-Partition
+Microsoft-Windows-Kernel-Disk
+Microsoft-Windows-Kernel-PnP
+Microsoft-Windows-Kernel-PnP-Rundown
+Microsoft-Windows-Kernel-StoreMgr
+Microsoft-Windows-Minstore
+Microsoft-Windows-Ntfs
+Microsoft-Windows-NtfsLog_59a0d6907e6b318c4810191e0faba54b
+Microsoft-Windows-Ntfs-UBPM
+Microsoft-Windows-NvmeDisk
+Microsoft-Windows-Partition
+Microsoft-Windows-PerfDisk
+Microsoft-Windows-PersistentMemory-PmemDisk
+Microsoft-Windows-PrintService-USBMon
+Microsoft-Windows-Privacy-Auditing-Activity-History-Privacy-Settings
+Microsoft-Windows-Sdstor
+Microsoft-Windows-Security-IdentityStore
+Microsoft-Windows-StorageManagement
+Microsoft-Windows-StorageManagement-PartUtil
+Microsoft-Windows-StorageManagement-WSP-FS
+Microsoft-Windows-StorageManagement-WSP-Health
+Microsoft-Windows-StorageManagement-WSP-Host
+Microsoft-Windows-StorageManagement-WSP-Spaces
+Microsoft-Windows-StorageSettings
+Microsoft-Windows-StorageSpaces-Api
+Microsoft-Windows-StorageSpaces-Driver
+Microsoft-Windows-StorageSpaces-ManagementAgent
+Microsoft-Windows-StorageSpaces-Parser
+Microsoft-Windows-StorageSpaces-SpaceManager
+Microsoft-Windows-Storage-Tiering
+Microsoft-Windows-Storage-Tiering-IoHeat
+Microsoft-Windows-StorageVolume
+Microsoft-Windows-StorDiag
+Microsoft-Windows-Store
+Microsoft-Windows-StorPort
+Microsoft-Windows-Storsvc
+Microsoft-Windows-System-Restore
+Microsoft-Windows-TerminalServices-ClientUSBDevices
+Microsoft-Windows-TerminalServices-ServerUSBDevices
+Microsoft-Windows-USB-MAUSBHOST
+Microsoft-Windows-USB-UCMUCSICX
+Microsoft-Windows-USB-UCX
+Microsoft-Windows-USB-USB4DeviceRouter-EventLogs
+Microsoft-Windows-USB-USBHUB
+Microsoft-Windows-USB-USBHUB3
+Microsoft-Windows-USB-USBPORT
+Microsoft-Windows-USB-USBXHCI
+Microsoft-Windows-UserDataAccess-CallHistoryClient
+Microsoft-Windows-UserDataAccess-UnifiedStore
+Microsoft-Windows-VIRTDISK
+Ntfs
+nvmedisk
+nvstor
+rusb3hub
+rusb3xhc
+stexstor
+storahci
+stornvme
+System Restore
+UASPStor
+usbaudio2
+usbehci
+usbperf
+usbser
+VBoxUSB
+VBoxUSBMon
+VDS Virtual Disk Provider
+Virtual Disk Service
+Windows Disk Diagnostic
+Windows-ApplicationModel-Store-SDK
+
