@@ -1,0 +1,385 @@
+Number Friendly Name Serial Number                    HealthStatus         OperationalStatus      Total Size Partition
+                                                                                                             Style
+------ ------------- -------------                    ------------         -----------------      ---------- ----------
+0      HP LOGICAL... PDNLH0BRH457JI                   Healthy              Online                  223.54 GB GPT
+1      HP LOGICAL... PDNLH0BRH457JI                   Healthy              Online                    5.46 TB GPT
+3      HP iLO LUN... 000002660A01                     Healthy              Online                       1 GB GPT
+2      WD Element... WXF2E2169NW3                     Healthy              Online                    3.64 TB GPT
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Volume.ObjectId="{43468f62-faf
+                       e-11e9-be63-806e6f6e6963}:VO:\\?\Volume{4d431c8e-3efa-495b-b9a0-918e1c50a1bd}\"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : \\?\Volume{4d431c8e-3efa-495b-b9a0-918e1c50a1bd}\
+AllocationUnitSize   : 4096
+DedupMode            : NotAvailable
+DriveLetter          : D
+DriveType            : Fixed
+FileSystem           : NTFS
+FileSystemLabel      : Datos
+FileSystemType       : NTFS
+HealthStatus         : Healthy
+OperationalStatus    : OK
+Path                 : \\?\Volume{4d431c8e-3efa-495b-b9a0-918e1c50a1bd}\
+Size                 : 6000960598016
+SizeRemaining        : 1766937907200
+PSComputerName       :
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Volume.ObjectId="{43468f62-faf
+                       e-11e9-be63-806e6f6e6963}:VO:\\?\Volume{54e1cd0f-0bd3-474a-9965-195b74b0a656}\"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : \\?\Volume{54e1cd0f-0bd3-474a-9965-195b74b0a656}\
+AllocationUnitSize   : 4096
+DedupMode            : NotAvailable
+DriveLetter          : E
+DriveType            : Fixed
+FileSystem           : NTFS
+FileSystemLabel      : DUPLICADOS
+FileSystemType       : NTFS
+HealthStatus         : Healthy
+OperationalStatus    : OK
+Path                 : \\?\Volume{54e1cd0f-0bd3-474a-9965-195b74b0a656}\
+Size                 : 4000747261952
+SizeRemaining        : 1181898403840
+PSComputerName       :
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Volume.ObjectId="{43468f62-faf
+                       e-11e9-be63-806e6f6e6963}:VO:\\?\Volume{65bb4cf0-ad07-4a81-bf78-117af1045ed5}\"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : \\?\Volume{65bb4cf0-ad07-4a81-bf78-117af1045ed5}\
+AllocationUnitSize   : 4096
+DedupMode            : NotAvailable
+DriveLetter          : C
+DriveType            : Fixed
+FileSystem           : NTFS
+FileSystemLabel      :
+FileSystemType       : NTFS
+HealthStatus         : Healthy
+OperationalStatus    : OK
+Path                 : \\?\Volume{65bb4cf0-ad07-4a81-bf78-117af1045ed5}\
+Size                 : 239427645440
+SizeRemaining        : 133899452416
+PSComputerName       :
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Volume.ObjectId="{43468f62-faf
+                       e-11e9-be63-806e6f6e6963}:VO:\\?\Volume{e2170558-87b6-4f59-9edf-11ec3e53262d}\"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : \\?\Volume{e2170558-87b6-4f59-9edf-11ec3e53262d}\
+AllocationUnitSize   : 4096
+DedupMode            : NotAvailable
+DriveLetter          :
+DriveType            : Fixed
+FileSystem           : NTFS
+FileSystemLabel      : Recuperación
+FileSystemType       : NTFS
+HealthStatus         : Healthy
+OperationalStatus    : OK
+Path                 : \\?\Volume{e2170558-87b6-4f59-9edf-11ec3e53262d}\
+Size                 : 471855104
+SizeRemaining        : 134533120
+PSComputerName       :
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-100000000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-100000000000}600508B1001C4A97DDEF4F943C9AC05B
+AccessPaths          : {\\?\Volume{e2170558-87b6-4f59-9edf-11ec3e53262d}\}
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 0
+DriveLetter          :
+GptType              : {de94bba4-06d1-4d40-a16a-bfd50179d6ac}
+Guid                 : {e2170558-87b6-4f59-9edf-11ec3e53262d}
+IsActive             : False
+IsBoot               : False
+IsDAX                : False
+IsHidden             : False
+IsOffline            : False
+IsReadOnly           : False
+IsShadowCopy         : False
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter : True
+Offset               : 1048576
+OperationalStatus    : Online
+PartitionNumber      : 1
+Size                 : 471859200
+TransitionState      : 1
+PSComputerName       :
+Type                 : Recovery
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-301c00000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-301c00000000}600508B1001C4A97DDEF4F943C9AC05B
+AccessPaths          :
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 0
+DriveLetter          :
+GptType              : {c12a7328-f81f-11d2-ba4b-00a0c93ec93b}
+Guid                 : {ca0fb256-3a4e-4760-8054-44e17ba25c23}
+IsActive             : False
+IsBoot               : False
+IsDAX                :
+IsHidden             : True
+IsOffline            : False
+IsReadOnly           :
+IsShadowCopy         :
+IsSystem             : True
+MbrType              :
+NoDefaultDriveLetter :
+Offset               : 472907776
+OperationalStatus    : Online
+PartitionNumber      : 2
+Size                 : 103809024
+TransitionState      : 1
+PSComputerName       :
+Type                 : System
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-602200000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-602200000000}600508B1001C4A97DDEF4F943C9AC05B
+AccessPaths          :
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 0
+DriveLetter          :
+GptType              : {e3c9e316-0b5c-4db8-817d-f92df00215ae}
+Guid                 : {317d3b09-5333-47be-b638-a83946acfc4e}
+IsActive             : False
+IsBoot               : False
+IsDAX                :
+IsHidden             : True
+IsOffline            : False
+IsReadOnly           :
+IsShadowCopy         :
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter :
+Offset               : 576716800
+OperationalStatus    : Online
+PartitionNumber      : 3
+Size                 : 16777216
+TransitionState      : 1
+PSComputerName       :
+Type                 : Reserved
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-602300000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-602300000000}600508B1001C4A97DDEF4F943C9AC05B
+AccessPaths          : {C:\, \\?\Volume{65bb4cf0-ad07-4a81-bf78-117af1045ed5}\}
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 0
+DriveLetter          : C
+GptType              : {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}
+Guid                 : {65bb4cf0-ad07-4a81-bf78-117af1045ed5}
+IsActive             : False
+IsBoot               : True
+IsDAX                : False
+IsHidden             : False
+IsOffline            : False
+IsReadOnly           : False
+IsShadowCopy         : False
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter : False
+Offset               : 593494016
+OperationalStatus    : Online
+PartitionNumber      : 4
+Size                 : 239427649536
+TransitionState      : 1
+PSComputerName       :
+Type                 : Basic
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000400#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0044-000000000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0044-000000000000}600508B1001C37AC1475E24F3A176852
+AccessPaths          :
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 1
+DriveLetter          :
+GptType              : {e3c9e316-0b5c-4db8-817d-f92df00215ae}
+Guid                 : {ff60d72f-fb19-11e9-be69-941882690107}
+IsActive             : False
+IsBoot               : False
+IsDAX                :
+IsHidden             : True
+IsOffline            : False
+IsReadOnly           :
+IsShadowCopy         :
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter :
+Offset               : 17408
+OperationalStatus    : Online
+PartitionNumber      : 1
+Size                 : 134217728
+TransitionState      : 1
+PSComputerName       :
+Type                 : Reserved
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-100800000000}\\?\scsi#disk&ven_hp&prod_
+                       logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-100800000000}600508B1001C37AC1475E24F3A176852
+AccessPaths          : {D:\, \\?\Volume{4d431c8e-3efa-495b-b9a0-918e1c50a1bd}\}
+DiskId               : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+DiskNumber           : 1
+DriveLetter          : D
+GptType              : {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}
+Guid                 : {4d431c8e-3efa-495b-b9a0-918e1c50a1bd}
+IsActive             : False
+IsBoot               : False
+IsDAX                : False
+IsHidden             : False
+IsOffline            : False
+IsReadOnly           : False
+IsShadowCopy         : False
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter : False
+Offset               : 135266304
+OperationalStatus    : Online
+PartitionNumber      : 2
+Size                 : 6000960602112
+TransitionState      : 1
+PSComputerName       :
+Type                 : Basic
+DiskPath             : \\?\scsi#disk&ven_hp&prod_logical_volume#5&22eb63&0&000500#{53f56307-b6bf-11d0-94f2-00a0c91efb8b
+                       }
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0044-000000000000}\\?\usbstor#disk&ven_hp_il
+                       o&prod_lun_00_media_0&rev_2.09#000002660a01&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0044-000000000000}USBSTOR\DISK&VEN_HP_ILO&PROD_LUN_00_MEDIA_0&REV_2.09\00000
+                       2660A01&0:SRVUMELBKW01
+AccessPaths          :
+DiskId               : \\?\usbstor#disk&ven_hp_ilo&prod_lun_00_media_0&rev_2.09#000002660a01&0#{53f56307-b6bf-11d0-94f2
+                       -00a0c91efb8b}
+DiskNumber           : 3
+DriveLetter          :
+GptType              : {e3c9e316-0b5c-4db8-817d-f92df00215ae}
+Guid                 : {c9f31b17-161d-4a8c-a567-2b5fba7e44aa}
+IsActive             : False
+IsBoot               : False
+IsDAX                :
+IsHidden             : True
+IsOffline            : False
+IsReadOnly           :
+IsShadowCopy         :
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter :
+Offset               : 17408
+OperationalStatus    : Online
+PartitionNumber      : 1
+Size                 : 33554432
+TransitionState      : 1
+PSComputerName       :
+Type                 : Reserved
+DiskPath             : \\?\usbstor#disk&ven_hp_ilo&prod_lun_00_media_0&rev_2.09#000002660a01&0#{53f56307-b6bf-11d0-94f2
+                       -00a0c91efb8b}
+
+
+ObjectId             : {1}\\SRVUMELBKW01\root/Microsoft/Windows/Storage/Providers_v2\WSP_Partition.ObjectId="{43468f62-
+                       fafe-11e9-be63-806e6f6e6963}:PR:{00000000-0000-0000-0000-100000000000}\\?\usbstor#disk&ven_wd&pr
+                       od_elements_2620&rev_1020#5758463245323136394e5733&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}"
+PassThroughClass     :
+PassThroughIds       :
+PassThroughNamespace :
+PassThroughServer    :
+UniqueId             : {00000000-0000-0000-0000-100000000000}USBSTOR\DISK&VEN_WD&PROD_ELEMENTS_2620&REV_1020\5758463245
+                       323136394E5733&0:SRVUMELBKW01
+AccessPaths          : {E:\, \\?\Volume{54e1cd0f-0bd3-474a-9965-195b74b0a656}\}
+DiskId               : \\?\usbstor#disk&ven_wd&prod_elements_2620&rev_1020#5758463245323136394e5733&0#{53f56307-b6bf-11
+                       d0-94f2-00a0c91efb8b}
+DiskNumber           : 2
+DriveLetter          : E
+GptType              : {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}
+Guid                 : {54e1cd0f-0bd3-474a-9965-195b74b0a656}
+IsActive             : False
+IsBoot               : False
+IsDAX                : False
+IsHidden             : False
+IsOffline            : False
+IsReadOnly           : False
+IsShadowCopy         : False
+IsSystem             : False
+MbrType              :
+NoDefaultDriveLetter : False
+Offset               : 1048576
+OperationalStatus    : Online
+PartitionNumber      : 1
+Size                 : 4000747265536
+TransitionState      : 1
+PSComputerName       :
+Type                 : Basic
+DiskPath             : \\?\usbstor#disk&ven_wd&prod_elements_2620&rev_1020#5758463245323136394e5733&0#{53f56307-b6bf-11
+                       d0-94f2-00a0c91efb8b}
+
