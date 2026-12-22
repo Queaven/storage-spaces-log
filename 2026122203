@@ -1,0 +1,94 @@
+
+========== DISCOS DETECTADOS ==========
+
+Number FriendlyName      SerialNumber     BusType PartitionStyle OperationalStatus IsBoot IsSystem
+------ ------------      ------------     ------- -------------- ----------------- ------ --------
+     0 HP LOGICAL VOLUME PDNLH0BRH967MH   SAS     GPT            Online              True     True
+     1 HP LOGICAL VOLUME PDNLH0BRH967MH   SAS     GPT            Online             False    False
+     2 JMicron Generic   0123456789ABCDEF USB     GPT            Online             False    False
+
+
+
+========== DISCOS FISICOS ==========
+
+DeviceId FriendlyName      SerialNumber     MediaType   BusType HealthStatus OperationalStatus          Size
+-------- ------------      ------------     ---------   ------- ------------ -----------------          ----
+0        HP LOGICAL VOLUME PDNLH0BRH967MH   Unspecified SAS     Healthy      OK                 299966445568
+2        JMicron Generic   0123456789ABCDEF Unspecified USB     Healthy      OK                1024208461312
+1        HP LOGICAL VOLUME PDNLH0BRH967MH   Unspecified SAS     Healthy      OK                6001095958528
+
+
+
+========== VOLUMENES ==========
+
+DriveLetter FileSystemLabel FileSystem DriveType HealthStatus OperationalStatus          Size
+----------- --------------- ---------- --------- ------------ -----------------          ----
+            Recuperación    NTFS       Fixed     Healthy      OK                    471855104
+G           COMUSER         NTFS       Fixed     Healthy      OK                5678838050816
+D                                      CD-ROM    Healthy      Unknown                       0
+M           BackupSO        NTFS       Fixed     Healthy      OK                 322121494528
+E           SRVC            NTFS       Fixed     Healthy      OK                 107373129728
+C                           NTFS       Fixed     Healthy      OK                 191998455808
+F           RECUPERACION    NTFS       Fixed     Healthy      OK                1024072810496
+
+
+
+========== PARTICIONES ==========
+
+DiskNumber PartitionNumber DriveLetter Type     GptType                                IsBoot IsSystem          Size
+---------- --------------- ----------- ----     -------                                ------ --------          ----
+         0               1             Recovery {de94bba4-06d1-4d40-a16a-bfd50179d6ac}  False    False     471859200
+         0               2             System   {c12a7328-f81f-11d2-ba4b-00a0c93ec93b}  False     True     103809024
+         0               3             Reserved {e3c9e316-0b5c-4db8-817d-f92df00215ae}  False    False      16777216
+         0               4           C Basic    {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}   True    False  191998459904
+         0               5           E Basic    {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}  False    False  107373133824
+         1               1             Reserved {e3c9e316-0b5c-4db8-817d-f92df00215ae}  False    False     134217728
+         1               2           G Basic    {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}  False    False 5678838054912
+         1               3           M Basic    {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}  False    False  322121498624
+         2               1             Reserved {e3c9e316-0b5c-4db8-817d-f92df00215ae}  False    False     134217728
+         2               2           F Basic    {ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}  False    False 1024072876032
+
+
+
+========== RELACION DISCO-PARTICION ==========
+
+--- DISCO 0 ---
+
+DiskNumber PartitionNumber DriveLetter Type             Size IsHidden IsSystem IsBoot
+---------- --------------- ----------- ----             ---- -------- -------- ------
+         0               1             Recovery    471859200    False    False  False
+         0               2             System      103809024     True     True  False
+         0               3             Reserved     16777216     True    False  False
+         0               4           C Basic    191998459904    False    False   True
+         0               5           E Basic    107373133824    False    False  False
+
+
+
+--- DISCO 1 ---
+
+DiskNumber PartitionNumber DriveLetter Type              Size IsHidden IsSystem IsBoot
+---------- --------------- ----------- ----              ---- -------- -------- ------
+         1               1             Reserved     134217728     True    False  False
+         1               2           G Basic    5678838054912    False    False  False
+         1               3           M Basic     322121498624    False    False  False
+
+
+
+--- DISCO 2 ---
+
+DiskNumber PartitionNumber DriveLetter Type              Size IsHidden IsSystem IsBoot
+---------- --------------- ----------- ----              ---- -------- -------- ------
+         2               1             Reserved     134217728     True    False  False
+         2               2           F Basic    1024072876032    False    False  False
+
+
+
+========== STORAGE POOLS ==========
+
+FriendlyName OperationalStatus HealthStatus IsPrimordial          Size AllocatedSize
+------------ ----------------- ------------ ------------          ---- -------------
+Primordial   OK                Healthy              True 7325270865408             0
+
+
+
+========== DISCOS VIRTUALES ==========
