@@ -1,0 +1,1399 @@
+
+========== POLITICA DE WINDOWS SERVER BACKUP ==========
+
+
+Schedule              : {22/12/2026 21:00:00}
+BackupTargets         : {M:}
+VolumesToBackup       : {Partición de sistema EFI, Disco local (C:), SRVC (E:), Recuperación}
+FilesSpecsToBackup    : {}
+FilesSpecsToExclude   : {}
+ComponentsToBackup    : {}
+BMR                   : True
+SystemState           : True
+OverwriteOldFormatVhd : True
+VssBackupOptions      : VssCopyBackup
+
+
+
+
+========== RESUMEN DE WINDOWS SERVER BACKUP ==========
+
+
+NextBackupTime                  : 22/12/2026 21:00:00
+NumberOfVersions                : 34
+LastSuccessfulBackupTime        : 12/10/2025 21:00:35
+LastSuccessfulBackupTargetPath  : \\?\Volume{97ef1ef8-aff2-4929-98de-62d02ded578f}
+LastSuccessfulBackupTargetLabel : BackupSO
+LastBackupTime                  : 21/12/2026 21:00:40
+LastBackupTarget                : M:
+DetailedMessage                 : Espacio en disco insuficiente
+LastBackupResultHR              : 2155348326
+LastBackupResultDetailedHR      : 2147942512
+CurrentOperationStatus          : NoOperationInProgress
+
+
+
+
+========== ESTADO DE LA ULTIMA OPERACION ==========
+wbadmin 1.0: Herramienta de línea de comandos de copia de seguridad
+(C) Copyright 2013 Microsoft Corporation. Todos los derechos reservados.
+
+ERROR: no hay ninguna operación de copia de seguridad o recuperación
+ejecutándose.
+
+
+========== HISTORIAL DE EVENTOS DE WINDOWS BACKUP ==========
+
+
+TimeCreated      : 21/12/2026 21:01:35
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 21/12/2026 21:01:35
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎21T20:00:40.253495500Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 21/12/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 21/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 21/12/2026 21:00:39
+Id               : 144
+LevelDisplayName : Información
+Message          : Se detectó un volumen nuevo 'F:' no incluido en la lista de volúmenes para la copia de seguridad.
+                   Agréguelo a la configuración de copia de seguridad programada si desea proteger este volumen.
+
+TimeCreated      : 20/12/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 20/12/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎20T20:00:39.869406200Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 20/12/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 20/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 19/12/2026 21:01:32
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 19/12/2026 21:01:32
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎19T20:00:38.805069300Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 19/12/2026 21:01:15
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 19/12/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 18/12/2026 21:01:31
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 18/12/2026 21:01:31
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎18T20:00:39.134012700Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 18/12/2026 21:01:14
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 18/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 17/12/2026 21:01:36
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 17/12/2026 21:01:36
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎17T20:00:42.608376200Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 17/12/2026 21:01:19
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 17/12/2026 21:00:42
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 16/12/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 16/12/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎16T20:00:39.954088100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 16/12/2026 21:01:15
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 16/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 15/12/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 15/12/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎15T20:00:40.098792700Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 15/12/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 15/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 14/12/2026 21:01:42
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 14/12/2026 21:01:42
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎14T20:00:40.492845800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 14/12/2026 21:01:25
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 14/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 13/12/2026 21:01:42
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 13/12/2026 21:01:42
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎13T20:00:40.645204100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 13/12/2026 21:01:25
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 13/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 12/12/2026 21:01:42
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 12/12/2026 21:01:42
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎12T20:00:40.125822400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 12/12/2026 21:01:24
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 12/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 11/12/2026 21:02:17
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 11/12/2026 21:02:17
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎11T20:01:03.282458400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 11/12/2026 21:02:01
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 11/12/2026 21:01:03
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 10/12/2026 21:01:36
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 10/12/2026 21:01:36
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎10T20:00:38.166121900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 10/12/2026 21:01:19
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 10/12/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 09/12/2026 21:01:42
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 09/12/2026 21:01:42
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎09T20:00:39.954695400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 09/12/2026 21:01:25
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 09/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 08/12/2026 21:01:41
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 08/12/2026 21:01:41
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎08T20:00:39.595435900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 08/12/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 08/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 07/12/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 07/12/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎07T20:00:39.831310300Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 07/12/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 07/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 06/12/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 06/12/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎06T20:00:39.059775200Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 06/12/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 06/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 05/12/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 05/12/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎05T20:00:40.612648600Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 05/12/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 05/12/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 04/12/2026 21:01:38
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 04/12/2026 21:01:38
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎04T20:00:38.873910800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 04/12/2026 21:01:21
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 04/12/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 03/12/2026 21:01:38
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 03/12/2026 21:01:38
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎03T20:00:38.415049700Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 03/12/2026 21:01:21
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 03/12/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 02/12/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 02/12/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎02T20:00:39.955078800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 02/12/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 02/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 01/12/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 01/12/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎12‎-‎01T20:00:39.370486900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 01/12/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 01/12/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 30/11/2026 21:01:41
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 30/11/2026 21:01:41
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎30T20:00:40.327397300Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 30/11/2026 21:01:24
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 30/11/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 29/11/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 29/11/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎29T20:00:39.393522800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 29/11/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 29/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 28/11/2026 21:01:41
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 28/11/2026 21:01:41
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎28T20:00:39.060429900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 28/11/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 28/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 27/11/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 27/11/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎27T20:00:39.529745700Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 27/11/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 27/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 26/11/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 26/11/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎26T20:00:39.005591100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 26/11/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 26/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 25/11/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 25/11/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎25T20:00:39.754518100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 25/11/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 25/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 24/11/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 24/11/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎24T20:00:39.099379900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 24/11/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 24/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 23/11/2026 21:01:40
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 23/11/2026 21:01:40
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎23T20:00:39.719961100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 23/11/2026 21:01:23
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 23/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 22/11/2026 21:01:37
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 22/11/2026 21:01:37
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎22T20:00:38.275968600Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 22/11/2026 21:01:20
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 22/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 21/11/2026 21:01:37
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 21/11/2026 21:01:37
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎21T20:00:38.290913900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 21/11/2026 21:01:21
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 21/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 20/11/2026 21:01:39
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 20/11/2026 21:01:39
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎20T20:00:38.199969000Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 20/11/2026 21:01:22
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 20/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 19/11/2026 21:01:43
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 19/11/2026 21:01:43
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎19T20:00:39.122146200Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 19/11/2026 21:01:25
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 19/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 18/11/2026 21:01:44
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 18/11/2026 21:01:44
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎18T20:00:41.695250100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 18/11/2026 21:01:26
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 18/11/2026 21:00:41
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 17/11/2026 21:01:44
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 17/11/2026 21:01:44
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎17T20:00:43.046720300Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 17/11/2026 21:01:27
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 17/11/2026 21:00:42
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 16/11/2026 21:01:35
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 16/11/2026 21:01:35
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎16T20:00:40.009857600Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 16/11/2026 21:01:18
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 16/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 15/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 15/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎15T20:00:38.890119000Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 15/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 15/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 14/11/2026 21:01:36
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 14/11/2026 21:01:36
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎14T20:00:39.785890300Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 14/11/2026 21:01:19
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 14/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 13/11/2026 21:01:35
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 13/11/2026 21:01:35
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎13T20:00:39.674237800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 13/11/2026 21:01:18
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 13/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 12/11/2026 21:01:35
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 12/11/2026 21:01:35
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎12T20:00:40.268785500Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 12/11/2026 21:01:18
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 12/11/2026 21:00:40
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 11/11/2026 21:01:31
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 11/11/2026 21:01:31
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎11T20:00:37.840258800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 11/11/2026 21:01:14
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 11/11/2026 21:00:37
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 10/11/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 10/11/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎10T20:00:38.276807100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 10/11/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 10/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 09/11/2026 21:01:35
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 09/11/2026 21:01:35
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎09T20:00:39.121257700Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 09/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 09/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 08/11/2026 21:01:32
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 08/11/2026 21:01:32
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎08T20:00:38.514130800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 08/11/2026 21:01:15
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 08/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 07/11/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 07/11/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎07T20:00:38.932987400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 07/11/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 07/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 06/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 06/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎06T20:00:39.373595400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 06/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 06/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 05/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 05/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎05T20:00:39.905362800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 05/11/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 05/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 04/11/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 04/11/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎04T20:00:38.705533100Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 04/11/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 04/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 03/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 03/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎03T20:00:38.294475900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 03/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 03/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 02/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 02/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎02T20:00:39.258027500Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 02/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 02/11/2026 21:00:39
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 01/11/2026 21:01:34
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 01/11/2026 21:01:34
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎11‎-‎01T20:00:38.265979800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 01/11/2026 21:01:17
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 01/11/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 31/10/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 31/10/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎10‎-‎31T20:00:38.613298400Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 31/10/2026 21:01:15
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 31/10/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 30/10/2026 21:01:32
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 30/10/2026 21:01:32
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎10‎-‎30T20:00:38.304112800Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 30/10/2026 21:01:15
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+TimeCreated      : 30/10/2026 21:00:38
+Id               : 1
+LevelDisplayName : Información
+Message          : Se inició la operación de copia de seguridad.
+
+TimeCreated      : 29/10/2026 21:01:33
+Id               : 14
+LevelDisplayName : Información
+Message          : Se completó la operación de copia de seguridad.
+
+TimeCreated      : 29/10/2026 21:01:33
+Id               : 5
+LevelDisplayName : Error
+Message          : Error en la operación de copia de seguridad iniciada a las '‎2026‎-‎10‎-‎29T20:00:39.291790900Z';
+                   código de error: '0x80780166' (Copias de seguridad de Windows detectó un error al escribir datos en
+                   el destino de copia de seguridad.). Revise los detalles del evento en busca de una solución y
+                   después vuelva a ejecutar la operación de copia de seguridad una vez resuelto el problema.
+
+TimeCreated      : 29/10/2026 21:01:16
+Id               : 24
+LevelDisplayName : Información
+Message          : Se inició una nueva copia de seguridad para el volumen '{00000000-0000-0000-0000-000000000000}'
+                   ('Esp'): [motivo: 'Tamaño de volumen cambiado']. Esto puede hacer que se pierdan las versiones
+                   anteriores de las copias de seguridad cuando se complete la copia de seguridad.
+
+
