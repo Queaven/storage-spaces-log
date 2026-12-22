@@ -1,0 +1,195 @@
+
+========== WINDOWS SERVER BACKUP ==========
+
+Name                  DisplayName                           InstallState
+----                  -----------                           ------------
+Windows-Server-Backup Copias de seguridad de Windows Server    Installed
+
+
+
+========== VERSIONES DE BACKUP EN M: ==========
+wbadmin 1.0: Herramienta de línea de comandos de copia de seguridad
+(C) Copyright 2013 Microsoft Corporation. Todos los derechos reservados.
+
+Hora de copia de seguridad: 20/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/20/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {34c0389e-ecfd-45c1-a5fa-38f4cbe36730}
+
+Hora de copia de seguridad: 21/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/21/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {4495a6c3-444d-47f0-8bd5-fdb60465952c}
+
+Hora de copia de seguridad: 22/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/22/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {7d043d53-f464-418b-a265-b3e0869e9c7d}
+
+Hora de copia de seguridad: 23/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/23/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {7477781c-0658-412e-9baa-8e66d1f5116d}
+
+Hora de copia de seguridad: 24/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/24/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {1fc7acd2-e216-41ae-b19e-3accabcb98ca}
+
+Hora de copia de seguridad: 25/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/25/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {222bd704-425f-48ab-871b-1db487990fc6}
+
+Hora de copia de seguridad: 26/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/26/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {579c58fa-ffb2-493a-8129-9311b795d630}
+
+Hora de copia de seguridad: 27/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/27/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {f4ec09a6-c9fa-4320-8180-973067c24b00}
+
+Hora de copia de seguridad: 28/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/28/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {31dbbb1f-ab2f-4b22-886b-2e0a40c4665a}
+
+Hora de copia de seguridad: 29/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/29/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {43647b52-a3d9-4bb4-ad2d-dfd576b3aa9c}
+
+Hora de copia de seguridad: 30/09/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 09/30/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {efe48a26-330b-4bc1-8fa9-f861f256ee75}
+
+Hora de copia de seguridad: 01/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/01/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {6b122d3b-4466-4ac0-983d-44d91230b396}
+
+Hora de copia de seguridad: 02/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/02/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {701b0262-a751-443b-86b0-4590112ce33d}
+
+Hora de copia de seguridad: 03/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/03/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {6bb74396-2972-40a5-9ee8-f6bacb78f1da}
+
+Hora de copia de seguridad: 04/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/04/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {08e0d708-5fd6-42b2-bc50-38e07d38d787}
+
+Hora de copia de seguridad: 05/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/05/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {03e938c4-3b5a-43fb-8ee9-87e61d24f36e}
+
+Hora de copia de seguridad: 06/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/06/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {925a564f-0874-4688-ac93-8630a70896c4}
+
+Hora de copia de seguridad: 07/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/07/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {2534dc6f-47d5-4878-a2fb-08dc12cbada2}
+
+Hora de copia de seguridad: 08/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/08/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {6a6db74d-726b-4cb8-a93e-e4a569fbc1c9}
+
+Hora de copia de seguridad: 09/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/09/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {0c8fbf10-134c-4ebd-9323-19903542b1f0}
+
+Hora de copia de seguridad: 10/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/10/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {57f4a87e-3905-40a7-995b-ec5082240a42}
+
+Hora de copia de seguridad: 11/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/11/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {bbf60838-1a1a-4459-8066-d70aeb9daa09}
+
+Hora de copia de seguridad: 12/10/2025 20:00
+Destino de copia de seguridad: Disco duro etiquetado M:
+Identificador de versión: 10/12/2025-19:00
+Se puede recuperar: Volúmenes, Archivos, Aplicaciones, Reconstrucción completa, Estado del sistema
+Id. de instantánea: {b8bb24ed-fdc0-4f87-b3a5-42b8fac0132b}
+
+
+========== TAREAS PROGRAMADAS RELACIONADAS CON BACKUP ==========
+
+
+TaskName  : MDEF_BACKUP_DHCP
+TaskPath  : \
+State     : Ready
+Execute   : C:\Windows\system32\WindowsPowerShell\v1.0\powershell.exe
+Arguments : \\Mdef.es\sysvol\MDEF.ES\scripts\Backups\DHCP\Backup_DHCP_654654.ps1
+
+TaskName  : ScreenSaverFiles
+TaskPath  : \
+State     : Ready
+Execute   : robocopy
+Arguments : \\mdef.es\SYSVOL\MDEF.ES\ParaInstalaciones\Seguridad\Salvapantallas C:\Windows\MDEF\Salvapantallas\ /MIR
+
+TaskName  : Microsoft-Windows-WindowsBackup
+TaskPath  : \Microsoft\Windows\Backup\
+State     : Ready
+Execute   : %windir%\System32\wbadmin.exe
+Arguments : start backup -templateId:{9f84f6b7-b6a6-4832-b49f-bfab3f162ed9} -quiet
+
+
+
+
+========== SERVICIOS RELACIONADOS CON BACKUP ==========
+
+Name                       DisplayName                                              State   StartMode
+----                       -----------                                              -----   ---------
+BackupExecAgentAccelerator Backup Exec Remote Agent for Windows                     Running Auto
+BackupExecLockdownServer   Servidor de bloqueo de Backup Exec                       Running Auto
+bedbg                      Backup Exec Error Recording Service                      Running Auto
+mtstrmd                    Backup Exec Deduplication Multi-threaded Streaming Agent Running Manual
+PDVFSService               Backup Exec PureDisk Filesystem Service                  Stopped Manual
+
+
+
+========== CONTENIDO DE PRIMER NIVEL DE M: ==========
+
+Name                      FullName                     Mode   Length LastWriteTime
+----                      --------                     ----   ------ -------------
+$RECYCLE.BIN              M:\$RECYCLE.BIN              d--hs-        24/11/2026 14:02:32
+System Volume Information M:\System Volume Information d--hs-        09/05/2026 21:18:51
+WindowsImageBackup        M:\WindowsImageBackup        d-----        09/08/2024 21:01:05
