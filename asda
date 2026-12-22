@@ -1,0 +1,111 @@
+
+
+TaskName   : GPO________Temporal_Inventario_CORESperserver2
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\system32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoProfile -ExecutionPolicy Bypass -File "\\Mdef.es\sysvol\MDEF.ES\scripts\INFORMES\CORESperSERVER\contarcores2.ps1"
+
+TaskName   : Install-LAPS-CSE
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoProfile -File C:\Windows\MDEF\TareasProgramadas\Install-LAPS-CSE.ps1
+
+TaskName   : IOC
+TaskPath   : \
+State      : Ready
+Ejecutable : Powershell.exe
+Argumentos : -ExecutionPolicy ByPass -File \\mdef\NETLOGON\IOC\PEM.ps1
+
+TaskName   : MDEF_BACKUP_DHCP
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\system32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : \\Mdef.es\sysvol\MDEF.ES\scripts\Backups\DHCP\Backup_DHCP_654654.ps1
+
+TaskName   : MDEF_Report_SecureBoot_3
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoProfile -NonInteractive -ExecutionPolicy Bypass -File C:\Windows\mdef\Scripts\Detect-SecureBootCertUpdateStatus_MDEF_fixed.ps1 -OutputPath
+             "\\Srvcceawww01\web\Reports\SecureBoot\RESULTADOS"
+
+TaskName   : NewProfileFolder
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -File C:\Windows\MDEF\ProfileFolder\New-ProfileFolder.ps1
+
+TaskName   : Recogida Logs DHCP
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoProfile -NoLogo -File C:\windows\System32\dhcp\RecogidaLogsDHCP.ps1
+
+TaskName   : Register-Admin-Password
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoProfile -File C:\Windows\MDEF\TareasProgramadas\Register-Admin-Password.ps1
+
+TaskName   : Repair-EventlogSDDL
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoLogo -NoProfile -File C:\Windows\MDEF\TareasProgramadas\Repair-EventlogSDDL.ps1
+
+TaskName   : Restart-NSCP
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -NoLogo -NoProfile -file C:\Windows\MDEF\TareasProgramadas\Restart-NSCP.ps1
+
+TaskName   : SyncDeploymentShare
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -File C:\Windows\MDEF\SyncDeploymentShare\SyncDeploymentShare.ps1
+
+TaskName   : Update-FsrmQuota
+TaskPath   : \
+State      : Ready
+Ejecutable : C:\windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -Command "& {Get-FsrmQuota | Update-FsrmQuota -Confirm:$false}"
+
+TaskName   : CAF_UpDown_Server
+TaskPath   : \CA\
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -ExecutionPolicy Bypass -File C:\ProgramData\ITCM\CAF_UpDown\CAF_UpDown.ps1
+
+TaskName   : CA_RestartSS
+TaskPath   : \CA\
+State      : Ready
+Ejecutable : C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Argumentos : -ExecutionPolicy Bypass -File C:\ProgramData\ITCM\CA_RestartSS\CA_RestartSS.ps1
+
+TaskName   : Nagios
+TaskPath   : \CA\
+State      : Ready
+Ejecutable : powershell.exe
+Argumentos : -NoProfile -ExecutionPolicy Bypass -File "C:\Temp\Nagios\NagScripts.ps1" -Accion Instalar
+
+TaskName   : Microsoft-Windows-WindowsBackup
+TaskPath   : \Microsoft\Windows\Backup\
+State      : Ready
+Ejecutable : %windir%\System32\wbadmin.exe
+Argumentos : start backup -templateId:{9f84f6b7-b6a6-4832-b49f-bfab3f162ed9} -quiet
+
+TaskName   : FileManagement-Borrado Comun
+TaskPath   : \Microsoft\Windows\File Server Resource Manager\
+State      : Ready
+Ejecutable : PowerShell.exe
+Argumentos : -NonInteractive -Command Import-Module FileServerResourceManager; Start-FSRMFileManagementJob -Queue -RunDuration -1 -Confirm:$false -Name 'Borrado Comun'
+
+TaskName   : StorageReport-prueba
+TaskPath   : \Microsoft\Windows\File Server Resource Manager\
+State      : Disabled
+Ejecutable : PowerShell.exe
+Argumentos : -NonInteractive -Command Import-Module FileServerResourceManager; Start-FSRMStorageReport -Queue -RunDuration -1 -Confirm:$false -Name 'prueba'
+
