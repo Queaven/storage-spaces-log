@@ -1,0 +1,200 @@
+
+========== CONFIGURACION DEL TEAM ==========
+
+
+Members                : {Embedded LOM 1 Port 2, Embedded LOM 1 Port 1}
+TeamNics               : srvumelaiw02
+TeamingMode            : SwitchIndependent
+LoadBalancingAlgorithm : Dynamic
+LacpTimer              :
+Status                 : Up
+tm                     : SwitchIndependent
+lba                    : Dynamic
+lt                     :
+Caption                :
+Description            :
+ElementName            :
+InstanceID             : {8A085129-0CE2-43B1-BACD-428CD895D668}
+Name                   : srvumelaiw02
+PSComputerName         :
+CimClass               : root/StandardCimv2:MSFT_NetLbfoTeam
+CimInstanceProperties  : {Caption, Description, ElementName, InstanceID...}
+CimSystemProperties    : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+========== INTERFAZ VIRTUAL DEL TEAM ==========
+
+
+TransmitLinkSpeed        : 2 Gbps
+TransmitLinkSpeed(Mbps)  : 2000
+TransmitLinkSpeed(Gbps)  : 2
+ReceiveLinkSpeed         : 2 Gbps
+ReceiveLinkSpeed(Mbps)   : 2000
+ReceiveLinkSpeed(Gbps)   : 2
+ifAlias                  : srvumelaiw02
+InterfaceAlias           : srvumelaiw02
+Caption                  :
+Description              :
+ElementName              :
+InstanceID               : {831A69FF-A23C-426C-8A7A-6827C7E6F0CD}
+CommunicationStatus      :
+DetailedStatus           :
+HealthState              :
+InstallDate              :
+Name                     : srvumelaiw02
+OperatingStatus          :
+OperationalStatus        :
+PrimaryStatus            :
+Status                   :
+StatusDescriptions       :
+AvailableRequestedStates :
+EnabledDefault           : 2
+EnabledState             : 5
+OtherEnabledState        :
+RequestedState           : 12
+TimeOfLastStateChange    :
+TransitioningToState     : 12
+FailureReason            :
+InterfaceDescription     : Microsoft Network Adapter Multiplexor Driver
+NumberOfFailures         :
+Team                     : srvumelaiw02
+Default                  : True
+Primary                  : True
+VlanID                   :
+PSComputerName           :
+CimClass                 : root/StandardCimv2:MSFT_NetLbfoTeamNic
+CimInstanceProperties    : {Caption, Description, ElementName, InstanceID...}
+CimSystemProperties      : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+========== CONFIGURACION IP COMPLETA ==========
+
+
+ComputerName         : SRVUMELAIW02
+InterfaceAlias       : srvumelaiw02
+InterfaceIndex       : 4
+InterfaceDescription : Microsoft Network Adapter Multiplexor Driver
+CompartmentId        : 1
+NetAdapter           : MSFT_NetAdapter (CreationClassName = "MSFT_NetAdapter", DeviceID = "{831A69FF-A23C-426C-8A7A-6827C7E6F0CD}", SystemCreationClassName = "CIM_NetworkPort", SystemName =
+                       "SRVUMELAIW02.MDEF.es")
+NetCompartment       : MSFT_NetCompartment (InstanceID = ";55;")
+NetIPv6Interface     :
+NetIPv4Interface     : MSFT_NetIPInterface (Name = "?55?55;", CreationClassName = "", SystemCreationClassName = "", SystemName = "")
+NetProfile           : MSFT_NetConnectionProfile (InstanceID = "{831A69FF-A23C-426C-8A7A-6827C7E6F0CD}")
+AllIPAddresses       : {10.70.30.65}
+IPv6Address          : {}
+IPv6TemporaryAddress : {}
+IPv6LinkLocalAddress : {}
+IPv4Address          : {10.70.30.65}
+IPv6DefaultGateway   :
+IPv4DefaultGateway   : {MSFT_NetRoute (InstanceID = ":8:8:8:9:55?55;:8A:8?:8;?@55;")}
+DNSServer            : {MSFT_DNSClientServerAddress (Name = "4", CreationClassName = "", SystemCreationClassName = "", SystemName = "23"), MSFT_DNSClientServerAddress (Name = "4", CreationClassName =
+                       "", SystemCreationClassName = "", SystemName = "2")}
+Detailed             : True
+
+
+
+
+========== DNS ==========
+
+InterfaceAlias AddressFamily ServerAddresses
+-------------- ------------- ---------------
+srvumelaiw02               2 {10.7.116.70, 10.7.116.73, 10.7.116.74, 10.7.116.72}
+srvumelaiw02              23 {}
+
+
+
+========== RUTAS ==========
+
+DestinationPrefix  NextHop      RouteMetric InterfaceMetric
+-----------------  -------      ----------- ---------------
+255.255.255.255/32 0.0.0.0              256
+224.0.0.0/4        0.0.0.0              256
+10.70.30.127/32    0.0.0.0              256
+10.70.30.65/32     0.0.0.0              256
+10.70.30.64/26     0.0.0.0              256
+0.0.0.0/0          10.70.30.126         256
+
+
+
+========== VLAN Y PROPIEDADES AVANZADAS ==========
+
+Name                  DisplayName                        DisplayValue
+----                  -----------                        ------------
+Embedded LOM 1 Port 2 802.3az EEE (Copper Only)          Disable
+Embedded LOM 1 Port 2 Flow Control                       Auto Negotiation
+Embedded LOM 1 Port 2 Interrupt Moderation               Enabled
+Embedded LOM 1 Port 2 Jumbo Mtu                          1514
+Embedded LOM 1 Port 2 Large Send Offload V2 (IPv4)       Enabled
+Embedded LOM 1 Port 2 Large Send Offload V2 (IPv6)       Enabled
+Embedded LOM 1 Port 2 Maximum Number of RSS Queues       RSS 1 Queue
+Embedded LOM 1 Port 2 ARP Offload                        Enabled
+Embedded LOM 1 Port 2 NS Offload                         Enabled
+Embedded LOM 1 Port 2 Priority & VLAN                    Priority & VLAN Enabled
+Embedded LOM 1 Port 2 Receive Buffers                    Default
+Embedded LOM 1 Port 2 Receive Side Scaling               Enabled
+Embedded LOM 1 Port 2 Speed & Duplex (Copper Only)       Auto Negotiation
+Embedded LOM 1 Port 2 TCP/UDP Checksum Offload (IPv4)    Rx & Tx Enabled
+Embedded LOM 1 Port 2 TCP/UDP Checksum Offload (IPv6)    Rx & Tx Enabled
+Embedded LOM 1 Port 2 Transmit Buffers                   500
+Embedded LOM 1 Port 2 Virtual Machine Queues             Disabled
+Embedded LOM 1 Port 2 VMQ VLAN Filtering                 Disable
+Embedded LOM 1 Port 2 Wake on Magic Packet               Enabled
+Embedded LOM 1 Port 2 Wake on Pattern Match              Enabled
+Embedded LOM 1 Port 2 EEE Control Policies (Copper Only) Optimal Power and Performance
+Embedded LOM 1 Port 2 Network Address
+Embedded LOM 1 Port 2 VLAN ID                            0
+Embedded LOM 1 Port 2 Ethernet@WireSpeed (Copper Only)   Enable
+Embedded LOM 1 Port 2 WOL Speed (Copper Only)            Lowest Speed Advertised
+Embedded LOM 1 Port 1 802.3az EEE (Copper Only)          Disable
+Embedded LOM 1 Port 1 Flow Control                       Auto Negotiation
+Embedded LOM 1 Port 1 Interrupt Moderation               Enabled
+Embedded LOM 1 Port 1 Jumbo Mtu                          1514
+Embedded LOM 1 Port 1 Large Send Offload V2 (IPv4)       Enabled
+Embedded LOM 1 Port 1 Large Send Offload V2 (IPv6)       Enabled
+Embedded LOM 1 Port 1 Maximum Number of RSS Queues       RSS 1 Queue
+Embedded LOM 1 Port 1 ARP Offload                        Enabled
+Embedded LOM 1 Port 1 NS Offload                         Enabled
+Embedded LOM 1 Port 1 Priority & VLAN                    Priority & VLAN Enabled
+Embedded LOM 1 Port 1 Receive Buffers                    Default
+Embedded LOM 1 Port 1 Receive Side Scaling               Enabled
+Embedded LOM 1 Port 1 Speed & Duplex (Copper Only)       Auto Negotiation
+Embedded LOM 1 Port 1 TCP/UDP Checksum Offload (IPv4)    Rx & Tx Enabled
+Embedded LOM 1 Port 1 TCP/UDP Checksum Offload (IPv6)    Rx & Tx Enabled
+Embedded LOM 1 Port 1 Transmit Buffers                   500
+Embedded LOM 1 Port 1 Virtual Machine Queues             Disabled
+Embedded LOM 1 Port 1 VMQ VLAN Filtering                 Disable
+Embedded LOM 1 Port 1 Wake on Magic Packet               Enabled
+Embedded LOM 1 Port 1 Wake on Pattern Match              Enabled
+Embedded LOM 1 Port 1 EEE Control Policies (Copper Only) Optimal Power and Performance
+Embedded LOM 1 Port 1 Network Address
+Embedded LOM 1 Port 1 VLAN ID                            0
+Embedded LOM 1 Port 1 Ethernet@WireSpeed (Copper Only)   Enable
+Embedded LOM 1 Port 1 WOL Speed (Copper Only)            Lowest Speed Advertised
+
+
+
+========== ENLACES Y CONTROLADORES ==========
+
+
+Name                 : Embedded LOM 1 Port 2
+InterfaceDescription : Broadcom NetXtreme Gigabit Ethernet #2
+DriverInformation    : Driver Date 2017-09-04 Version 20.6.0.6 NDIS 6.30
+DriverFileName       : b57nd60a.sys
+DriverVersion        : 20.6.0.6
+MacAddress           : 98-F2-B3-2C-BD-8D
+LinkSpeed            : 1 Gbps
+
+Name                 : Embedded LOM 1 Port 1
+InterfaceDescription : Broadcom NetXtreme Gigabit Ethernet
+DriverInformation    : Driver Date 2017-09-04 Version 20.6.0.6 NDIS 6.30
+DriverFileName       : b57nd60a.sys
+DriverVersion        : 20.6.0.6
+MacAddress           : 98-F2-B3-2C-BD-8C
+LinkSpeed            : 1 Gbps
+
+
