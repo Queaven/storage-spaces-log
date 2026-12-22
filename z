@@ -1,0 +1,162 @@
+
+========== NIC TEAMING ==========
+
+
+Members                : {Embedded LOM 1 Port 2, Embedded LOM 1 Port 1}
+TeamNics               : srvumelaiw02
+TeamingMode            : SwitchIndependent
+LoadBalancingAlgorithm : Dynamic
+LacpTimer              :
+Status                 : Up
+tm                     : SwitchIndependent
+lba                    : Dynamic
+lt                     :
+Caption                :
+Description            :
+ElementName            :
+InstanceID             : {8A085129-0CE2-43B1-BACD-428CD895D668}
+Name                   : srvumelaiw02
+PSComputerName         :
+CimClass               : root/StandardCimv2:MSFT_NetLbfoTeam
+CimInstanceProperties  : {Caption, Description, ElementName, InstanceID...}
+CimSystemProperties    : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+========== MIEMBROS DE TEAMING ==========
+
+
+AdministrativeMode       : Active
+OperationalStatus        : Active
+FailureReason            : NoFailure
+TransmitLinkSpeed        : 1 Gbps
+TransmitLinkSpeed(Mbps)  : 1000
+TransmitLinkSpeed(Gbps)  : 1
+ReceiveLinkSpeed         : 1 Gbps
+ReceiveLinkSpeed(Mbps)   : 1000
+ReceiveLinkSpeed(Gbps)   : 1
+am                       : Active
+ifAlias                  : Embedded LOM 1 Port 2
+InterfaceAlias           : Embedded LOM 1 Port 2
+Caption                  :
+Description              :
+ElementName              :
+InstanceID               : {8566C1DE-5E9A-4B46-BDC0-B71D08082DC8}
+CommunicationStatus      :
+DetailedStatus           :
+HealthState              :
+InstallDate              :
+Name                     : Embedded LOM 1 Port 2
+OperatingStatus          :
+PrimaryStatus            :
+Status                   :
+StatusDescriptions       :
+AvailableRequestedStates :
+EnabledDefault           : 2
+EnabledState             : 5
+OtherEnabledState        :
+RequestedState           : 12
+TimeOfLastStateChange    :
+TransitioningToState     : 12
+InterfaceDescription     : Broadcom NetXtreme Gigabit Ethernet #2
+NumberOfFailures         :
+Team                     : srvumelaiw02
+OperationalMode          : 0
+PSComputerName           :
+CimClass                 : root/StandardCimv2:MSFT_NetLbfoTeamMember
+CimInstanceProperties    : {Caption, Description, ElementName, InstanceID...}
+CimSystemProperties      : Microsoft.Management.Infrastructure.CimSystemProperties
+
+AdministrativeMode       : Active
+OperationalStatus        : Active
+FailureReason            : NoFailure
+TransmitLinkSpeed        : 1 Gbps
+TransmitLinkSpeed(Mbps)  : 1000
+TransmitLinkSpeed(Gbps)  : 1
+ReceiveLinkSpeed         : 1 Gbps
+ReceiveLinkSpeed(Mbps)   : 1000
+ReceiveLinkSpeed(Gbps)   : 1
+am                       : Active
+ifAlias                  : Embedded LOM 1 Port 1
+InterfaceAlias           : Embedded LOM 1 Port 1
+Caption                  :
+Description              :
+ElementName              :
+InstanceID               : {95306AA2-FD32-43EF-8EDC-BA92471DA3C3}
+CommunicationStatus      :
+DetailedStatus           :
+HealthState              :
+InstallDate              :
+Name                     : Embedded LOM 1 Port 1
+OperatingStatus          :
+PrimaryStatus            :
+Status                   :
+StatusDescriptions       :
+AvailableRequestedStates :
+EnabledDefault           : 2
+EnabledState             : 5
+OtherEnabledState        :
+RequestedState           : 12
+TimeOfLastStateChange    :
+TransitioningToState     : 12
+InterfaceDescription     : Broadcom NetXtreme Gigabit Ethernet
+NumberOfFailures         :
+Team                     : srvumelaiw02
+OperationalMode          : 0
+PSComputerName           :
+CimClass                 : root/StandardCimv2:MSFT_NetLbfoTeamMember
+CimInstanceProperties    : {Caption, Description, ElementName, InstanceID...}
+CimSystemProperties      : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+========== ADAPTADORES DE RED ==========
+
+Name                      InterfaceDescription                         Status      MacAddress        LinkSpeed InterfaceIndex
+----                      --------------------                         ------      ----------        --------- --------------
+Embedded LOM 1 Port 4     Broadcom NetXtreme Gigabit Ethernet #4       Not Present 98-F2-B3-2C-BD-8F 0 bps                  6
+Embedded LOM 1 Port 3     Broadcom NetXtreme Gigabit Ethernet #3       Not Present 98-F2-B3-2C-BD-8E 0 bps                  3
+Embedded LOM 1 Port 2     Broadcom NetXtreme Gigabit Ethernet #2       Up          98-F2-B3-2C-BD-8D 1 Gbps                 5
+Embedded LOM 1 Port 1     Broadcom NetXtreme Gigabit Ethernet          Up          98-F2-B3-2C-BD-8C 1 Gbps                 7
+Conexión de área local* 1 Microsoft Kernel Debug Network Adapter       Not Present                   0 bps                  2
+srvumelaiw02              Microsoft Network Adapter Multiplexor Driver Up          98-F2-B3-2C-BD-8D 2 Gbps                 4
+
+
+
+========== CONFIGURACION IP ==========
+
+
+ComputerName         : SRVUMELAIW02
+InterfaceAlias       : srvumelaiw02
+InterfaceIndex       : 4
+InterfaceDescription : Microsoft Network Adapter Multiplexor Driver
+CompartmentId        : 1
+NetAdapter           : MSFT_NetAdapter (CreationClassName = "MSFT_NetAdapter", DeviceID = "{831A69FF-A23C-426C-8A7A-6827C7E6F0CD}", SystemCreationClassName = "CIM_NetworkPort", SystemName =
+                       "SRVUMELAIW02.MDEF.es")
+NetCompartment       : MSFT_NetCompartment (InstanceID = ";55;")
+NetIPv6Interface     :
+NetIPv4Interface     : MSFT_NetIPInterface (Name = "?55?55;", CreationClassName = "", SystemCreationClassName = "", SystemName = "")
+NetProfile           : MSFT_NetConnectionProfile (InstanceID = "{831A69FF-A23C-426C-8A7A-6827C7E6F0CD}")
+AllIPAddresses       : {10.70.30.65}
+IPv6Address          : {}
+IPv6TemporaryAddress : {}
+IPv6LinkLocalAddress : {}
+IPv4Address          : {10.70.30.65}
+IPv6DefaultGateway   :
+IPv4DefaultGateway   : {MSFT_NetRoute (InstanceID = ":8:8:8:9:55?55;:8A:8?:8;?@55;")}
+DNSServer            : {MSFT_DNSClientServerAddress (Name = "4", CreationClassName = "", SystemCreationClassName = "", SystemName = "23"), MSFT_DNSClientServerAddress (Name = "4", CreationClassName =
+                       "", SystemCreationClassName = "", SystemName = "2")}
+Detailed             : True
+
+
+
+
+========== DIRECCIONES IP ==========
+
+InterfaceAlias              AddressFamily IPAddress   PrefixLength PrefixOrigin
+--------------              ------------- ---------   ------------ ------------
+Loopback Pseudo-Interface 1          IPv6 ::1                  128    WellKnown
+srvumelaiw02                         IPv4 10.70.30.65           26       Manual
+Loopback Pseudo-Interface 1          IPv4 127.0.0.1              8    WellKnown
