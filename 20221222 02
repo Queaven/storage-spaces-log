@@ -1,0 +1,265 @@
+PS C:\Users\aumel05.MDEF> Write-Host "`n========== SISTEMA OPERATIVO ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_OperatingSystem |
+>> Select-Object `
+>>     Caption,
+>>     Version,
+>>     BuildNumber,
+>>     OSArchitecture,
+>>     OperatingSystemSKU,
+>>     InstallDate,
+>>     LastBootUpTime,
+>>     WindowsDirectory |
+>> Format-List
+>>
+>> Write-Host "`n========== INFORMACION DEL EQUIPO ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_ComputerSystem |
+>> Select-Object `
+>>     Manufacturer,
+>>     Model,
+>>     SystemType,
+>>     Domain,
+>>     PartOfDomain,
+>>     TotalPhysicalMemory,
+>>     NumberOfProcessors,
+>>     NumberOfLogicalProcessors |
+>> Format-List
+>>
+>> Write-Host "`n========== PROCESADORES ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_Processor |
+>> Select-Object `
+>>     Name,
+>>     Manufacturer,
+>>     NumberOfCores,
+>>     NumberOfLogicalProcessors,
+>>     MaxClockSpeed |
+>> Format-List
+>>
+>> Write-Host "`n========== BIOS / FIRMWARE ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_BIOS |
+>> Select-Object `
+>>     Manufacturer,
+>>     SMBIOSBIOSVersion,
+>>     ReleaseDate,
+>>     SerialNumber |
+>> Format-List
+>>
+>> Write-Host "`n========== PLACA BASE ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_BaseBoard |
+>> Select-Object `
+>>     Manufacturer,
+>>     Product,
+>>     Version |
+>> Format-List
+>>
+>> Write-Host "`n========== IDIOMA Y CONFIGURACION REGIONAL ==========" -ForegroundColor Cyan
+>>
+>> Get-WinSystemLocale
+>>
+>> Get-WinUILanguageOverride
+>>
+>> Get-Culture
+>>
+>> Write-Host "`n========== VERSION DE POWERSHELL ==========" -ForegroundColor Cyan
+>>
+>> $PSVersionTable
+>>
+>> Write-Host "`n========== CONTROLADORAS DE ALMACENAMIENTO ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_SCSIController |
+>> Select-Object `
+>>     Name,
+>>     Manufacturer,
+>>     DriverVersion,
+>>     Status,
+>>     DeviceID |
+>> Format-List
+>>
+>> Write-Host "`n========== CONTROLADORAS DE DISCO ==========" -ForegroundColor Cyan
+>>
+>> Get-CimInstance Win32_IDEController |
+>> Select-Object `
+>>     Name,
+>>     Manufacturer,
+>>     Status,
+>>     DeviceID |
+>> Format-List
+
+========== SISTEMA OPERATIVO ==========
+
+
+Caption            : Microsoft Windows Server 2016 Standard
+Version            : 10.0.14393
+BuildNumber        : 14393
+OSArchitecture     : 64 bits
+OperatingSystemSKU : 7
+InstallDate        : 29/10/2019 12:35:47
+LastBootUpTime     : 15/12/2026 4:13:22
+WindowsDirectory   : C:\Windows
+
+
+
+
+========== INFORMACION DEL EQUIPO ==========
+
+
+Manufacturer              : HP
+Model                     : ProLiant DL360 Gen9
+SystemType                : x64-based PC
+Domain                    : MDEF.es
+PartOfDomain              : True
+TotalPhysicalMemory       : 137302740992
+NumberOfProcessors        : 2
+NumberOfLogicalProcessors : 40
+
+
+
+
+========== PROCESADORES ==========
+
+
+Name                      : Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
+Manufacturer              : GenuineIntel
+NumberOfCores             : 10
+NumberOfLogicalProcessors : 20
+MaxClockSpeed             : 2197
+
+Name                      : Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
+Manufacturer              : GenuineIntel
+NumberOfCores             : 10
+NumberOfLogicalProcessors : 20
+MaxClockSpeed             : 2197
+
+
+
+
+========== BIOS / FIRMWARE ==========
+
+
+Manufacturer      : HP
+SMBIOSBIOSVersion : P89
+ReleaseDate       : 21/07/2019 2:00:00
+SerialNumber      : CZJ74600DK
+
+
+
+
+========== PLACA BASE ==========
+
+
+Manufacturer : HP
+Product      : ProLiant DL360 Gen9
+Version      :
+
+
+
+
+========== IDIOMA Y CONFIGURACION REGIONAL ==========
+
+LCID             Name             DisplayName
+----             ----             -----------
+3082             es-ES            Español (España)
+3082             es-ES            Español (España)
+
+========== VERSION DE POWERSHELL ==========
+
+Key   : PSVersion
+Value : 5.1.14393.9782
+Name  : PSVersion
+
+
+Key   : PSEdition
+Value : Desktop
+Name  : PSEdition
+
+
+Key   : PSCompatibleVersions
+Value : {1.0, 2.0, 3.0, 4.0...}
+Name  : PSCompatibleVersions
+
+
+Key   : BuildVersion
+Value : 10.0.14393.9782
+Name  : BuildVersion
+
+
+Key   : CLRVersion
+Value : 4.0.30319.42000
+Name  : CLRVersion
+
+
+Key   : WSManStackVersion
+Value : 3.0
+Name  : WSManStackVersion
+
+
+Key   : PSRemotingProtocolVersion
+Value : 2.3
+Name  : PSRemotingProtocolVersion
+
+
+Key   : SerializationVersion
+Value : 1.1.0.1
+Name  : SerializationVersion
+
+
+========== CONTROLADORAS DE ALMACENAMIENTO ==========
+
+
+
+
+Name          : Controladora de espacios de almacenamiento de Microsoft
+Manufacturer  : Microsoft
+DriverVersion :
+Status        : OK
+DeviceID      : ROOT\SPACEPORT\0000
+
+Name          : Controlador de bucle invertido VHD de Microsoft
+Manufacturer  : Microsoft
+DriverVersion :
+Status        : OK
+DeviceID      : {8E7BD593-6E6C-4C52-86A6-77175494DD8E}\MSVHDHBA\1&3030E83&0&01
+
+Name          : Smart Array P440ar Controller
+Manufacturer  : Microsemi Corporation.
+DriverVersion :
+Status        : OK
+DeviceID      : PCI\VEN_103C&DEV_3239&SUBSYS_21C0103C&REV_01\4&15F1AF05&0&0008
+
+Name          : Dispositivo de almacenamiento SCSI conectado por USB (UAS)
+Manufacturer  : Dispositivo compatible con SCSI conectado por USB (UAS)
+DriverVersion :
+Status        : OK
+DeviceID      : USB\VID_152D&PID_0578\MSFT300123456789ABCDEF
+
+
+
+
+========== CONTROLADORAS DE DISCO ==========
+
+
+Name         : Controladora SATA AHCI estándar
+Manufacturer : Controladora SATA AHCI estándar
+Status       : OK
+DeviceID     : PCI\VEN_8086&DEV_8D02&SUBSYS_8030103C&REV_05\3&11583659&0&FA
+
+
+
+PS C:\Users\aumel05.MDEF> DISM /Online /Get-CurrentEdition
+
+Herramienta Administración y mantenimiento de imágenes de implementación
+Versión: 10.0.14393.4169
+
+Versión de imagen: 10.0.14393.7426
+
+
+Error: 87
+
+Opción get-currentedition desconocida.
+Para obtener más información, ejecute DISM.exe /? para ver la ayuda.
+
+El archivo de registro de DISM se encuentra en C:\Windows\Logs\DISM\dism.log
