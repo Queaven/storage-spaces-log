@@ -1,0 +1,189 @@
+=== 1. TEAMING ===
+
+Name         Status       TeamingMode LoadBalancingAlgorithm Members
+----         ------       ----------- ---------------------- -------
+SRVUMELBKW01     Up SwitchIndependent                Dynamic {Ethernet 2, Ethernet}
+
+
+
+=== 2. ADAPTADORES FISICOS ===
+
+Name                  Status       LinkSpeed InterfaceDescription
+----                  ------       --------- --------------------
+Embedded LOM 1 Port 4 Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331i Adapter #4
+Ethernet              Up           1 Gbps    HPE Ethernet 1Gb 4-port 331T Adapter #2
+Ethernet 4            Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331T Adapter #7
+Ethernet 2            Up           1 Gbps    HPE Ethernet 1Gb 4-port 331T Adapter #5
+Embedded LOM 1 Port 3 Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331i Adapter #3
+SRVUMELBKW01          Up           2 Gbps    Microsoft Network Adapter Multiplexor Driver
+Embedded LOM 1 Port 1 Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331i Adapter
+Ethernet 3            Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331T Adapter #6
+Embedded LOM 1 Port 2 Disconnected 0 bps     HPE Ethernet 1Gb 4-port 331i Adapter #8
+
+
+
+=== 3. CONFIGURACION IP ===
+
+
+InterfaceAlias     : SRVUMELBKW01
+IPv4Address        : {10.70.30.66}
+IPv4DefaultGateway : {MSFT_NetRoute (InstanceID = ":8:8:8:9:55;?55;:8A:8?:8;?@55;")}
+DNSServer          : {MSFT_DNSClientServerAddress (Name = "14", CreationClassName = "", SystemCreationClassName = "",
+                     SystemName = "23"), MSFT_DNSClientServerAddress (Name = "14", CreationClassName = "",
+                     SystemCreationClassName = "", SystemName = "2")}
+
+
+
+
+=== 4. DNS ===
+
+
+ServerAddresses : {10.70.30.65, 10.7.113.10}
+
+
+
+
+=== 5. CONECTIVIDAD GATEWAY ===
+
+
+=== 6. CONECTIVIDAD CONTROLADOR DE DOMINIO ===
+
+=== 7. RESOLUCION DNS DEL DOMINIO ===
+
+=== 8. CANAL SEGURO DEL DOMINIO ===
+DETALLADO: Se está realizando la operación "Test-ComputerSecureChannel" en el destino "SRVUMELBKW01".
+DETALLADO: El canal seguro entre el equipo local y el dominio MDEF.es está en buen estado.
+Source       Destination  IPV4Address IPV6Address Bytes Time(ms)
+------       -----------  ----------- ----------- ----- --------
+SRVUMELBKW01 10.70.30.126                         32    0
+SRVUMELBKW01 10.70.30.126                         32    0
+SRVUMELBKW01 10.70.30.65  10.70.30.65             32    0
+SRVUMELBKW01 10.70.30.65  10.70.30.65             32    0
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.73
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.12
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.4
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.3
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.2
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.10
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.1
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.72
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.70
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.25
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.13
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.28
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.74
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.11
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.27
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.113.26
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.76
+
+
+Name       : MDEF.es
+QueryType  : A
+TTL        : 32219
+Section    : Answer
+IP4Address : 10.7.116.75
+
+True
+
