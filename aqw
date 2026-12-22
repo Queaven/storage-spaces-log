@@ -1,0 +1,749 @@
+
+
+    Directorio: S:\RecoveryInventory\Drivers
+
+
+Mode                LastWriteTime         Length Name
+----                -------------         ------ ----
+d-----       22/12/2026     17:56                P440ar
+
+Driver           : oem0.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\prnms009.inf_amd64_bd3f6a64dee1535d\prnms009.inf
+InBox            : False
+CatalogFile      : prnms009.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.0
+
+
+Driver           : oem1.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\prnms001.inf_amd64_10bd6dee10a7dfd0\prnms001.inf
+InBox            : False
+CatalogFile      : prnms001.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.0
+
+
+Driver           : oem10.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_4616c3de1949be6d\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 6.1.7601.17514
+
+
+Driver           : oem11.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\oemsetup.inf_amd64_9e2bf606b343d0fc\oemsetup.inf
+InBox            : False
+CatalogFile      : ricu0n.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Ricoh
+Date             : 11/07/2019 0:00:00
+Version          : 4.23.0.0
+
+
+Driver           : oem12.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\okw3c03z.inf_amd64_91252fb3bd636ed3\okw3c03z.inf
+InBox            : False
+CatalogFile      : OKW3C03Z.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : OKI
+Date             : 11/08/2018 0:00:00
+Version          : 1.5.7.0
+
+
+Driver           : oem13.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpcu230u.inf_amd64_b4ca9c64e272def6\hpcu230u.inf
+InBox            : False
+CatalogFile      : hpcu230u.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 24/05/2019 0:00:00
+Version          : 61.230.1.24296
+
+
+Driver           : oem14.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpcu220u.inf_amd64_3a539e3edc4c661f\hpcu220u.inf
+InBox            : False
+CatalogFile      : hpcu220u.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 20/08/2018 0:00:00
+Version          : 61.220.1.23510
+
+
+Driver           : oem15.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\prnhp002.inf_amd64_04d05d1f6a90ea24\prnhp002.inf
+InBox            : False
+CatalogFile      : PRNHP002.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 21/06/2006 0:00:00
+Version          : 6.1.7600.16385
+
+
+Driver           : oem16.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpi93del.inf_amd64_551e107c67991b52\hpi93del.inf
+InBox            : False
+CatalogFile      : hpi93del.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 30/05/2019 0:00:00
+Version          : 61.192.11805.100
+
+
+Driver           : oem17.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\brprc16a.inf_amd64_6fd74e0e5a5ef7b8\brprc16a.inf
+InBox            : False
+CatalogFile      : BRPRC16A.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Brother
+Date             : 09/11/2023 0:00:00
+Version          : 1.11.0.0
+
+
+Driver           : oem18.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpygid29.inf_amd64_6abefbdd9a882aa7\hpygid29.inf
+InBox            : False
+CatalogFile      : hpygid29.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 03/12/2020 0:00:00
+Version          : 29.117.2.8550
+
+
+Driver           : oem19.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpesclscan.inf_amd64_1f8386b219e309ca\hpesclscan.inf
+InBox            : False
+CatalogFile      : HPEsclScan.CAT
+ClassName        : Image
+ClassGuid        : {6BDD1FC6-810F-11D0-BEC7-08002BE2092F}
+ClassDescription : Dispositivos de imagen
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 10/11/2018 0:00:00
+Version          : 49.0.4550.0
+
+
+Driver           : oem2.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpqilo3chif2016.inf_amd64_ef25fa00e3dd7d31\hpqilo3chif2016.inf
+InBox            : False
+CatalogFile      : hpqilo3chif2016.cat
+ClassName        : System management
+ClassGuid        : {8B92323F-164C-4D11-91E9-592C0B3FAF74}
+ClassDescription : System management
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Hewlett Packard Enterprise
+Date             : 13/08/2018 0:00:00
+Version          : 4.0.0.0
+
+
+Driver           : oem20.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\k57nd60a.inf_amd64_c4caf92e51701a04\k57nd60a.inf
+InBox            : False
+CatalogFile      : k57nd60a.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Adaptadores de red
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Broadcom
+Date             : 30/10/2013 0:00:00
+Version          : 15.6.0.14
+
+
+Driver           : oem21.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\b57nd60a.inf_amd64_e21073747f64bc43\b57nd60a.inf
+InBox            : False
+CatalogFile      : b57nd60a.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Adaptadores de red
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Broadcom
+Date             : 04/09/2017 0:00:00
+Version          : 20.6.0.6
+
+
+Driver           : oem22.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\b57ports.inf_amd64_573ef959f90a639c\b57ports.inf
+InBox            : False
+CatalogFile      : B57Ports.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Adaptadores de red
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Broadcom
+Date             : 15/10/2012 0:00:00
+Version          : 1.0.0.3
+
+
+Driver           : oem23.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ql2x00.inf_amd64_8ab48ceb3f3939e0\ql2x00.inf
+InBox            : False
+CatalogFile      : ql2300.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Controladoras de almacenamiento
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : QLogic
+Date             : 17/11/2010 0:00:00
+Version          : 9.1.9.25
+
+
+Driver           : oem24.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpreststub.inf_amd64_52b8b3765dac4d96\hpreststub.inf
+InBox            : False
+CatalogFile      : HPRestStub.CAT
+ClassName        : USB
+ClassGuid        : {36FC9E60-C465-11CF-8056-444553540000}
+ClassDescription : Controladoras de bus serie universal
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Hewlett-Packard
+Date             : 11/11/2018 0:00:00
+Version          : 49.0.4395.18315
+
+
+Driver           : oem25.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpygid29_v4.inf_amd64_ea9f64b47fdaa6d2\hpygid29_v4.inf
+InBox            : False
+CatalogFile      : hpygid29_v4.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 03/12/2020 0:00:00
+Version          : 29.117.2.8550
+
+
+Driver           : oem26.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_dcef07064d319714\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.3686
+
+
+Driver           : oem27.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpwinusbstub.inf_amd64_0cf639ad6831ce25\hpwinusbstub.inf
+InBox            : False
+CatalogFile      : HPWinUSBStub.CAT
+ClassName        : USB
+ClassGuid        : {36FC9E60-C465-11CF-8056-444553540000}
+ClassDescription : Controladoras de bus serie universal
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Hewlett-Packard
+Date             : 11/11/2018 0:00:00
+Version          : 49.0.4395.18315
+
+
+Driver           : oem28.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\okw3c03z.inf_amd64_766131f35cea6f0e\okw3c03z.inf
+InBox            : False
+CatalogFile      : OKW3C03Z.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : OKI
+Date             : 31/10/2019 0:00:00
+Version          : 1.7.0.0
+
+
+Driver           : oem29.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_addb31f9bff9e936\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.4046
+
+
+Driver           : oem3.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\b57nd60a.inf_amd64_bb93cea7f45e548d\b57nd60a.inf
+InBox            : False
+CatalogFile      : b57nd60a.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Adaptadores de red
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Hewlett-Packard Company
+Date             : 01/08/2018 0:00:00
+Version          : 214.0.0.0
+
+
+Driver           : oem30.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_jfb0de.inf_amd64_986ff3dcf20c5a10\e_jfb0de.inf
+InBox            : False
+CatalogFile      : E_JFB0DE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 21/11/2024 0:00:00
+Version          : 2.90.0.0
+
+
+Driver           : oem31.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_jfb0de.inf_amd64_88127d771f012a24\e_jfb0de.inf
+InBox            : False
+CatalogFile      : E_JFB0DE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 28/08/2017 0:00:00
+Version          : 2.68.3.0
+
+
+Driver           : oem32.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\brpri10b.inf_amd64_6a89438862dab943\brpri10b.inf
+InBox            : False
+CatalogFile      : brpri10b.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Brother
+Date             : 08/01/2010 0:00:00
+Version          : 1.0.0.0
+
+
+Driver           : oem33.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\r4p00.inf_amd64_a5206d4cfd94266a\r4p00.inf
+InBox            : False
+CatalogFile      : r4p00.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : RICOH
+Date             : 11/04/2019 0:00:00
+Version          : 1.14.0.0
+
+
+Driver           : oem34.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\okbac021.inf_amd64_7d3b7030fd8aa75d\okbac021.inf
+InBox            : False
+CatalogFile      : OKBAC021.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : OKI
+Date             : 04/04/2010 0:00:00
+Version          : 1.0.7.0
+
+
+Driver           : oem35.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_jfb0de.inf_amd64_14140c04f3484898\e_jfb0de.inf
+InBox            : False
+CatalogFile      : E_JFB0DE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 26/06/2025 0:00:00
+Version          : 2.122.0.0
+
+
+Driver           : oem36.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpvpl09.inf_amd64_cccc8cf3d1ee331e\hpvpl09.inf
+InBox            : False
+CatalogFile      : hpvpl09.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 06/09/2012 0:00:00
+Version          : 9.84.0.1189
+
+
+Driver           : oem37.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_amd64_c62e9f8067f98247\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.19041.906
+
+
+Driver           : oem38.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\prnge001.inf_amd64_1daeee8f3aa30fcb\prnge001.inf
+InBox            : False
+CatalogFile      : prnge001.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.19041.1
+
+
+Driver           : oem39.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_wf1sje.inf_amd64_2b2355702996a064\e_wf1sje.inf
+InBox            : False
+CatalogFile      : E_WF1SJE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 18/10/2020 0:00:00
+Version          : 2.62.1.0
+
+
+Driver           : oem4.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\wellsburgsystem.inf_amd64_4d42156802cde471\wellsburgsystem.inf
+InBox            : False
+CatalogFile      : Wellsburg.cat
+ClassName        : System
+ClassGuid        : {4D36E97D-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Dispositivos del sistema
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : INTEL
+Date             : 03/08/2016 0:00:00
+Version          : 10.1.2.77
+
+
+Driver           : oem40.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpge522a_x64.inf_amd64_86c9937d077f16a9\hpge522a_x64.inf
+InBox            : False
+CatalogFile      : hpge522a_x64.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : HP
+Date             : 11/04/2019 0:00:00
+Version          : 8.0.1329.6488
+
+
+Driver           : oem41.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\brprc12a.inf_amd64_0a72dc1e84097b7f\brprc12a.inf
+InBox            : False
+CatalogFile      : BRPRC12A.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Brother
+Date             : 09/03/2015 0:00:00
+Version          : 1.16.0.0
+
+
+Driver           : oem42.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_f48fa82bec580608\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.4704
+
+
+Driver           : oem43.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_wf1wme.inf_amd64_f9f966286ce68904\e_wf1wme.inf
+InBox            : False
+CatalogFile      : E_WF1WME.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 23/09/2020 0:00:00
+Version          : 3.2.0.0
+
+
+Driver           : oem44.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_jf1wme.inf_x86_5c459b728cb82c81\e_jf1wme.inf
+InBox            : False
+CatalogFile      : E_JF1WME.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 23/09/2020 0:00:00
+Version          : 3.2.0.0
+
+
+Driver           : oem45.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_6240f10271a3cadf\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.5291
+
+
+Driver           : oem46.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_gf1gqe.inf_amd64_d7e36c9a5d79a597\e_gf1gqe.inf
+InBox            : False
+CatalogFile      : E_GF1GQE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 20/02/2015 0:00:00
+Version          : 6.75.0.0
+
+
+Driver           : oem47.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_59479171a2cba031\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.5427
+
+
+Driver           : oem48.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\ntprint.inf_x86_273a6adeeda3af9a\ntprint.inf
+InBox            : False
+CatalogFile      : ntprint.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Microsoft
+Date             : 21/06/2006 0:00:00
+Version          : 10.0.14393.5582
+
+
+Driver           : oem5.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\broadwell-desystem.inf_amd64_4f2163fa2a4fbddf\broadwell-desystem.inf
+InBox            : False
+CatalogFile      : Broadwell-DE.cat
+ClassName        : System
+ClassGuid        : {4D36E97D-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Dispositivos del sistema
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : INTEL
+Date             : 03/08/2016 0:00:00
+Version          : 10.1.2.77
+
+
+Driver           : oem50.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\e_wf1xke.inf_amd64_c374bf4a8184b27f\e_wf1xke.inf
+InBox            : False
+CatalogFile      : E_WF1XKE.CAT
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : EPSON
+Date             : 08/03/2022 0:00:00
+Version          : 3.4.0.0
+
+
+Driver           : oem51.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\okw3c03z.inf_amd64_235e62963e7a2fb2\okw3c03z.inf
+InBox            : False
+CatalogFile      : OKW3C03Z.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : OKI
+Date             : 01/09/2021 0:00:00
+Version          : 1.7.1.0
+
+
+Driver           : oem52.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\oemsetup.inf_amd64_645be26e04eb0ebd\oemsetup.inf
+InBox            : False
+CatalogFile      : rica7J.cat
+ClassName        : Printer
+ClassGuid        : {4D36E979-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Impresoras
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Ricoh
+Date             : 07/04/2023 0:00:00
+Version          : 1.2.0.0
+
+
+Driver           : oem53.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\rprnut.inf_amd64_65608b7a8bb14085\rprnut.inf
+InBox            : False
+CatalogFile      : RPRNUT.CAT
+ClassName        : USB
+ClassGuid        : {36FC9E60-C465-11CF-8056-444553540000}
+ClassDescription : Controladoras de bus serie universal
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : RICOH
+Date             : 26/12/2017 0:00:00
+Version          : 1.0.0.0
+
+
+Driver           : oem6.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\mxg2hs16.inf_amd64_9cc20cd6ba132484\mxg2hs16.inf
+InBox            : False
+CatalogFile      : MxG2hS16.cat
+ClassName        : Display
+ClassGuid        : {4D36E968-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Adaptadores de pantalla
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Matrox Graphics Inc.
+Date             : 18/04/2019 0:00:00
+Version          : 4.4.2.1
+
+
+Driver           : oem7.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpqilo3core.inf_amd64_fea0884c73cb2e1d\hpqilo3core.inf
+InBox            : False
+CatalogFile      : hpqilo3core.cat
+ClassName        : System management
+ClassGuid        : {8B92323F-164C-4D11-91E9-592C0B3FAF74}
+ClassDescription : System management
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Hewlett Packard Enterprise
+Date             : 13/08/2018 0:00:00
+Version          : 4.0.0.0
+
+
+Driver           : oem8.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpqilo3chif2016.inf_amd64_59c9e98e841f6364\hpqilo3chif2016.inf
+InBox            : False
+CatalogFile      : hpqilo3chif2016.cat
+ClassName        : System management
+ClassGuid        : {8B92323F-164C-4D11-91E9-592C0B3FAF74}
+ClassDescription : System management
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Hewlett Packard Enterprise
+Date             : 23/05/2019 0:00:00
+Version          : 4.1.0.0
+
+
+Driver           : oem9.inf
+OriginalFileName : C:\Windows\System32\DriverStore\FileRepository\hpcisss3.inf_amd64_6619beda81b7eb4f\hpcisss3.inf
+InBox            : False
+CatalogFile      : HpCISSs3.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Controladoras de almacenamiento
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Microsemi Corporation.
+Date             : 23/01/2019 0:00:00
+Version          : 106.26.0.64
