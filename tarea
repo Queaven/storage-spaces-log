@@ -1,0 +1,92 @@
+
+ESTADO:
+
+
+TaskName : Microsoft-Windows-WindowsBackup
+TaskPath : \Microsoft\Windows\Backup\
+State    : Ready
+
+
+
+
+ACCIONES:
+
+
+Id                    :
+Arguments             : start backup -templateId:{9f84f6b7-b6a6-4832-b49f-bfab3f162ed9} -quiet
+Execute               : %windir%\System32\wbadmin.exe
+WorkingDirectory      :
+PSComputerName        :
+CimClass              : Root/Microsoft/Windows/TaskScheduler:MSFT_TaskExecAction
+CimInstanceProperties : {Id, Arguments, Execute, WorkingDirectory}
+CimSystemProperties   : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+DESENCADENADORES:
+
+
+Enabled               : True
+EndBoundary           :
+ExecutionTimeLimit    :
+Id                    : Trigger 1
+Repetition            : MSFT_TaskRepetitionPattern
+StartBoundary         : 2024-08-09T21:00:00
+DaysInterval          : 1
+RandomDelay           :
+PSComputerName        :
+CimClass              : Root/Microsoft/Windows/TaskScheduler:MSFT_TaskDailyTrigger
+CimInstanceProperties : {Enabled, EndBoundary, ExecutionTimeLimit, Id...}
+CimSystemProperties   : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+CONFIGURACIÓN:
+
+
+MultipleInstances               : Parallel
+Compatibility                   : Vista
+AllowDemandStart                : False
+AllowHardTerminate              : True
+DeleteExpiredTaskAfter          :
+DisallowStartIfOnBatteries      : True
+Enabled                         : True
+ExecutionTimeLimit              : PT72H
+Hidden                          : False
+IdleSettings                    : MSFT_TaskIdleSettings
+NetworkSettings                 : MSFT_TaskNetworkSettings
+Priority                        : 7
+RestartCount                    : 0
+RestartInterval                 :
+RunOnlyIfIdle                   : False
+RunOnlyIfNetworkAvailable       : False
+StartWhenAvailable              : True
+StopIfGoingOnBatteries          : False
+WakeToRun                       : False
+DisallowStartOnRemoteAppSession : False
+UseUnifiedSchedulingEngine      : False
+MaintenanceSettings             :
+volatile                        : False
+PSComputerName                  :
+CimClass                        : Root/Microsoft/Windows/TaskScheduler:MSFT_TaskSettings3
+CimInstanceProperties           : {AllowDemandStart, AllowHardTerminate, Compatibility, DeleteExpiredTaskAfter...}
+CimSystemProperties             : Microsoft.Management.Infrastructure.CimSystemProperties
+
+
+
+
+ÚLTIMA EJECUCIÓN:
+
+
+LastRunTime           : 21/12/2026 21:00:00
+LastTaskResult        : 0
+NextRunTime           : 22/12/2026 21:00:00
+NumberOfMissedRuns    : 0
+TaskName              : Microsoft-Windows-WindowsBackup
+TaskPath              : \Microsoft\Windows\Backup\
+PSComputerName        :
+CimClass              : Root/Microsoft/Windows/TaskScheduler:MSFT_TaskDynamicInfo
+CimInstanceProperties : {LastRunTime, LastTaskResult, NextRunTime, NumberOfMissedRuns...}
+CimSystemProperties   : Microsoft.Management.Infrastructure.CimSystemProperties
