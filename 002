@@ -1,0 +1,140 @@
+Web UI: dumping CUSA04384-app0 to /mnt/usb0/homebrew/ps5-app-dumper/dumps
+Settings: decrypt=1 fself=0 backport=0 (ps4 level 4, ps5 level 1) split=3
+Starting dump for CUSA04384 (split=3) [sandbox=/mnt/sandbox/pfsmnt]
+isfpkg: Checking /user/app/CUSA04384/app.pkg
+isfpkg: Raw bytes: 7F 43 4E 54 → magic: 0x544E437F
+isfpkg: Valid PS4 PKG
+Extracting app package...
+unpkg: Opening /user/app/CUSA04384/app.pkg
+unpkg: Valid PS4 PKG
+unpkg: Table: 26 entries @ 0x2A80
+unpkg: Extracted license.dat (1024 bytes)
+unpkg: Extracted license.info (512 bytes)
+unpkg: Extracted nptitle.dat (160 bytes)
+unpkg: Extracted npbind.dat (532 bytes)
+unpkg: Extracted psreserved.dat (8192 bytes)
+unpkg: Extracted param.sfo (1668 bytes)
+unpkg: Extracted playgo-chunk.dat (416 bytes)
+unpkg: Extracted playgo-chunk.sha (20956 bytes)
+unpkg: Extracted playgo-manifest.xml (368 bytes)
+unpkg: Extracted pronunciation.xml (972 bytes)
+unpkg: Extracted pronunciation.sig (20 bytes)
+unpkg: Extracted pic1.png (2825503 bytes)
+unpkg: Extracted shareparam.json (178 bytes)
+unpkg: Extracted icon0.png (212890 bytes)
+unpkg: Extracted pic0.png (1089609 bytes)
+unpkg: Extracted snd0.at9 (1844328 bytes)
+unpkg: Extracted icon0.dds (131200 bytes)
+unpkg: Extracted pic0.dds (1036928 bytes)
+unpkg: Extracted pic1.dds (1036928 bytes)
+unpkg: Extracted trophy/trophy00.trp (1094640 bytes)
+unpkg: SUCCESS - 20 files extracted
+Copied meta: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-app0_Lovers_in_a_Dangerous_Spacetime/sce_sys/nptitle.dat
+Copied meta: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-app0_Lovers_in_a_Dangerous_Spacetime/sce_sys/npbind.dat
+Found app PFS (PKG: YES): /mnt/sandbox/pfsmnt/CUSA04384-app0-nest/pfs_image.dat
+Extracting app filesystem...
+Progress: 100% Copied: 0.83/0.83 GB Remaining: 0.00 GB Average speed: 120.79 MB/s ETA: 00:00:00
+Successfully extracted app PFS: /mnt/sandbox/pfsmnt/CUSA04384-app0-nest/pfs_image.dat
+isfpkg: Checking /user/patch/CUSA04384/patch.pkg
+isfpkg: Raw bytes: 7F 43 4E 54 → magic: 0x544E437F
+isfpkg: Valid PS4 PKG
+Extracting patch package...
+unpkg: Opening /user/patch/CUSA04384/patch.pkg
+unpkg: Valid PS4 PKG
+unpkg: Table: 19 entries @ 0x2AC0
+unpkg: Extracted nptitle.dat (160 bytes)
+unpkg: Extracted npbind.dat (532 bytes)
+unpkg: Extracted origin-deltainfo.dat (35328 bytes)
+unpkg: Extracted psreserved.dat (8192 bytes)
+unpkg: Extracted param.sfo (1668 bytes)
+unpkg: Extracted playgo-chunk.dat (416 bytes)
+unpkg: Extracted playgo-chunk.sha (17184 bytes)
+unpkg: Extracted playgo-manifest.xml (368 bytes)
+unpkg: Extracted app/playgo-chunk.dat (416 bytes)
+unpkg: Extracted shareparam.json (178 bytes)
+unpkg: Extracted icon0.png (291779 bytes)
+unpkg: Extracted changeinfo/changeinfo.xml (222 bytes)
+unpkg: Extracted icon0.dds (131200 bytes)
+unpkg: SUCCESS - 13 files extracted
+Copied meta: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-patch0_Lovers_in_a_Dangerous_Spacetime/sce_sys/nptitle.dat
+Copied meta: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-patch0_Lovers_in_a_Dangerous_Spacetime/sce_sys/npbind.dat
+Found patch PFS (PKG: YES): /mnt/sandbox/pfsmnt/CUSA04384-patch0-nest/pfs_image.dat
+Extracting patch filesystem...
+Progress: 100% Copied: 0.78/0.78 GB Remaining: 0.00 GB Average speed: 113.75 MB/s ETA: 00:00:00
+Successfully extracted patch PFS: /mnt/sandbox/pfsmnt/CUSA04384-patch0-nest/pfs_image.dat
+NPWR ID: NPWR10269_00
+Copied trophy to APP: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-app0_Lovers_in_a_Dangerous_Spacetime/sce_sys/trophy/trophy00.trp
+Copied trophy to PATCH: /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-patch0_Lovers_in_a_Dangerous_Spacetime/sce_sys/trophy/trophy00.trp
+Dump complete - split=3
+Dump complete: CUSA04384
+Checksums: 100 files listed in /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-app0_Lovers_in_a_Dangerous_Spacetime.sha256
+Checksums: 58 files listed in /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-patch0_Lovers_in_a_Dangerous_Spacetime.sha256
+Decryption 1 since the console was started
+Preparing to decrypt...
+18 executables to decrypt, 75 MB
+Loading 1 of 18: CUSA04384-app0/sce_sys/about/right.sprx, 15 KB
+Loading 2 of 18: CUSA04384-patch0/sce_sys/about/right.sprx, 15 KB
+Loading 3 of 18: CUSA04384-app0/sce_module/libSceAudioLatencyEstimation.prx, 21 KB
+Loading 4 of 18: CUSA04384-app0/sce_module/libSceHand.prx, 26 KB
+Loading 5 of 18: CUSA04384-app0/Media/Plugins/SavedGames.prx, 47 KB
+Loading 6 of 18: CUSA04384-app0/sce_module/libSceHandTracker.prx, 50 KB
+Loading 7 of 18: CUSA04384-app0/sce_module/libSceS3DConversion.prx, 278 KB
+Loading 8 of 18: CUSA04384-app0/sce_module/libSceFace.prx, 295 KB
+Loading 9 of 18: CUSA04384-app0/sce_module/libSceFios2.prx, 389 KB
+Loading 10 of 18: CUSA04384-app0/sce_module/libc.prx, 908 KB
+Loading 11 of 18: CUSA04384-app0/Media/Plugins/UnityNpToolkit.prx, 935 KB
+Loading 12 of 18: CUSA04384-app0/sce_module/libSceHeadTracker.prx, 1320 KB
+Loading 13 of 18: CUSA04384-app0/sce_module/libSceSmart.prx, 1455 KB
+Loading 14 of 18: CUSA04384-app0/Media/Modules/mono-ps4.sprx, 2303 KB
+Loading 15 of 18: CUSA04384-app0/sce_module/libSceFaceTracker.prx, 2549 KB
+Loading 16 of 18: CUSA04384-app0/eboot.bin, 19736 KB
+Loading eboot.bin: segment 1, 242 KB, free memory unknown
+Loading eboot.bin: segment 2, 240 KB, free memory unknown
+Loading eboot.bin: segment 8, 816 KB, free memory unknown
+Loading eboot.bin: segment 9, 0 KB, free memory unknown
+Loading eboot.bin: segment 0, 18395 KB, free memory unknown
+Loading eboot.bin: segment 0, 16 of 17 MB, free memory unknown
+Loading 17 of 18: CUSA04384-patch0/Media/Modules/MonoAssembliesPS4.prx, 23109 KB
+Loading MonoAssembliesPS4.prx: segment 1, 0 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 2, 2815 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 7, 147 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 8, 0 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 0, 20098 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 0, 16 of 19 MB, free memory unknown
+Loading 18 of 18: CUSA04384-app0/Media/Modules/MonoAssembliesPS4.prx, 24287 KB
+Loading MonoAssembliesPS4.prx: segment 1, 0 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 2, 3058 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 7, 169 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 8, 0 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 0, 21009 KB, free memory unknown
+Loading MonoAssembliesPS4.prx: segment 0, 16 of 20 MB, free memory unknown
+18 of 18 loaded, 76 MB
+Closing game...
+Web UI: closing running app 24
+Closing the game. Still open in 30 seconds? Close it yourself. Then stay on the home screen.
+Game closed. Please be patient and don't touch anything for 20 seconds
+Game closed. Don't touch anything. Please wait 20 seconds...
+Decrypting...
+Good: sce_sys/about/right.sprx
+Good: sce_sys/about/right.sprx
+Good: sce_module/libSceAudioLatencyEstimation.prx
+Good: sce_module/libSceHand.prx
+Good: Media/Plugins/SavedGames.prx
+Good: sce_module/libSceHandTracker.prx
+Good: sce_module/libSceS3DConversion.prx
+Good: sce_module/libSceFace.prx
+Good: sce_module/libSceFios2.prx
+Good: sce_module/libc.prx
+Good: Media/Plugins/UnityNpToolkit.prx
+Good: sce_module/libSceHeadTracker.prx
+Good: sce_module/libSceSmart.prx
+Good: Media/Modules/mono-ps4.sprx
+Good: sce_module/libSceFaceTracker.prx
+Good: eboot.bin
+Good: Media/Modules/MonoAssembliesPS4.prx
+Good: Media/Modules/MonoAssembliesPS4.prx
+18 files were encrypted when copied, 0 still are
+Decryption: 18 of 18 good, 0 cannot be checked, 0 not verified, 0 encrypted files left in the dump
+Dump finished, 18 of 18 executables decrypted.
+Checksums: 100 files listed in /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-app0_Lovers_in_a_Dangerous_Spacetime.sha256
+Checksums: 58 files listed in /mnt/usb0/homebrew/ps5-app-dumper/dumps/CUSA04384-patch0_Lovers_in_a_Dangerous_Spacetime.sha256
