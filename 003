@@ -1,0 +1,429 @@
+[22:20:48]   [CFG] loaded: api_enabled=1 debug=1 quiet=0 library_sync_notification=1 language=auto ro=1 force=0 persistent_image_mounts=0 app_install_all=0 auto_remove_missing_games=0 auto_remove_games_with_dlc=0 auto_remove_missing_delay_s=300 api=0.0.0.0:10101 scan_depth=1 backport_fakelib=1 fakelib_default_mode=full fakelib_rules=0 global_fakelib=1 global_fakelib_priority=game global_fakelib_path=/data/shadowmount/fakelib global_fakelib_exclude=0 update_emulators=1 emulators_path=/data/shadowmount/emus auto_update_ampr=0 ampr_update_url=https://github.com/drakmor/ampr_emu/releases/latest/download/libSceAmpr.sprx fan_target_temperature=0 (0=system) exfat_backend=LVD ufs_backend=LVD nested_pfs_index_cache=0 lvd_sec(exfat=512 ufs=4096 pfs=4096) md_sec(exfat=512 ufs=4096) scan_interval_s=15 stability_wait_s=10 scan_paths=34 image_rules=0
+[22:20:48] ShadowMount+ v1.17beta13b exFAT/UFS/PFS/LVD/MD. FW: 14.00. Build: 2026-12-23T17:33:08Z. Thx to VoidWhisper/Gezine/Earthonion/EchoStretch/Drakmor
+[22:20:48]   [SHELLCORE] resolved kit=Retail fw=14.00 pid=58 base=0x4b71c000
+[22:20:48]   [SHELLCORE] hook pages retained: cave=1 sites=3
+[22:20:48]   [SHELLCORE] hooks installed: fw=14.00 pid=58 cave=0x4d0a04b0+0x2e8 launch=1 sandbox=1 trampoline=0x4d0a06f0 install=1
+[22:20:48]   [SHELLICON] already installed: FAKE10101
+[22:20:48]   [GAME] lifecycle watcher started
+[22:20:48]   [SHELLFLAG] opened SceShellCoreUtilAppFocus handle=0x0000000000000045
+[22:20:48]   [SHELLFLAG] known SceShellCoreUtilAppFocus masks: APP_ID
+[22:20:48]   [SHELLFLAG] opened SceSystemStateMgrInfo handle=0x0000000000000046
+[22:20:48]   [SHELLFLAG] known SceSystemStateMgrInfo masks: CURRENT_STATE=bits[0..15]|TRIGGER_CODE=bits[32..47]|REBOOT_CAUSE=bits[48..63]|STATE_INVALID=0|STATE_INITIALIZING=10|STATE_SHUTDOWN_ON_GOING=100|STATE_POWER_SAVING=200|STATE_SUSPEND_ON_GOING=300|STATE_MAIN_ON_STANDBY=500|STATE_WORKING=1000|REBOOT_CAUSE_NONE=0|REBOOT_CAUSE_CFF=1|INITIAL=0x10000000A
+[22:20:48]   [SHELLFLAG] opened SceLncUtilSystemStatus handle=0x0000000000000047
+[22:20:48]   [SHELLFLAG] known SceLncUtilSystemStatus masks: EXTRA_AUDIO_CPU_BUDGET_AVAILABLE=0x1|SHELLUI_FG_GAME_BG_CPU_MODE=0x2
+[22:20:48]   [SHELLFLAG] opened SceSystemStateMgrStatus handle=0x0000000000000048
+[22:20:48]   [SHELLFLAG] known SceSystemStateMgrStatus masks: CEC_ONE_TOUCH_PLAY_COMMAND=0x1|MEDIA_PLAYBACK_MODE=0x2|BD_DRIVE_READY=0x4|TICK_MUSIC_PLAYBACK=0x8|TICK_VIDEO_PLAYBACK=0x10|TICK_0x20=0x20|TICK_PARTY_CHAT=0x40|TURN_OFF_REQUEST=0x100|REBOOT_REQUEST=0x200|ENTER_STANDBY_REQUEST=0x400|START_SHUTDOWN_TIMER=0x10000|START_REBOOT_TIMER=0x20000|START_STANDBY_TIMER=0x40000|EXTEND_SHUTDOWN_TIMER=0x80000|CANCEL_SHUTDOWN_TIMER=0x100000|SHELLUI_SHUTDOWN_IN_PROGRESS=0x200000|EXTEND_SHUTDOWN_TIMER_POST_AUTOUPDATE=0x400000|BIGAPP_LAUNCH_READY=0x1000000|VSH_AUTO_UPDATE_VERIFY_DONE=0x4000000|START_REBOOT_TIMER_FAST=0x8000000
+[22:20:48]   [SHELLFLAG] SceShellCoreUtilAppFocus initial=0x0000000000000007 low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:20:48]   [SHELLFLAG] SceSystemStateMgrInfo initial=0x00000001000003E8 low32=0x000003E8 high32=0x00000001 decoded=STATE=WORKING(0x03E8)|TRIGGER=0x0001|REBOOT_CAUSE=NONE(0x0000)
+[22:20:48]   [SHELLFLAG] SceLncUtilSystemStatus initial=0x0000000000000002 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:20:48]   [SHELLFLAG] SceSystemStateMgrStatus initial=0x0000000004000004 low32=0x04000004 high32=0x00000000 decoded=BD_DRIVE_READY|VSH_AUTO_UPDATE_VERIFY_DONE
+[22:20:48]   [SHELLFLAG] monitor started (4/4 flags opened)
+[22:20:48]   [L10N] language=auto active=3 country=es lang=es locale=es-ES
+[22:20:48] NOTIFY: ShadowMount+ v1.17beta13b
+© Drakmor y la comunidad
+Control: http://192.168.1.70:10101
+[22:20:48]   [SCAN] FS stats: path=/data/homebrew type=nullfs bsize=65536 iosize=65536 blocks=10282339 bfree=8955979 bavail=8826955 files=1505 ffree=2147482142 flags=0x1000 total=673863368704B free=586939039744B avail=578483322880B
+[22:20:48]   [SCAN] FS stats: path=/mnt/usb0/homebrew type=exfatfs bsize=131072 iosize=65536 blocks=7630723 bfree=4117204 bavail=4117204 files=31255441408 ffree=16864067584 flags=0x1000 total=1000174125056B free=539650162688B avail=539650162688B
+[22:20:48]   [SCAN] FS stats: path=/mnt/usb0 type=exfatfs bsize=131072 iosize=65536 blocks=7630723 bfree=4117204 bavail=4117204 files=31255441408 ffree=16864067584 flags=0x1000 total=1000174125056B free=539650162688B avail=539650162688B
+[22:20:48] [STARTUP] cleanup_staged_mount_links begin
+[22:20:48] [STARTUP] cleanup_duplicate_title_mounts begin
+[22:20:48]   [DB] snd0info startup maintenance done rows=0 pending=0
+[22:20:48] [STARTUP] scanner startup sync begin
+[22:20:48]   [DB] loaded app.db title list: 33 entries
+[22:20:48]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:20:48]   [MANUAL] scanned 4 manual source(s)
+[22:20:48] NOTIFY: Biblioteca sincronizada.
+Se encontraron 5 juegos.
+[22:20:48] [STARTUP] scanner startup sync done
+[22:20:48]   [API] HTTP/JSON ready: http://0.0.0.0:10101/api/v1 (v1, workers=8, limit=32)
+[22:21:02]   [DB] loaded app.db title list: 33 entries
+[22:21:02]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:21:02]   [MANUAL] scanned 4 manual source(s)
+[22:21:17]   [MANUAL] scanned 4 manual source(s)
+[22:21:32]   [MANUAL] scanned 4 manual source(s)
+[22:21:48]   [MANUAL] source unavailable: /mnt/usb0/homebrew/PPSA34056 [fw9.00].exfat
+[22:21:48]   [MANUAL] source unavailable: /mnt/usb0/homebrew/PPSA34056 [fw4.00].exfat
+[22:21:48]   [MANUAL] scanned 4 manual source(s)
+[22:22:03]   [MANUAL] scanned 4 manual source(s)
+[22:22:18]   [MANUAL] scanned 4 manual source(s)
+[22:22:33]   [MANUAL] scanned 4 manual source(s)
+[22:22:48]   [MANUAL] scanned 4 manual source(s)
+[22:23:03]   [MANUAL] scanned 4 manual source(s)
+[22:23:18]   [MANUAL] scanned 4 manual source(s)
+[22:23:33]   [MANUAL] scanned 4 manual source(s)
+[22:23:48]   [MANUAL] scanned 4 manual source(s)
+[22:24:03]   [MANUAL] scanned 4 manual source(s)
+[22:24:18]   [MANUAL] scanned 4 manual source(s)
+[22:24:33]   [MANUAL] scanned 4 manual source(s)
+[22:24:48]   [MANUAL] scanned 4 manual source(s)
+[22:24:57]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:24:57]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:24:57]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:24:57]   [IMG][LVD] attach returned unit=1
+[22:24:57]   [IMG][LVD] Attached as /dev/lvd1
+[22:24:57]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:24:57]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:24:57]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:24:57]   [IMG] backport overlay mounted (ro): /mnt/usb0/homebrew/backports/PPSA34056 -> /system_ex/app/PPSA34056
+[22:24:57]   [SHELLCORE] launch mount ready: PPSA34056
+[22:24:57]   [FAKELIB] game mounted for PPSA34056: /mnt/usb0/homebrew/backports/PPSA34056/fakelib -> /mnt/sandbox/PPSA34056_000/cRkwllcuT7/common/lib
+[22:24:57]   [FAKELIB] directory mounted for PPSA34056: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:24:57]   [FAKELIB] directory mounted for PPSA34056: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:24:57]   [FAKELIB] directory mounted for PPSA34056: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:24:57]   [SHELLCORE] sandbox ready handled: PPSA34056
+[22:24:57]   [SHELLFLAG] SceLncUtilSystemStatus poll rc=0x80020010
+[22:24:58]   [GAME] started: PPSA34056 pid=94 app_id=0x00000018
+[22:24:58]   [MDBG] coredump privileges enabled
+[22:24:58]   [IMG] stale image cleanup begin
+[22:24:58]   [MDBG] log monitor ready: PPSA34056 buffer_size=0x20018
+[22:24:58]   [IMG] stale image cleanup done
+[22:24:58]   [MDBG] monitoring game errors: PPSA34056 pid=94 for up to 60 seconds
+[22:24:58]   [DB] loaded app.db title list: 33 entries
+[22:24:58] NOTIFY: Backport aplicado: /mnt/usb0/homebrew/backports/PPSA34056
+[22:24:58]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:24:58]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000018 delta=0x000000000000001F low32=0x00000018 high32=0x00000000 decoded=APP_ID=0x00000018
+[22:24:59]   [MANUAL] scanned 4 manual source(s)
+[22:24:59]   [MDBG] game error: PPSA34056 pid=94: signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x0000000051b958a1
+backtrace[0]: 0x0000000051d4f753
+[22:24:59] NOTIFY: Error en el juego PPSA34056:
+signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x0000000051b958a1
+backtrace[0]: 0x0000000051d4f753
+[22:25:00]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000007 delta=0x000000000000001F low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:25:00]   [SHELLFLAG] SceLncUtilSystemStatus value=0x0000000000000002 delta=0x0000000000000000 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:25:00]   [FAKELIB] game stopped: pid=94 title=PPSA34056 layers=7
+[22:25:00]   [FAKELIB] directory unmounted: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:25:00]   [FAKELIB] directory unmounted: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:25:00]   [FAKELIB] directory unmounted: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:25:00]   [FAKELIB] game unmounted: /mnt/usb0/homebrew/backports/PPSA34056/fakelib -> /mnt/sandbox/PPSA34056_000/cRkwllcuT7/common/lib
+[22:25:00]   [GAME] process exited, awaiting same-app handoff: PPSA34056 pid=94 app_id=0x00000018
+[22:25:01]   [GAME] finalizing stopped application: PPSA34056 pid=94
+[22:25:01]   [SHELLCORE] runtime release awaiting sandbox removal: PPSA34056
+[22:25:01]   [DB] snd0info normalized after game exit rows=1 title=PPSA34056
+[22:25:01]   [SHELLCORE] runtime release start: PPSA34056
+[22:25:01]   [LINK] runtime layers released: PPSA34056
+[22:25:01]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:25:01]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:25:01]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:25:01]   [DB] loaded app.db title list: 33 entries
+[22:25:01]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:25:01]   [MANUAL] scanned 4 manual source(s)
+[22:25:16]   [MANUAL] scanned 4 manual source(s)
+[22:25:31]   [MANUAL] scanned 4 manual source(s)
+[22:25:46]   [MANUAL] scanned 4 manual source(s)
+[22:25:53]   [API] async game source delete accepted: job=1 title=PPSA34056
+[22:25:53] [SCAN] immediate scan requested by HTTP API async game source deleted
+[22:25:53] [SCAN] running immediate full scan (HTTP API async game source deleted)
+[22:25:53]   [API] async game source delete complete: job=1 title=PPSA34056 status=0 reason=complete
+[22:25:53]   [CACHE] source removed: PPSA34056 (/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40)
+[22:25:53]   [LINK] removed stale mount link: /user/app/PPSA34056/mount.lnk
+[22:25:53]   [MANUAL] source unavailable: /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:25:53]   [MANUAL] scanned 4 manual source(s)
+[22:26:08]   [MANUAL] scanned 4 manual source(s)
+[22:26:23]   [MANUAL] scanned 4 manual source(s)
+[22:26:45]   [API] async game source install stopped: job=2 title= status=85 reason=Operation canceled
+[22:26:45] [SCAN] running targeted scan for /mnt/usb0/homebrew
+[22:26:45]   [DB] loaded app.db title list: 33 entries
+[22:26:45]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:26:45]   [MANUAL] scanned 4 manual source(s)
+[22:27:00]   [DB] loaded app.db title list: 32 entries
+[22:27:00]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:27:00]   [MANUAL] title removed from app.db, disabling manual entry: Rayman Legends Retold (PPSA34056)
+[22:27:00]   [MANUAL] scanned 3 manual source(s)
+[22:27:00] [SCAN] running immediate full scan (manual.lst changed)
+[22:27:00]   [DB] loaded app.db title list: 32 entries
+[22:27:00]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:27:00]   [MANUAL] scanned 3 manual source(s)
+[22:27:15]   [MANUAL] scanned 3 manual source(s)
+[22:39:52]   [MANUAL] API added source: /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:39:52] [SCAN] immediate scan requested by HTTP API game source installed
+[22:39:52]   [API] async game source install complete: job=3 title= status=0 reason=complete
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [MANUAL] scanned 4 manual source(s)
+[22:39:52] [SCAN] running immediate full scan (HTTP API game source installed)
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [MANUAL] scanned 4 manual source(s)
+[22:39:52] [SCAN] running immediate full scan (manual.lst changed)
+[22:39:52]   [DB] loaded app.db title list: 32 entries
+[22:39:52]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [IMG] Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat modified 0s ago, waiting...
+[22:39:52]   [MANUAL] scanned 4 manual source(s)
+[22:39:59]   [PKG] native task accepted: job=4 title=PPSA01289 kind=3 type=1 platform=0 content_id=UP9000-PPSA01289_00-SABAABBY00000001
+[22:40:31]   [PKG] install failure detail: job=4 title=PPSA01289 kind=3 phase=wait_addcont source=/mnt/usb0/homebrew/Sackboy/UP9000-PPSA01289_00-SABAABBY00000001.pkg status=60 source_error=0 native=0x00000000 state='playable' error=0x00000000 type='' detail='' downloaded=1310720 total=1310720 served=1320831 copy_only=0 copy_percent=0 task_type=1 platform=0 last_downloaded=1310720 last_total=1310720 source_size=1320831
+[22:40:31]   [PKG] install finished: job=4 title=PPSA01289 status=60 native=0x00000000
+[22:40:31]   [DB] loaded app.db title list: 32 entries
+[22:40:31]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:40:31]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:31]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:40:31]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:40:31]   [IMG][LVD] attach returned unit=1
+[22:40:31]   [IMG][LVD] Attached as /dev/lvd1
+[22:40:31]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:31]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:40:31]   [MANUAL] scanned 4 manual source(s)
+[22:40:31]   [ACTION] Installing: Rayman Legends Retold (PPSA34056)
+[22:40:31] NOTIFY: Instalando: Rayman Legends Retold (PPSA34056)...
+[22:40:36]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:40:36]   [LINK] mount.lnk created: /user/app/PPSA34056/mount.lnk -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:36]   [LINK] mount_img.lnk created: /user/app/PPSA34056/mount_img.lnk -> /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat layers=1
+[22:40:36]   [SHELLCORE] AppInstallAll bridge consumed: PPSA34056 result=0x00000000
+[22:40:36]   [REG] Installed NEW!
+[22:40:36] NOTIFY: installed game PPSA34056
+[22:40:37]   [DB] snd0info updated rows=1
+[22:40:37]   [MANUAL] installed status recorded: Rayman Legends Retold (PPSA34056) from /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:40:37]   [LINK] runtime layers released: PPSA34056
+[22:40:37]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:40:37]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:37]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:40:39] [SCAN] immediate scan requested by HTTP API request
+[22:40:39] [SCAN] running immediate full scan (HTTP API request)
+[22:40:39]   [DB] loaded app.db title list: 33 entries
+[22:40:39]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:40:39]   [MANUAL] scanned 4 manual source(s)
+[22:40:54]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:54]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:40:54]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:40:54]   [IMG][LVD] attach returned unit=1
+[22:40:54]   [IMG][LVD] Attached as /dev/lvd1
+[22:40:54]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:54]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:40:54]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:40:54]   [IMG] backport overlay mounted (ro): /mnt/usb0/homebrew/backports/PPSA34056 -> /system_ex/app/PPSA34056
+[22:40:54]   [SHELLCORE] launch mount ready: PPSA34056
+[22:40:54]   [FAKELIB] game mounted for PPSA34056: /mnt/usb0/homebrew/backports/PPSA34056/fakelib -> /mnt/sandbox/PPSA34056_000/HdoZ1KwHmW/common/lib
+[22:40:54]   [FAKELIB] directory mounted for PPSA34056: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:40:54]   [FAKELIB] directory mounted for PPSA34056: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:40:54]   [FAKELIB] directory mounted for PPSA34056: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:40:54]   [SHELLCORE] sandbox ready handled: PPSA34056
+[22:40:55]   [SHELLFLAG] SceLncUtilSystemStatus poll rc=0x80020010
+[22:40:55]   [GAME] started: PPSA34056 pid=100 app_id=0x00002018
+[22:40:55]   [MDBG] log monitor ready: PPSA34056 buffer_size=0x20018
+[22:40:55]   [IMG] stale image cleanup begin
+[22:40:55]   [MDBG] monitoring game errors: PPSA34056 pid=100 for up to 60 seconds
+[22:40:55] NOTIFY: Backport aplicado: /mnt/usb0/homebrew/backports/PPSA34056
+[22:40:55]   [IMG] stale image cleanup done
+[22:40:55]   [DB] loaded app.db title list: 33 entries
+[22:40:55]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:40:55]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000002018 delta=0x000000000000201F low32=0x00002018 high32=0x00000000 decoded=APP_ID=0x00002018
+[22:40:55]   [MANUAL] scanned 4 manual source(s)
+[22:40:56]   [MDBG] game error: PPSA34056 pid=100: signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x000000001c3558a1
+backtrace[0]: 0x000000001c50f753
+[22:40:56] NOTIFY: Error en el juego PPSA34056:
+signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x000000001c3558a1
+backtrace[0]: 0x000000001c50f753
+[22:40:56]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000007 delta=0x000000000000201F low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:40:56]   [SHELLFLAG] SceLncUtilSystemStatus value=0x0000000000000002 delta=0x0000000000000000 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:40:57]   [FAKELIB] game stopped: pid=100 title=PPSA34056 layers=7
+[22:40:57]   [FAKELIB] directory unmounted: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:40:57]   [FAKELIB] directory unmounted: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:40:57]   [FAKELIB] directory unmounted: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:40:57]   [FAKELIB] game unmounted: /mnt/usb0/homebrew/backports/PPSA34056/fakelib -> /mnt/sandbox/PPSA34056_000/HdoZ1KwHmW/common/lib
+[22:40:57]   [GAME] process exited, awaiting same-app handoff: PPSA34056 pid=100 app_id=0x00002018
+[22:40:58]   [GAME] finalizing stopped application: PPSA34056 pid=100
+[22:40:58]   [SHELLCORE] runtime release awaiting sandbox removal: PPSA34056
+[22:40:58]   [DB] snd0info normalized after game exit rows=1 title=PPSA34056
+[22:40:58]   [SHELLCORE] runtime release start: PPSA34056
+[22:40:58]   [LINK] runtime layers released: PPSA34056
+[22:40:58]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:40:58]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:40:58]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:40:58]   [DB] loaded app.db title list: 33 entries
+[22:40:58]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:40:58]   [MANUAL] scanned 4 manual source(s)
+[22:41:13]   [MANUAL] scanned 4 manual source(s)
+[22:41:26] [SCAN] immediate scan requested by HTTP API request
+[22:41:26] [SCAN] running immediate full scan (HTTP API request)
+[22:41:26]   [MANUAL] scanned 4 manual source(s)
+[22:41:32]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:41:32]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:41:32]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:41:32]   [IMG][LVD] attach returned unit=1
+[22:41:32]   [IMG][LVD] Attached as /dev/lvd1
+[22:41:32]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:41:32]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:41:32]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:41:32]   [SHELLCORE] launch mount ready: PPSA34056
+[22:41:32]   [FAKELIB] directory mounted for PPSA34056: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:41:32]   [FAKELIB] directory mounted for PPSA34056: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:41:32]   [FAKELIB] directory mounted for PPSA34056: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:41:32]   [SHELLCORE] sandbox ready handled: PPSA34056
+[22:41:32]   [SHELLFLAG] SceLncUtilSystemStatus poll rc=0x80020010
+[22:41:36]   [GAME] started: PPSA34056 pid=104 app_id=0x00004018
+[22:41:36]   [MDBG] log monitor ready: PPSA34056 buffer_size=0x20018
+[22:41:36]   [IMG] stale image cleanup begin
+[22:41:36]   [MDBG] monitoring game errors: PPSA34056 pid=104 for up to 60 seconds
+[22:41:36]   [IMG] stale image cleanup done
+[22:41:36]   [DB] loaded app.db title list: 33 entries
+[22:41:36]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:41:36]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000004018 delta=0x000000000000401F low32=0x00004018 high32=0x00000000 decoded=APP_ID=0x00004018
+[22:41:36]   [MANUAL] scanned 4 manual source(s)
+[22:41:37]   [MDBG] game error: PPSA34056 pid=104: signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x000000004cc558a1
+backtrace[0]: 0x000000004ce0f753
+[22:41:37] NOTIFY: Error en el juego PPSA34056:
+signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x000000004cc558a1
+backtrace[0]: 0x000000004ce0f753
+[22:41:37]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000007 delta=0x000000000000401F low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:41:38]   [SHELLFLAG] SceLncUtilSystemStatus value=0x0000000000000002 delta=0x0000000000000000 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:41:38]   [FAKELIB] game stopped: pid=104 title=PPSA34056 layers=6
+[22:41:38]   [FAKELIB] directory unmounted: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:41:38]   [FAKELIB] directory unmounted: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:41:38]   [FAKELIB] directory unmounted: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:41:38]   [GAME] process exited, awaiting same-app handoff: PPSA34056 pid=104 app_id=0x00004018
+[22:41:39]   [GAME] finalizing stopped application: PPSA34056 pid=104
+[22:41:39]   [SHELLCORE] runtime release awaiting sandbox removal: PPSA34056
+[22:41:39]   [DB] snd0info normalized after game exit rows=1 title=PPSA34056
+[22:41:39]   [SHELLCORE] runtime release start: PPSA34056
+[22:41:39]   [LINK] runtime layers released: PPSA34056
+[22:41:39]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:41:39]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:41:39]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:41:39]   [DB] loaded app.db title list: 33 entries
+[22:41:39]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:41:39]   [MANUAL] scanned 4 manual source(s)
+[22:41:54]   [MANUAL] scanned 4 manual source(s)
+[22:42:09]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:09]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:42:09]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:42:09]   [IMG][LVD] attach returned unit=1
+[22:42:09]   [IMG][LVD] Attached as /dev/lvd1
+[22:42:09]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:09]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:42:09]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:42:09]   [SHELLCORE] launch mount ready: PPSA34056
+[22:42:09]   [FAKELIB] directory mounted for PPSA34056: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:42:09]   [FAKELIB] directory mounted for PPSA34056: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:42:09]   [FAKELIB] directory mounted for PPSA34056: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:42:09]   [SHELLCORE] sandbox ready handled: PPSA34056
+[22:42:09]   [SHELLFLAG] SceLncUtilSystemStatus poll rc=0x80020010
+[22:42:12]   [GAME] started: PPSA34056 pid=108 app_id=0x00006018
+[22:42:12]   [IMG] stale image cleanup begin
+[22:42:12]   [MDBG] log monitor ready: PPSA34056 buffer_size=0x20018
+[22:42:12]   [MDBG] monitoring game errors: PPSA34056 pid=108 for up to 60 seconds
+[22:42:12]   [IMG] stale image cleanup done
+[22:42:12]   [DB] loaded app.db title list: 33 entries
+[22:42:12]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:42:13]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000006018 delta=0x000000000000601F low32=0x00006018 high32=0x00000000 decoded=APP_ID=0x00006018
+[22:42:13]   [MANUAL] scanned 4 manual source(s)
+[22:42:13]   [MDBG] game error: PPSA34056 pid=108: signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x00000000503118a1
+backtrace[0]: 0x00000000504cb753
+[22:42:13] NOTIFY: Error en el juego PPSA34056:
+signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x00000000503118a1
+backtrace[0]: 0x00000000504cb753
+[22:42:14]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000007 delta=0x000000000000601F low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:42:14]   [SHELLFLAG] SceLncUtilSystemStatus value=0x0000000000000002 delta=0x0000000000000000 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:42:14]   [FAKELIB] game stopped: pid=108 title=PPSA34056 layers=6
+[22:42:14]   [FAKELIB] directory unmounted: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:42:14]   [FAKELIB] directory unmounted: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:42:14]   [FAKELIB] directory unmounted: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:42:14]   [GAME] process exited, awaiting same-app handoff: PPSA34056 pid=108 app_id=0x00006018
+[22:42:15]   [GAME] finalizing stopped application: PPSA34056 pid=108
+[22:42:15]   [SHELLCORE] runtime release awaiting sandbox removal: PPSA34056
+[22:42:15]   [DB] snd0info normalized after game exit rows=1 title=PPSA34056
+[22:42:15]   [SHELLCORE] runtime release start: PPSA34056
+[22:42:15]   [LINK] runtime layers released: PPSA34056
+[22:42:15]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:42:15]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:15]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:42:15]   [DB] loaded app.db title list: 33 entries
+[22:42:15]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:42:15]   [MANUAL] scanned 4 manual source(s)
+[22:42:25]   [IMG] Mounting image (exfatfs, legacy-1.6): /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:25]   [IMG][LVD] attach backend selected for /mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat
+[22:42:25]   [IMG][LVD] attach try: ver=0 sec=512 sec2=65536 raw=0x9 flags=0x1c img=0
+[22:42:25]   [IMG][LVD] attach returned unit=1
+[22:42:25]   [IMG][LVD] Attached as /dev/lvd1
+[22:42:25]   [IMG][LVD] Mounted (exfatfs) /dev/lvd1 -> /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:25]   [IMG] FS stats: path=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 type=exfatfs bsize=65536 iosize=65536 blocks=729919 bfree=0 bavail=0 files=1494874112 ffree=0 flags=0x210001041 total=47835971584B free=0B avail=0B
+[22:42:25]   [LINK] nullfs mounted: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 -> /system_ex/app/PPSA34056
+[22:42:25]   [SHELLCORE] launch mount ready: PPSA34056
+[22:42:25]   [FAKELIB] directory mounted for PPSA34056: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:42:25]   [FAKELIB] directory mounted for PPSA34056: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:42:25]   [FAKELIB] directory mounted for PPSA34056: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:42:25]   [SHELLCORE] sandbox ready handled: PPSA34056
+[22:42:25]   [SHELLFLAG] SceLncUtilSystemStatus poll rc=0x80020010
+[22:42:28]   [GAME] started: PPSA34056 pid=112 app_id=0x00008018
+[22:42:28]   [IMG] stale image cleanup begin
+[22:42:28]   [MDBG] log monitor ready: PPSA34056 buffer_size=0x20018
+[22:42:28]   [IMG] stale image cleanup done
+[22:42:28]   [MDBG] monitoring game errors: PPSA34056 pid=112 for up to 60 seconds
+[22:42:28]   [DB] loaded app.db title list: 33 entries
+[22:42:28]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:42:29]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000008018 delta=0x000000000000801F low32=0x00008018 high32=0x00000000 decoded=APP_ID=0x00008018
+[22:42:29]   [MANUAL] scanned 4 manual source(s)
+[22:42:29]   [MDBG] game error: PPSA34056 pid=112: signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x0000000049e698a1
+backtrace[0]: 0x000000004a023753
+[22:42:29] NOTIFY: Error en el juego PPSA34056:
+signal: 11 (SIGSEGV)
+thread name: Main
+reason: page fault (user read data, page not present)
+fault address: 0x0000000000000010
+RIP: 0x0000000049e698a1
+backtrace[0]: 0x000000004a023753
+[22:42:30]   [SHELLFLAG] SceShellCoreUtilAppFocus value=0x0000000000000007 delta=0x000000000000801F low32=0x00000007 high32=0x00000000 decoded=APP_ID=0x00000007
+[22:42:30]   [SHELLFLAG] SceLncUtilSystemStatus value=0x0000000000000002 delta=0x0000000000000000 low32=0x00000002 high32=0x00000000 decoded=SHELLUI_FG_GAME_BG_CPU_MODE
+[22:42:31]   [FAKELIB] game stopped: pid=112 title=PPSA34056 layers=6
+[22:42:31]   [FAKELIB] directory unmounted: /preinst/common/font -> /mnt/sandbox/PPSA34056_000/preinst/common/font
+[22:42:31]   [FAKELIB] directory unmounted: /mnt/usb0 -> /mnt/sandbox/PPSA34056_000/mnt/usb0
+[22:42:31]   [FAKELIB] directory unmounted: /data -> /mnt/sandbox/PPSA34056_000/data
+[22:42:31]   [GAME] process exited, awaiting same-app handoff: PPSA34056 pid=112 app_id=0x00008018
+[22:42:32]   [GAME] finalizing stopped application: PPSA34056 pid=112
+[22:42:32]   [SHELLCORE] runtime release awaiting sandbox removal: PPSA34056
+[22:42:32]   [DB] snd0info normalized after game exit rows=1 title=PPSA34056
+[22:42:32]   [SHELLCORE] runtime release start: PPSA34056
+[22:42:32]   [LINK] runtime layers released: PPSA34056
+[22:42:32]   [IMG][LVD] unmount start: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1
+[22:42:32]   [IMG] Removed mount directory: /mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40
+[22:42:32]   [IMG][LVD] unmount complete: source=/mnt/usb0/homebrew/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00].exfat mount=/mnt/shadowmnt/Rayman Legends Retold [PPSA34056] [v01.000] [fw12.00]_370b7e40 unit=1 error=0
+[22:42:32]   [DB] loaded app.db title list: 33 entries
+[22:42:32]   [DB] loaded blocked PPSA uninstall list: 0 entries
+[22:42:32]   [MANUAL] scanned 4 manual source(s)
+[22:42:47]   [MANUAL] scanned 4 manual source(s)
+[22:43:02]   [MANUAL] scanned 4 manual source(s)
+[22:43:17]   [MANUAL] scanned 4 manual source(s)
+[22:43:32]   [MANUAL] scanned 4 manual source(s)
+[22:43:47]   [MANUAL] scanned 4 manual source(s)
+[22:44:02]   [MANUAL] scanned 4 manual source(s)
+[22:44:17]   [MANUAL] scanned 4 manual source(s)
+[22:44:32]   [MANUAL] scanned 4 manual source(s)
+[22:44:47]   [MANUAL] scanned 4 manual source(s)
+[22:45:02]   [MANUAL] scanned 4 manual source(s)
+[22:45:17]   [MANUAL] scanned 4 manual source(s)
+[22:45:32]   [MANUAL] scanned 4 manual source(s)
